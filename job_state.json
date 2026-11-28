@@ -10404,6 +10404,36 @@
       "title": "Executive Construction Project Manager",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-0033510c9c65/candidate/so/pm/1/pl/3/opp/10857-Executive-Construction-Project-Manager/en-GB"
     },
+    "43e8c60c8fb7fd1b5cbba0ca73ced3a1f568a59ad635bae9471903f92be275d6": {
+      "assessment": {
+        "gaps": [
+          "No civil engineering responsibilities; no mention of roads/highways, Civil 3D, AutoCAD, alignment design, DPRs, construction supervision, QA/QC, or contractor coordination."
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The role is an academic assistant staff officer in a faculty of engineering and computing, with no explicit civil engineering duties or infrastructure focus. It does not match the required civil engineering domain (highways, roads, transport infrastructure, Civil 3D, etc.).",
+        "relocation_fit": "low",
+        "role_family": "academic_staff",
+        "score": 20,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "633ef12c69fd4abe2be3dae0e160af7766aa0ffd73967f35d1e42160f7cb3c3d",
+      "first_seen": "2026-11-28T21:54:01.417921+00:00",
+      "identity_key": "43e8c60c8fb7fd1b5cbba0ca73ced3a1f568a59ad635bae9471903f92be275d6",
+      "last_seen": "2026-11-28T21:54:01.417938+00:00",
+      "location": "Galway, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Assistant Staff Officer - Faculty of Engineering & Computing",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-0df0e26cf03e/candidate/so/pm/1/pl/3/opp/11050-Assistant-Staff-Officer-Faculty-of-Engineering-Computing/en-GB"
+    },
     "440039e34d2be01fe3e79ff78303b4df7639a73115ffacea5ab7ccda1f8c75d7": {
       "assessment": {
         "gaps": [],
@@ -12487,6 +12517,36 @@
       "title": "Regional Road Safety Engineer - Kerry County Council",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-99ba28af70f6/candidate/so/pm/1/pl/3/opp/6851-Regional-Road-Safety-Engineer-Kerry-County-Council/en-GB"
     },
+    "56f95ae8f3f65e14c22f2c22fdaea25fc440a6c9f27a2c9c2bc81ac9bbefe52c": {
+      "assessment": {
+        "gaps": [
+          "No explicit civil engineering tasks or tools mentioned; unclear if role involves civil infrastructure"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy title and limited description do not provide sufficient evidence of civil engineering responsibilities such as roads, highways, or infrastructure design. Without explicit duties or required skills, it cannot be confidently matched to the specified civil domain.",
+        "relocation_fit": "medium",
+        "role_family": "engineer",
+        "score": 20,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "1a3bf6a33a1a8a09a981b52ca246cdb6a4c19185175e06a0e33efadc1c58099a",
+      "first_seen": "2026-11-28T21:54:18.450683+00:00",
+      "identity_key": "56f95ae8f3f65e14c22f2c22fdaea25fc440a6c9f27a2c9c2bc81ac9bbefe52c",
+      "last_seen": "2026-11-28T21:54:18.450698+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Karthik Ganapavarapu, MIET Senior Engineer at AtkinsRéalis",
+      "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BVzVk0TywT2avDlg0FlBYUA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3EZ93uylNOJYw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mx0m6hw9~ds-null-null&eid=uk2z7p-mx0m6hw9-ds&otpToken=YjdiYzczOWE0OWUwYzA4OTEzOTVjNTczNTBmYzlmMzFlZjM5ZjgxNmI4MGMzMTFjODU0ODAyNmZlZGNiZWFhNjUzMGE3N2VjNjIzNjMyZWE2MTQ5MGExNWM1ZmI5Njg4Yjg0YmExYTM3ZmFlMWU3NmZiOWYwYzA5YjJjM2QzNDdjNzAyOTBkYWFiMmJlZDk0ZTgsMiwx"
+    },
     "5738aacc9b84b1226f4ec637e8f1fea6c9e4311d7737b8bdc68ff8b32548fc31": {
       "assessment": {
         "gaps": [],
@@ -13611,6 +13671,38 @@
       "source": "PublicJobs",
       "title": "Senior Engineer - Kildare County Council",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/9506-Senior-Engineer-Kildare-County-Council/en-GB"
+    },
+    "60aa3a99298a117267406970774ded047afd1f8452f56f70eb417fc3593441cf": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit",
+          "lack of specific responsibilities",
+          "no clear evidence of highways/roads/transport infrastructure experience"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title is potentially relevant but lacks explicit civil domain evidence and requires more specific information about the role's responsibilities",
+        "relocation_fit": "medium",
+        "role_family": "project_manager",
+        "score": 40,
+        "source": "ai-cloudflare",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "dc9e86f544a4f59aaca935fdb2ec4af41dd7b06f1e5c3b9ced42e3bb98e7e2dc",
+      "first_seen": "2026-11-28T21:54:29.787728+00:00",
+      "identity_key": "60aa3a99298a117267406970774ded047afd1f8452f56f70eb417fc3593441cf",
+      "last_seen": "2026-11-28T21:54:29.787743+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Shubham Vishwakarma NHAI Project Manager Dedicated to…",
+      "url": "https://in.linkedin.com/comm/in/shubham-vishwakarma-a2011313a?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3B6R6ACEJUSEKCsj2kDZ6%2B3A%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2pPO0WSrzGJYw1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mx0qgt4g~zp-null-null&eid=uk2z7p-mx0qgt4g-zp&otpToken=MDI5ZjhkZWM4OWQ2MDQ3ZDg2MDVhMmYzNjZhNTE3NjFmODliZTMzODFjMTc4OGQwMzlkODY1MDViMDRkMzc0YmQyYTEwY2VhMjhkNWExNDFmNGU5MzY3OTIzZmFiZjQ5YjhhYjJjYWIwOGRjYmI1NWQ1YTkwZDU3ZjMxMzdiYjc1MmRkOWViYWYyYzY0OWFiZTQsMiwx"
     },
     "60e6ac799ff562fb533bfc76b40e3416f57a160d2269a2d2468abd964fa54966": {
       "assessment": {
@@ -28684,6 +28776,37 @@
       "title": "Project Manager",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000162125549-project-manager?oga=true"
     },
+    "be8c12ff0055209041fc3ca913ab2034678a1b09240fe5beb661f5b5590e46f8": {
+      "assessment": {
+        "gaps": [
+          "lack of explicit civil domain mention",
+          "insufficient information about job responsibilities and requirements"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The job title and description are not explicitly civil and lack specific details about the role's responsibilities and requirements",
+        "relocation_fit": "low",
+        "role_family": "engineer",
+        "score": 40,
+        "source": "ai-cloudflare",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "98e8095f755028f9079a6beee6420323b8442dc0d054d08600954725ddbd5934",
+      "first_seen": "2026-11-28T21:54:12.449693+00:00",
+      "identity_key": "be8c12ff0055209041fc3ca913ab2034678a1b09240fe5beb661f5b5590e46f8",
+      "last_seen": "2026-11-28T21:54:12.449708+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Karthik Ganapavarapu, MIET Senior Engineer at AtkinsRéalis 🎉 Excited to share that I have joined AtkinsRéalis as a Senior Engineer! I'm delighted to begin this new… see more 388 · 14 Comments",
+      "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BVzVk0TywT2avDlg0FlBYUA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3EZ93uylNOJYw1&trkEmail=eml-email_next_best_action_digest_01-2SX9uphYTZKv9M3EjTX4ag%3D%3D-0-6eU6LUUMvbABIxkn1bL%2BYA%3D%3D-null-uk2z7p~mx0m6hw9~ds-null-null&eid=uk2z7p-mx0m6hw9-ds&otpToken=YjdiYzczOWE0OWUwYzA4OTEzOTVjNTczNTBmYzlmMzFlZjM5ZjgxNmI4MGMzMTFjODU0ODAyNmZlZGNiZWFhNjUzMGE3N2VjNjIzNjMyZWE2MTQ5MGExNWM1ZmI5Njg4Yjg0YmExYTM3ZmFlMWU3NmZiOWYwYzA5YjJjM2QzNDdjNzAyOTBkYWFiMmJlZDk0ZTgsMiwx"
+    },
     "becb604dd7a29da92b6aa93c54b70743472c08a0614034b00e937a96e873c5c8": {
       "assessment": {
         "gaps": [],
@@ -29200,6 +29323,37 @@
       "source": "PublicJobs",
       "title": "Regional Road Safety Engineer - Kerry County Council",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-bab47017738e/candidate/so/pm/1/pl/3/opp/6851-Regional-Road-Safety-Engineer-Kerry-County-Council/en-GB"
+    },
+    "c308ff2ebf09abf131a73e3c8db8325b6df2ea747ca91c9efe0f7de5a812f5fa": {
+      "assessment": {
+        "gaps": [
+          "not a job vacancy",
+          "lacks relevant details"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The provided text is not a job vacancy but rather a social media post or update from an individual.",
+        "relocation_fit": "low",
+        "role_family": "not_applicable",
+        "score": 0,
+        "source": "ai-cloudflare",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "0cd4bb2969748b8135b9ed9a0ab0aeb796943d62111437db95ba759f02382cbc",
+      "first_seen": "2026-11-28T21:54:20.998933+00:00",
+      "identity_key": "c308ff2ebf09abf131a73e3c8db8325b6df2ea747ca91c9efe0f7de5a812f5fa",
+      "last_seen": "2026-11-28T21:54:20.998947+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Karthik Ganapavarapu, MIET Senior Engineer at AtkinsRéalis A meaningful chapter comes to an end. Today, I am signing off from Jacobs and looking forward to the next… see more 101 · 9 Comments",
+      "url": "https://www.linkedin.com/comm/feed/update/ugcPost:7521843654827651073?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BVzVk0TywT2avDlg0FlBYUA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3EZ93uylNOJYw1&trkEmail=eml-email_next_best_action_digest_01-2SX9uphYTZKv9M3EjTX4ag%3D%3D-0-QFi1iiLrpnOF7yh80g90Kw%3D%3D-null-uk2z7p~mx0m6hw9~ds-null-null&eid=uk2z7p-mx0m6hw9-ds&otpToken=YjdiYzczOWE0OWUwYzA4OTEzOTVjNTczNTBmYzlmMzFlZjM5ZjgxNmI4MGMzMTFjODU0ODAyNmZlZGNiZWFhNjUzMGE3N2VjNjIzNjMyZWE2MTQ5MGExNWM1ZmI5Njg4Yjg0YmExYTM3ZmFlMWU3NmZiOWYwYzA5YjJjM2QzNDdjNzAyOTBkYWFiMmJlZDk0ZTgsMiwx"
     },
     "c321b416aef4671db9054cee082272373630b2730c1a4fc08d70291e798addbe": {
       "assessment": {
@@ -32511,6 +32665,37 @@
       "title": "Engineering Infinity 214,303 followers",
       "url": "https://www.linkedin.com/comm/feed/update/share:7510121519948296192?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3B3Q2Fo6hvQv%2BqTE%2BgJldHxg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3lMD_t4tKhCcs1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~muzqpzmn~fd-null-null&eid=uk2z7p-muzqpzmn-fd&otpToken=ZmFhNTIxN2JlZmYwNjRlMjQ4ZTE5NTQ0ZGFmYTlmZjExNWMxY2ZmZWFlNGRlNTE0ZDFjNmU3MDJkZTA0YzRhZDRmMDU4ZTUyMWI5M2E3NjhmZDM4YmQ3MzhhNjFiNTU3YTc1MzAwMDcxYTdjM2E0NzBjYWYzZTM2YjQ1MTYwMDk2NWQ5OTNiNzkzNWFkZDJkODQsMiwx"
     },
+    "d9ad55bb8993b337f7a24b546e550534e797bafb99e6a7041478cfb18fe3bafa": {
+      "assessment": {
+        "gaps": [
+          "role is not in civil engineering domain",
+          "lack of relevant experience and skills in highways/roads/transport infrastructure"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The role is an Assistant Lecturer in Industrial Electrical Engineering, which is not related to civil engineering or highways/roads/transport infrastructure.",
+        "relocation_fit": "low",
+        "role_family": "non_civil_engineering_role",
+        "score": 0,
+        "source": "ai-cloudflare",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "eef2716c24c2c49ebaa5513ba6e52da2fc187619f04e5dfc62b3f40856b3278b",
+      "first_seen": "2026-11-28T21:54:04.451677+00:00",
+      "identity_key": "d9ad55bb8993b337f7a24b546e550534e797bafb99e6a7041478cfb18fe3bafa",
+      "last_seen": "2026-11-28T21:54:04.451692+00:00",
+      "location": "Donegal, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Assistant Lecturer Industrial Electrical Engineering",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-0df0e26cf03e/candidate/so/pm/1/pl/3/opp/11049-Assistant-Lecturer-Industrial-Electrical-Engineering/en-GB"
+    },
     "d9b3ca946de560afd14cd69e67759e0e906ea93c63f0f8ba4a4440c7d6e45150": {
       "assessment": {
         "gaps": [
@@ -34371,6 +34556,36 @@
       "title": "Electrical Engineering",
       "url": "https://jobs.arup.com/jobs/37250/other-jobs-matching/location-and-category"
     },
+    "e4ca7c3a702786af8ac1ebc04625aafc7e053d8231a38f69cb832b14eb6d3db7": {
+      "assessment": {
+        "gaps": [
+          "No civil-specific duties or skill requirements provided; title alone is insufficient to determine civil relevance"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy title and limited information do not provide evidence of civil engineering responsibilities such as roads, highways, or construction site work. Without explicit duties or required skills, it cannot be confirmed as a civil role.",
+        "relocation_fit": "medium",
+        "role_family": "engineer",
+        "score": 20,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "1a3bf6a33a1a8a09a981b52ca246cdb6a4c19185175e06a0e33efadc1c58099a",
+      "first_seen": "2026-11-28T21:54:26.798014+00:00",
+      "identity_key": "e4ca7c3a702786af8ac1ebc04625aafc7e053d8231a38f69cb832b14eb6d3db7",
+      "last_seen": "2026-11-28T21:54:26.798029+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Karthik Ganapavarapu, MIET Senior Engineer at AtkinsRéalis",
+      "url": "https://www.linkedin.com/comm/feed/update/ugcPost:7521843654827651073?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BVzVk0TywT2avDlg0FlBYUA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3EZ93uylNOJYw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mx0m6hw9~ds-null-null&eid=uk2z7p-mx0m6hw9-ds&otpToken=YjdiYzczOWE0OWUwYzA4OTEzOTVjNTczNTBmYzlmMzFlZjM5ZjgxNmI4MGMzMTFjODU0ODAyNmZlZGNiZWFhNjUzMGE3N2VjNjIzNjMyZWE2MTQ5MGExNWM1ZmI5Njg4Yjg0YmExYTM3ZmFlMWU3NmZiOWYwYzA5YjJjM2QzNDdjNzAyOTBkYWFiMmJlZDk0ZTgsMiwx"
+    },
     "e4d2cde0370885f70ee391aea7b86f93ba9d54c5b01da2facb6a8e98e2172a2c": {
       "assessment": {
         "gaps": [
@@ -34940,6 +35155,36 @@
       "source": "SYSTRA",
       "title": "Survey Engineer K3 – MML 5,9&7A- Mumbai",
       "url": "https://www.systra.com/ireland/job-offers/survey-engineer-k3-mml-597a-mumbai-en-10835"
+    },
+    "e8b7f5285ff2fe0c52bb0f5001dda7b16d22b53b75913d84a25f40be4a2f9bed": {
+      "assessment": {
+        "gaps": [
+          "Academic teaching role does not match civil infrastructure project experience"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy is for an Assistant Lecturer in Civil Engineering, an academic teaching role, which does not align with the candidate’s experience in highways, roads, transport infrastructure design, construction supervision, and related civil engineering duties. The role lacks the required civil‑engineering project responsibilities and therefore does not match the specified civil infrastructure engineer profile.",
+        "relocation_fit": "medium",
+        "role_family": "civil_infrastructure_engineer",
+        "score": 0,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "77ca301368051f98f50a08bb3686ed0d24bef9915328db2118d25059655dfa70",
+      "first_seen": "2026-11-28T21:54:09.919834+00:00",
+      "identity_key": "e8b7f5285ff2fe0c52bb0f5001dda7b16d22b53b75913d84a25f40be4a2f9bed",
+      "last_seen": "2026-11-28T21:54:09.919850+00:00",
+      "location": "Sligo, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Assistant Lecturer in Civil Engineering",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-0df0e26cf03e/candidate/so/pm/1/pl/3/opp/11046-Assistant-Lecturer-in-Civil-Engineering/en-GB"
     },
     "e8e3d88e8d4760e0567aa18837199ddd4c8eb79fd3e272e71539c057d353e2b8": {
       "assessment": {
@@ -38857,6 +39102,6 @@
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BAvzHvPssQ6aelmqZ1Ndawg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2Zh0lUaREOHcw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mwxraseg~ht-null-null&eid=uk2z7p-mwxraseg-ht&otpToken=OGRlNTEwNWEwZjQ2ZDcyZTNmN2E0YzNlZTRkMTQ0YTNlMzQwNDJmM2U3NmExZTVjMzYxNmUwNzhhNDhkOWY4NWE3YTlkZjEwZDA0NzFlYTU5ZmU2MjE0MjhjMmNmNzBiZWM1MDkwNTU3NmQ2MmU2YzZmNjIyMzIwZjVlZjA4YzE5YzI4ZjM5OTk5NWQzNWQ4NzIsMiwx"
     }
   },
-  "updated_at": "2026-11-28T10:46:33.900578+00:00",
+  "updated_at": "2026-11-28T21:54:29.816103+00:00",
   "version": 3
 }
