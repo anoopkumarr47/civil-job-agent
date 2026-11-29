@@ -10832,6 +10832,40 @@
       "title": "Senior BIM Engineer",
       "url": "https://www.systra.com/ireland/job-offers/senior-bim-engineer-en-6626"
     },
+    "47b9c9d177a4b7648879b0bb584f43840dbc3f741784745041c99aaf0abbacd5": {
+      "assessment": {
+        "gaps": [
+          "fixed-term duration is unclear; verify the two-year Critical Skills offer requirement"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "medium",
+        "role_family": "project_engineer",
+        "score": 84,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "civil-domain evidence: civil engineering, civil engineer, site inspection, construction site",
+          "site inspection",
+          "quality control"
+        ]
+      },
+      "company": "AECOM",
+      "content_hash": "b9ced0ba11c826ce7ab63f30bb4e377212d3d5b49f58b0d4dbeaf1fb5e81d2c4",
+      "first_seen": "2026-11-29T21:57:22.517485+00:00",
+      "identity_key": "47b9c9d177a4b7648879b0bb584f43840dbc3f741784745041c99aaf0abbacd5",
+      "last_seen": "2026-11-29T21:57:22.517498+00:00",
+      "location": "Dublin, County Dublin, ie",
+      "notified_at": "2026-11-29T21:57:36.765169+00:00",
+      "notified_hash": "b9ced0ba11c826ce7ab63f30bb4e377212d3d5b49f58b0d4dbeaf1fb5e81d2c4",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "AECOM",
+      "title": "Project Engineer-Infrastructure",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000164187359-project-engineer-infrastructure?oga=true"
+    },
     "48611b9c77fd207a19fb20627f7ea2c0c484d53484d6b58f7fefc8a90bba0b63": {
       "assessment": {
         "gaps": [
@@ -12292,33 +12326,26 @@
     "53ac1a491e85f3c9e54b5b9b63ce414a80d3531c4d47a52e544a98b2e4c26260": {
       "assessment": {
         "gaps": [
-          "civil engineering",
-          "road design",
-          "detailed design",
-          "alignment design",
-          "construction/site supervision",
-          "QA/QC and contractor/consultant/utility coordination"
+          "No highway/road design or alignment work mentioned",
+          "No Civil 3D/AutoCAD specific duties",
+          "No transport infrastructure or road safety responsibilities"
         ],
         "hard_reject": false,
         "matched": false,
-        "permit_path": "unclear",
+        "permit_path": "not_eligible",
         "provisional": false,
-        "reason": "Lack of direct civil-domain evidence and potential mismatch with required specialization (UG Structures)",
+        "reason": "The vacancy title and description focus on general infrastructure and structural engineering (e.g., bridges, viaducts, buildings) without evidence of highway/road design, Civil 3D usage, or transport infrastructure responsibilities required for the candidate.",
         "relocation_fit": "low",
         "role_family": "civil_infrastructure_engineer",
-        "score": 20,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "transport infrastructure",
-          "highways",
-          "drainage"
-        ]
+        "score": 0,
+        "source": "ai-groq_primary",
+        "strengths": []
       },
       "company": "",
-      "content_hash": "a272c8faa1d9e7683761f99388daa6ab9f4e82a94b90bde2bb8bfc0bd1b1e67d",
+      "content_hash": "0acfca4dd19aeed07215508f34789c924f21d7e43182f0e9fd050949296691f4",
       "first_seen": "2026-11-27T11:09:50.277963+00:00",
       "identity_key": "53ac1a491e85f3c9e54b5b9b63ce414a80d3531c4d47a52e544a98b2e4c26260",
-      "last_seen": "2026-11-29T10:50:27.702499+00:00",
+      "last_seen": "2026-11-29T21:57:18.554334+00:00",
       "location": "Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -17420,26 +17447,30 @@
     "79f9f4a28cfd5611d27b7c542023f79e2508d8529ba091c5f680b7761019d052": {
       "assessment": {
         "gaps": [
-          "Lack of highway/road design experience",
-          "No mention of Civil 3D or AutoCAD alignment work",
-          "No evidence of DPRs, BOQ, or construction supervision in road context"
+          "specialization in UG structures may not match CV",
+          "lack of explicit civil engineering duties",
+          "potential mismatch with required experience and skills"
         ],
         "hard_reject": false,
         "matched": false,
         "permit_path": "unclear",
         "provisional": false,
-        "reason": "The vacancy title and description focus on general civil engineering and structural services rather than specific highway/road design, Civil 3D, or detailed alignment work required for the candidate. No evidence of road/highway projects or the specialized skills listed in the profile.",
-        "relocation_fit": "medium",
+        "reason": "Lack of direct civil-domain evidence and potential mismatch with required specialization",
+        "relocation_fit": "low",
         "role_family": "civil_infrastructure_engineer",
         "score": 20,
-        "source": "ai-groq_primary",
-        "strengths": []
+        "source": "ai-cloudflare",
+        "strengths": [
+          "transport infrastructure",
+          "highways",
+          "drainage"
+        ]
       },
       "company": "",
-      "content_hash": "d731eee97f3bb0210b3e4ed81a22058a29b2050e2a280232c1d71da0292079da",
+      "content_hash": "44eb1467aabe41d6a039643cead8e6965b9b2b5d653e9eda17d971b6ddce2b99",
       "first_seen": "2026-11-27T11:09:43.432387+00:00",
       "identity_key": "79f9f4a28cfd5611d27b7c542023f79e2508d8529ba091c5f680b7761019d052",
-      "last_seen": "2026-11-29T10:50:27.701356+00:00",
+      "last_seen": "2026-11-29T21:57:13.173591+00:00",
       "location": "Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -20271,6 +20302,36 @@
       "title": "Executive Engineer",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-423dd989250d/candidate/so/pm/1/pl/3/opp/8620-Executive-Engineer/en-GB"
     },
+    "8d44f9582ef169ec5516c5500990bd31829ad980de3babe32e12529d7ba7867e": {
+      "assessment": {
+        "gaps": [
+          "Academic teaching role does not match civil infrastructure project experience"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy is for an Assistant Lecturer in Civil Engineering, an academic teaching role, which does not align with the candidate’s experience in highways, roads, transport infrastructure design, construction supervision, and related civil engineering duties. The role lacks the required civil‑engineering project responsibilities and therefore does not match the specified civil domain criteria.",
+        "relocation_fit": "medium",
+        "role_family": "civil_infrastructure_engineer",
+        "score": 0,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "77ca301368051f98f50a08bb3686ed0d24bef9915328db2118d25059655dfa70",
+      "first_seen": "2026-11-29T21:57:35.255961+00:00",
+      "identity_key": "8d44f9582ef169ec5516c5500990bd31829ad980de3babe32e12529d7ba7867e",
+      "last_seen": "2026-11-29T21:57:35.255974+00:00",
+      "location": "Sligo, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Assistant Lecturer in Civil Engineering",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-4e77045feae1/candidate/so/pm/1/pl/3/opp/11046-Assistant-Lecturer-in-Civil-Engineering/en-GB"
+    },
     "8d5c84221872a8fcb18a22ac1b9e53a3c6643b8ea666ed7cbc1a0f69599dac30": {
       "assessment": {
         "gaps": [
@@ -23017,6 +23078,36 @@
       "source": "JobsIreland",
       "title": "Job Details",
       "url": "https://jobsireland.ie/en-US/job-Details?id=2470535"
+    },
+    "9bca86535a600e0e1ef070fca5da7f786c593b2a1be77becb36586378f773546": {
+      "assessment": {
+        "gaps": [
+          "civil domain evidence missing"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy is for an HSE Engineer, which focuses on health, safety, and environmental management rather than civil engineering duties such as road/highway design, Civil 3D, or construction supervision. No evidence of civil‑engineering responsibilities is present, so it does not match the required civil domain profile.",
+        "relocation_fit": "low",
+        "role_family": "none",
+        "score": 0,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "46f4b3994bab452e3a1f110ec6bd97395b5265411b3274c5e572db7c339918be",
+      "first_seen": "2026-11-29T21:57:10.048207+00:00",
+      "identity_key": "9bca86535a600e0e1ef070fca5da7f786c593b2a1be77becb36586378f773546",
+      "last_seen": "2026-11-29T21:57:10.048221+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "SYSTRA",
+      "title": "HSE Engineer -Lead -Section 2",
+      "url": "https://www.systra.com/ireland/job-offers/hse-engineer-lead-section-2-en-11434"
     },
     "9bf2a09b37cc505dcd77eb3aa900ce728ae2a719543c9d78b30d58a085b4746a": {
       "assessment": {
@@ -30890,6 +30981,37 @@
       "title": "Bridge Inspection and Assessment Engineer",
       "url": "https://roughan-and-odonovan.hirehive.com/bridge-inspection-and-assessment-engineer-dublin-8pLbuF"
     },
+    "cdcf6ffab5414c30f4cf29613952bee8ed895ea2cc1c42e1c86194d05a17f877": {
+      "assessment": {
+        "gaps": [
+          "role is not in civil engineering domain",
+          "lack of relevant experience and skills in highways/roads/transport infrastructure"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The role is an Assistant Lecturer in Industrial Electrical Engineering, which is not related to civil engineering or highways/roads/transport infrastructure.",
+        "relocation_fit": "low",
+        "role_family": "non_civil_engineering_role",
+        "score": 0,
+        "source": "ai-cloudflare",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "eef2716c24c2c49ebaa5513ba6e52da2fc187619f04e5dfc62b3f40856b3278b",
+      "first_seen": "2026-11-29T21:57:30.019633+00:00",
+      "identity_key": "cdcf6ffab5414c30f4cf29613952bee8ed895ea2cc1c42e1c86194d05a17f877",
+      "last_seen": "2026-11-29T21:57:30.019647+00:00",
+      "location": "Donegal, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Assistant Lecturer Industrial Electrical Engineering",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-4e77045feae1/candidate/so/pm/1/pl/3/opp/11049-Assistant-Lecturer-Industrial-Electrical-Engineering/en-GB"
+    },
     "ce05c7254c5d843116993096765068171365cc36d44b699a50dbab728c9fb575": {
       "assessment": {
         "gaps": [
@@ -36713,6 +36835,36 @@
       "title": "Site Engineer",
       "url": "https://www.linkedin.com/comm/widgets/promo?lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BF10uNw7KQMeRJFyUhqNDfQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2e5hvFvbUarcs1&trkEmail=eml-email_network_conversations_01-widget~promo~v1-0-footer~link-null-uk2z7p~muofhi2b~d6-null-null&eid=uk2z7p-muofhi2b-d6&otpToken=N2IxMWUzYWVkNzcxMGVhMDMwYWZjYWY5NGY5MmJmODkxNWY4YjQ5NGUzMzljNTAxNzk4MjY1MTZjZjk4OThmNWJkY2UxNzVkN2EyZWNlYzFlYTdhNjNlOTY0ZDQ2ZDdmMjc1NzVlMWEyZDVkMjFjNjI4MmIwYjVmNDkyNGRlOThkZjMyOTg3YjVkMDNkMTA2NmUsMiwx"
     },
+    "f07f2d91121c9f56e2f11d356f9b11899c0139e8d3a6d4dcc09650f8a1c8dfc1": {
+      "assessment": {
+        "gaps": [
+          "No civil engineering responsibilities; no mention of Civil 3D, AutoCAD, alignment design, DPRs, or construction supervision."
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The position is an academic assistant staff officer in a faculty of engineering and computing, with no explicit civil engineering duties such as roads, highways, or construction. It does not match the required civil domain expertise.",
+        "relocation_fit": "low",
+        "role_family": "academic_engineering_role",
+        "score": 20,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "633ef12c69fd4abe2be3dae0e160af7766aa0ffd73967f35d1e42160f7cb3c3d",
+      "first_seen": "2026-11-29T21:57:26.850782+00:00",
+      "identity_key": "f07f2d91121c9f56e2f11d356f9b11899c0139e8d3a6d4dcc09650f8a1c8dfc1",
+      "last_seen": "2026-11-29T21:57:26.850795+00:00",
+      "location": "Galway, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Assistant Staff Officer - Faculty of Engineering & Computing",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-4e77045feae1/candidate/so/pm/1/pl/3/opp/11050-Assistant-Staff-Officer-Faculty-of-Engineering-Computing/en-GB"
+    },
     "f0a8d3b4311afab88d57270da9c0820538670385b7c8cb26629b5fc96397c206": {
       "assessment": {
         "gaps": [
@@ -39230,6 +39382,6 @@
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BAvzHvPssQ6aelmqZ1Ndawg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2Zh0lUaREOHcw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mwxraseg~ht-null-null&eid=uk2z7p-mwxraseg-ht&otpToken=OGRlNTEwNWEwZjQ2ZDcyZTNmN2E0YzNlZTRkMTQ0YTNlMzQwNDJmM2U3NmExZTVjMzYxNmUwNzhhNDhkOWY4NWE3YTlkZjEwZDA0NzFlYTU5ZmU2MjE0MjhjMmNmNzBiZWM1MDkwNTU3NmQ2MmU2YzZmNjIyMzIwZjVlZjA4YzE5YzI4ZjM5OTk5NWQzNWQ4NzIsMiwx"
     }
   },
-  "updated_at": "2026-11-29T10:50:45.654363+00:00",
+  "updated_at": "2026-11-29T21:57:36.765187+00:00",
   "version": 3
 }
