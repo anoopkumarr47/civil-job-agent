@@ -14874,6 +14874,37 @@
       "title": "Site Engineer",
       "url": "https://www.linkedin.com/comm/widgets/promo?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BXXxyzhfMT7iMh9825HTXOg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0dGLdL1UWalss1&trkEmail=eml-email_pymk_02-widget~promo~v1-0-footer~link-null-uk2z7p~muipq4jv~65-null-null&eid=uk2z7p-muipq4jv-65&otpToken=NTlhYzVlNGJkOWY5ZGRmYjg3ZTMwNjVmNzE0NDk1MGYyMWRlNTAzYTJhMmQxMTNjYjUyNmNmNjZmM2M3NWJmZTQzY2U4MzQwYmNjMjVhNmU3YjNlNjVjMjg0YTVhMWMxZjdhNzNmYWQyOWYwNGIxZDQzNmZiNDdkZWE3OTE3MTAzZjg5MDQ0MjAyZjg1NDRiMmIsMiwx"
     },
+    "63f271ccaf4a6368ef49de41870aadca53c6c2018cd3c337b501f449ceb36f3d": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "high",
+        "role_family": "highway_engineer",
+        "score": 100,
+        "source": "deterministic",
+        "strengths": [
+          "civil-domain evidence: highway",
+          "highway"
+        ]
+      },
+      "company": "",
+      "content_hash": "a65575d65fcb7c515b7d803455452c86026322d29baa0f202b06086c5f02590c",
+      "first_seen": "2026-12-04T22:11:04.825070+00:00",
+      "identity_key": "63f271ccaf4a6368ef49de41870aadca53c6c2018cd3c337b501f449ceb36f3d",
+      "last_seen": "2026-12-04T22:11:04.825074+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-04T22:11:05.807096+00:00",
+      "notified_hash": "a65575d65fcb7c515b7d803455452c86026322d29baa0f202b06086c5f02590c",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Assistant Highway Engineer",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7533049385920909312?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533049385920909312&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=V8VhWKsxQnSgofJ6Wb5C1g%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BV8VhWKsxQnSgofJ6Wb5C1g%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2L47GN020SSIw1&trkEmail=eml-email_network_conversations_01-truncated~share~message-0-see~more-null-uk2z7p~mx9fe8qt~dt-null-null&eid=uk2z7p-mx9fe8qt-dt&otpToken=NDM2NzZmODYxNDliY2EyZmE1YzliMTA4ZmIwZjA0NmQ3NjhmNDI1Mzk2NDE4ZjdkMzg3NjdmMTcyMDVjYTE1YmVmZmEwNmQ2ZGIwYTIwMWYzMjNlNzhkZDY2NzMwYzNjNmUyODdlOWMyNTE5MDgyZGE4NGRmMDM0MTg5ZjFiZDc1NzM3M2FiOTVkODIxMWFkY2UsMiwx"
+    },
     "6499f2b3f2b04d6cd0178040ca91190417b4c472e24a18c4efdf95674a6ee56d": {
       "assessment": {
         "gaps": [
@@ -16690,6 +16721,37 @@
       "source": "LinkedIn",
       "title": "Nihar Swain Assistant Bridge Engineer",
       "url": "https://in.linkedin.com/comm/in/nihar-swain-94276a97?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BIsDQY163RUGn9G0rTOMAyA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3rYFA8vQoy-ss1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mvo9s5rs~2u-null-null&eid=uk2z7p-mvo9s5rs-2u&otpToken=YjMwNmM3OTdjOGI1ZDJiZmJjYjJiZGU2YzBkZmZhNzk2YjM2NjIwOTc2NjdkZWNjOGFkZGZmYzQxMDYxNDQ2MWZiZWVjOGYyYmY4NDkzOGEwNmJkYjczOGJiMGQxOTNmMzA1ZjdmY2I5YjdjNTk3MGI5NWM5NGJjNjk2OTk0MGE0NWZiM2Y4MzlkYWJlYTc1MjIsMiwx"
+    },
+    "6f4e4e7ba9319e4949f737b6747b8659aeb0e9605de3b8ba5ecd35c76c001274": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "high",
+        "role_family": "pavement_engineer",
+        "score": 96,
+        "source": "deterministic",
+        "strengths": [
+          "civil-domain evidence: pavement",
+          "pavement"
+        ]
+      },
+      "company": "",
+      "content_hash": "a54552470bc25a29682c4c03f0063ae0930965785bc6a1e83be307a108606bfb",
+      "first_seen": "2026-12-04T22:11:04.826672+00:00",
+      "identity_key": "6f4e4e7ba9319e4949f737b6747b8659aeb0e9605de3b8ba5ecd35c76c001274",
+      "last_seen": "2026-12-04T22:11:04.826674+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-04T22:11:05.807469+00:00",
+      "notified_hash": "a54552470bc25a29682c4c03f0063ae0930965785bc6a1e83be307a108606bfb",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Venkatesh P. Deputy Lead Pavement Engineer at Jacobs | Formerly…",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7532415888919195650?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7532415888919195650&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=V8VhWKsxQnSgofJ6Wb5C1g%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BV8VhWKsxQnSgofJ6Wb5C1g%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2L47GN020SSIw1&trkEmail=eml-email_network_conversations_01-network_post-0-actor_card-null-uk2z7p~mx9fe8qt~dt-null-null&eid=uk2z7p-mx9fe8qt-dt&otpToken=NDM2NzZmODYxNDliY2EyZmE1YzliMTA4ZmIwZjA0NmQ3NjhmNDI1Mzk2NDE4ZjdkMzg3NjdmMTcyMDVjYTE1YmVmZmEwNmQ2ZGIwYTIwMWYzMjNlNzhkZDY2NzMwYzNjNmUyODdlOWMyNTE5MDgyZGE4NGRmMDM0MTg5ZjFiZDc1NzM3M2FiOTVkODIxMWFkY2UsMiwx"
     },
     "6f864ce998a54ca351be9e273cd397e2375a88e5d4cdbe8e9f48fd33869c7042": {
       "assessment": {
@@ -20898,6 +20960,37 @@
       "title": "Sanitary/ Plumbing Engineer",
       "url": "https://www.systra.com/ireland/job-offers/sanitary-plumbing-engineer-en-9677"
     },
+    "8b207b3105dc4e8c94d74a183348aa0c2f45925ef02141346256030cffb64f5f": {
+      "assessment": {
+        "gaps": [
+          "No civil engineering responsibilities mentioned",
+          "No mention of Civil 3D, AutoCAD, alignment design, DPRs, or construction supervision"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy is for an Engineer Grade 1 in the Irish Prison Service, with no explicit civil engineering duties such as roads, highways, or construction site supervision. The role appears to be a general engineering position within a correctional facility, lacking the required civil domain evidence.",
+        "relocation_fit": "low",
+        "role_family": "ambiguous_engineering_role",
+        "score": 20,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "3f5762f17aa1b2e88316dabe8acf44f83a4c30598b91dced9d7ff566ae65f92d",
+      "first_seen": "2026-12-04T22:11:01.085553+00:00",
+      "identity_key": "8b207b3105dc4e8c94d74a183348aa0c2f45925ef02141346256030cffb64f5f",
+      "last_seen": "2026-12-04T22:11:01.085567+00:00",
+      "location": "Longford, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Engineer Grade 1",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-f335497d5a08/candidate/so/pm/1/pl/3/opp/11365-Engineer-Grade-1/en-GB"
+    },
     "8b5e8a93d0ee3534b04f9a01d4c424c507a56d0d7e7af07523a822574bd311f9": {
       "assessment": {
         "gaps": [
@@ -23584,6 +23677,40 @@
       "title": "Lead Structural Engineer",
       "url": "https://www.systra.com/ireland/job-offers/lead-structural-engineer-en-11018"
     },
+    "9928dd2567f1aa222a9058cbda6b34848f56f00ac2e0ef5091b590f02d500c32": {
+      "assessment": {
+        "gaps": [
+          "geotechnical specialism is outside the strongest highways/roads CV evidence",
+          "Chartered status is mentioned; verify whether essential or desirable",
+          "role has a strong focus on geotechnical design, which is not the strongest CV evidence"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "Role has a geotechnical-design specialism outside the strongest CV evidence, which is focused on highways/roads/transport infrastructure",
+        "relocation_fit": "low",
+        "role_family": "geotechnical_engineer",
+        "score": 40,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "civil-domain evidence: civil engineering, infrastructure, transport infrastructure, earthworks"
+        ]
+      },
+      "company": "AECOM",
+      "content_hash": "52202ff6044c7c168f1e1f98bbb3659cc9fd1424e6323d54208cf2306a1d9884",
+      "first_seen": "2026-12-04T22:10:57.162041+00:00",
+      "identity_key": "9928dd2567f1aa222a9058cbda6b34848f56f00ac2e0ef5091b590f02d500c32",
+      "last_seen": "2026-12-04T22:10:57.162055+00:00",
+      "location": "Dublin, ie",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "AECOM",
+      "title": "Senior Geotechnical Engineer",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000165311189-senior-geotechnical-engineer?oga=true"
+    },
     "9950826bcd1387432b53202e83b915015e68c9af4527e54c082a261c5dcc74fd": {
       "assessment": {
         "gaps": [
@@ -25029,6 +25156,37 @@
       "title": "Lead Engineer – Geotechnical (Delhi,Bangalore)",
       "url": "https://www.systra.com/ireland/job-offers/lead-engineer-geotechnical-delhibangalore-en-10594"
     },
+    "a163c70c1d058215a534848497796ac9e8930bc2bfe1c01fde14489b30b0fb3b": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "high",
+        "role_family": "highway_engineer",
+        "score": 100,
+        "source": "deterministic",
+        "strengths": [
+          "civil-domain evidence: highway",
+          "highway"
+        ]
+      },
+      "company": "",
+      "content_hash": "0145d1a1b9fddef27acfad29d3f1de1904a9d0aef160a267137b7919b5598c95",
+      "first_seen": "2026-12-04T22:11:04.824452+00:00",
+      "identity_key": "a163c70c1d058215a534848497796ac9e8930bc2bfe1c01fde14489b30b0fb3b",
+      "last_seen": "2026-12-04T22:11:04.824456+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-04T22:11:05.807366+00:00",
+      "notified_hash": "0145d1a1b9fddef27acfad29d3f1de1904a9d0aef160a267137b7919b5598c95",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Suggested for you Vishal Malhotra General Manager - Business Development at M/s Sterling… Follow #Vacancy Urgent requirement for Assistant Highway Engineer & Assistant Quality cum Material Engineer for… see more 101 · 5 ",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7533049385920909312?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533049385920909312&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=V8VhWKsxQnSgofJ6Wb5C1g%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BV8VhWKsxQnSgofJ6Wb5C1g%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2L47GN020SSIw1&trkEmail=eml-email_network_conversations_01-network~post-0-wrapper~link-null-uk2z7p~mx9fe8qt~dt-null-null&eid=uk2z7p-mx9fe8qt-dt&otpToken=NDM2NzZmODYxNDliY2EyZmE1YzliMTA4ZmIwZjA0NmQ3NjhmNDI1Mzk2NDE4ZjdkMzg3NjdmMTcyMDVjYTE1YmVmZmEwNmQ2ZGIwYTIwMWYzMjNlNzhkZDY2NzMwYzNjNmUyODdlOWMyNTE5MDgyZGE4NGRmMDM0MTg5ZjFiZDc1NzM3M2FiOTVkODIxMWFkY2UsMiwx"
+    },
     "a16ae93b55ce229fcdf10601e425e5d4228ba8f47c898f9d672237f46d59cf0f": {
       "assessment": {
         "gaps": [
@@ -25653,26 +25811,24 @@
     "a481cb72cb6fdf9b1ef978184a873c23954bb1fe911fb65a9509c84199d514f1": {
       "assessment": {
         "gaps": [
-          "No explicit mention of highways/roads/transport infrastructure work",
-          "No evidence of Civil 3D/AutoCAD usage",
-          "No details on alignment design, DPRs, BOQ, QA/QC, or site supervision"
+          "No clear mention of roads/highways, Civil 3D/AutoCAD usage, alignment design, DPRs, BOQ, construction supervision, QA/QC, or contractor coordination."
         ],
         "hard_reject": false,
         "matched": false,
         "permit_path": "unclear",
         "provisional": false,
-        "reason": "The vacancy description provides only generic search results and no concrete evidence of civil‑engineering duties such as highways, roads, Civil 3D, alignment design, or construction supervision. Without specific role responsibilities, it cannot be confirmed as a match for a B.Tech Civil Engineer with 6.5+ years in highways/roads/transport infrastructure.",
-        "relocation_fit": "low",
+        "reason": "Vacancy lacks specific civil engineering duties, tools, or project details; insufficient evidence to confirm a civil infrastructure role.",
+        "relocation_fit": "medium",
         "role_family": "civil_infrastructure_engineer",
-        "score": 30,
+        "score": 0,
         "source": "ai-groq_primary",
         "strengths": []
       },
       "company": "",
-      "content_hash": "2b104b18597590112c87066a52b7da4e70fe8a1bccd6dac5d45199c68c4ee6ab",
+      "content_hash": "d8ca08bb78a6b13df9895c82d5248382aafcecef7ce326c5a16db7d1da1336e9",
       "first_seen": "2026-12-02T12:39:47.861171+00:00",
       "identity_key": "a481cb72cb6fdf9b1ef978184a873c23954bb1fe911fb65a9509c84199d514f1",
-      "last_seen": "2026-12-04T13:48:05.049532+00:00",
+      "last_seen": "2026-12-04T22:10:52.671480+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -25819,6 +25975,38 @@
       "source": "PublicJobs",
       "title": "Assistant Engineer",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a0b9ede3bcf5/candidate/so/pm/1/pl/3/opp/9489-Assistant-Engineer/en-GB"
+    },
+    "a5fcf36e88de3e4b793fc58331f29de9342bd4ae2ccb2110638378008115fb89": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "high",
+        "role_family": "pavement_engineer",
+        "score": 100,
+        "source": "deterministic",
+        "strengths": [
+          "civil-domain evidence: highway, pavement",
+          "highway",
+          "pavement"
+        ]
+      },
+      "company": "",
+      "content_hash": "cb2198143bb6dc1656e906ea1d9b25d097ce8fc647023e6693d2b84cb8fc0af3",
+      "first_seen": "2026-12-04T22:11:04.826065+00:00",
+      "identity_key": "a5fcf36e88de3e4b793fc58331f29de9342bd4ae2ccb2110638378008115fb89",
+      "last_seen": "2026-12-04T22:11:04.826067+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-04T22:11:05.807245+00:00",
+      "notified_hash": "cb2198143bb6dc1656e906ea1d9b25d097ce8fc647023e6693d2b84cb8fc0af3",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Suggested for you Venkatesh P. Deputy Lead Pavement Engineer at Jacobs | Formerly… Follow Highway Engineers with 4–8 years of experience. Candidates with prior experience working on international… see more 52 · 6 Comment",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7532415888919195650?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7532415888919195650&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=V8VhWKsxQnSgofJ6Wb5C1g%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3BV8VhWKsxQnSgofJ6Wb5C1g%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2L47GN020SSIw1&trkEmail=eml-email_network_conversations_01-network~post-0-wrapper~link-null-uk2z7p~mx9fe8qt~dt-null-null&eid=uk2z7p-mx9fe8qt-dt&otpToken=NDM2NzZmODYxNDliY2EyZmE1YzliMTA4ZmIwZjA0NmQ3NjhmNDI1Mzk2NDE4ZjdkMzg3NjdmMTcyMDVjYTE1YmVmZmEwNmQ2ZGIwYTIwMWYzMjNlNzhkZDY2NzMwYzNjNmUyODdlOWMyNTE5MDgyZGE4NGRmMDM0MTg5ZjFiZDc1NzM3M2FiOTVkODIxMWFkY2UsMiwx"
     },
     "a601a33e1b6bae42a3e58cfe371e7278a03d32b52bd5515cb87155ebf2f640de": {
       "assessment": {
@@ -26471,6 +26659,38 @@
       "source": "Roughan O'Donovan",
       "title": "Resident Engineer",
       "url": "https://roughan-and-odonovan.hirehive.com/resident-engineer-limerick-hMYY6K"
+    },
+    "a9642d51588d6203bb7334af76dd1c106b29354a502cd2893925007eef8b92a7": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit; lack of specific civil engineering duties; no mention of required skills like Civil 3D, AutoCAD, or alignment design"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title is potentially relevant but the civil domain is ambiguous, and the vacancy text lacks specific evidence of civil engineering duties, such as roads/highways, transport infrastructure, or Civil 3D/AutoCAD experience.",
+        "relocation_fit": "medium",
+        "role_family": "assistant_engineer",
+        "score": 40,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "permanent role"
+        ]
+      },
+      "company": "",
+      "content_hash": "2464ebe88c320e2663cf3d3f45310dac8bc71fa02a309abeb25130c94344dc4b",
+      "first_seen": "2026-12-04T22:11:04.820344+00:00",
+      "identity_key": "a9642d51588d6203bb7334af76dd1c106b29354a502cd2893925007eef8b92a7",
+      "last_seen": "2026-12-04T22:11:04.820359+00:00",
+      "location": "Leitrim, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Assistant Engineer",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-f335497d5a08/candidate/so/pm/1/pl/3/opp/11398-Assistant-Engineer/en-GB"
     },
     "a9b4209eb011661d2751f33b1108e6e185704092a0c4e2c4dc71b2d22dfebe14": {
       "assessment": {
@@ -41254,6 +41474,6 @@
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BAvzHvPssQ6aelmqZ1Ndawg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2Zh0lUaREOHcw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mwxraseg~ht-null-null&eid=uk2z7p-mwxraseg-ht&otpToken=OGRlNTEwNWEwZjQ2ZDcyZTNmN2E0YzNlZTRkMTQ0YTNlMzQwNDJmM2U3NmExZTVjMzYxNmUwNzhhNDhkOWY4NWE3YTlkZjEwZDA0NzFlYTU5ZmU2MjE0MjhjMmNmNzBiZWM1MDkwNTU3NmQ2MmU2YzZmNjIyMzIwZjVlZjA4YzE5YzI4ZjM5OTk5NWQzNWQ4NzIsMiwx"
     }
   },
-  "updated_at": "2026-12-04T13:48:49.429599+00:00",
+  "updated_at": "2026-12-04T22:11:05.807472+00:00",
   "version": 3
 }
