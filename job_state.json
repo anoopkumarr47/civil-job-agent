@@ -8618,6 +8618,39 @@
       "title": "Lead QA/QC Engineer",
       "url": "https://www.systra.com/ireland/job-offers/qa-qc-engineer-senior-en-8398"
     },
+    "33c62f0bf932cebbb742bd521be89bda8923adaf84ccfba4779d6be6a7804381": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit",
+          "lack of specific details about civil engineering duties"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title is potentially relevant but the civil domain is ambiguous and requires further review. The job description lacks specific details about civil engineering, roads/highways, transport infrastructure, or other relevant areas.",
+        "relocation_fit": "medium",
+        "role_family": "ambiguous_engineering_role",
+        "score": 40,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "permanent role"
+        ]
+      },
+      "company": "",
+      "content_hash": "3f5762f17aa1b2e88316dabe8acf44f83a4c30598b91dced9d7ff566ae65f92d",
+      "first_seen": "2026-12-06T22:05:27.981672+00:00",
+      "identity_key": "33c62f0bf932cebbb742bd521be89bda8923adaf84ccfba4779d6be6a7804381",
+      "last_seen": "2026-12-06T22:05:27.981688+00:00",
+      "location": "Longford, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Engineer Grade 1",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-52622e1a5f88/candidate/so/pm/1/pl/3/opp/11365-Engineer-Grade-1/en-GB"
+    },
     "33c8132d22574ee3efb57c8cba18d7afce9d5ec823f52bafe18f53786183933e": {
       "assessment": {
         "gaps": [
@@ -8829,6 +8862,36 @@
       "source": "SYSTRA",
       "title": "Engineer Electrical",
       "url": "https://www.systra.com/ireland/job-offers/engineer-electrical-en-10860"
+    },
+    "34ce673c78e3b860dcdda3fb536b45954b0ec98fa2f76e82672aa7625a623775": {
+      "assessment": {
+        "gaps": [
+          "No civil engineering duties or tools (Civil 3D, AutoCAD, alignment design, DPRs, BOQ, construction supervision) mentioned in the vacancy description."
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy title is generic and the job description does not provide any civil engineering duties or evidence of work in roads, highways, transport infrastructure, or related civil tasks. Without explicit civil responsibilities, the role cannot be confidently matched to a B.Tech Civil Engineer with a highways/roads focus.",
+        "relocation_fit": "medium",
+        "role_family": "assistant_engineer",
+        "score": 30,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "2464ebe88c320e2663cf3d3f45310dac8bc71fa02a309abeb25130c94344dc4b",
+      "first_seen": "2026-12-06T22:05:33.593729+00:00",
+      "identity_key": "34ce673c78e3b860dcdda3fb536b45954b0ec98fa2f76e82672aa7625a623775",
+      "last_seen": "2026-12-06T22:05:33.593745+00:00",
+      "location": "Leitrim, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Assistant Engineer",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-52622e1a5f88/candidate/so/pm/1/pl/3/opp/11398-Assistant-Engineer/en-GB"
     },
     "350b1b3a311a857dff44ba4aac7fcb858b8f135d000fff289a96bbf73a4bafde": {
       "assessment": {
@@ -40811,6 +40874,39 @@
       "title": "Sr. Engineer IT – End User Services",
       "url": "https://www.systra.com/ireland/job-offers/sr-engineer-it-end-user-services-en-10724"
     },
+    "fa14ed0bb7edb38e95b818c5b507e4d30b18a2f85ed03dabf69305f1bc0fa67f": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy includes explicit civil engineering responsibilities (highways, drainage, bridge, tunnel, geotechnical) and aligns with the candidate’s experience in road design, Civil 3D, AutoCAD, and site supervision. No clear evidence of sponsorship or permit requirements, so permit path is unclear.",
+        "relocation_fit": "medium",
+        "role_family": "civil_infrastructure_engineer",
+        "score": 90,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "Civil engineering duties (highways, drainage, bridge, tunnel, geotechnical)",
+          "Road design and alignment",
+          "Civil 3D/AutoCAD usage",
+          "Site supervision and QA/QC experience"
+        ]
+      },
+      "company": "",
+      "content_hash": "c3342aebc1f7dc93bceb053eb1af6f7b89e68ce348f0bbc3ff9ff1ed8e3a914e",
+      "first_seen": "2026-12-06T22:05:25.159324+00:00",
+      "identity_key": "fa14ed0bb7edb38e95b818c5b507e4d30b18a2f85ed03dabf69305f1bc0fa67f",
+      "last_seen": "2026-12-06T22:05:25.159340+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-06T22:05:35.703167+00:00",
+      "notified_hash": "c3342aebc1f7dc93bceb053eb1af6f7b89e68ce348f0bbc3ff9ff1ed8e3a914e",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "SYSTRA",
+      "title": "OCS Engineer -Lead",
+      "url": "https://www.systra.com/ireland/job-offers/ocs-engineer-lead-en-11939"
+    },
     "fa214eb26133de6dcf9de0c3e4a82689f1602c4944efd47e2939895e6030f3f7": {
       "assessment": {
         "gaps": [
@@ -41854,6 +41950,6 @@
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BAvzHvPssQ6aelmqZ1Ndawg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2Zh0lUaREOHcw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mwxraseg~ht-null-null&eid=uk2z7p-mwxraseg-ht&otpToken=OGRlNTEwNWEwZjQ2ZDcyZTNmN2E0YzNlZTRkMTQ0YTNlMzQwNDJmM2U3NmExZTVjMzYxNmUwNzhhNDhkOWY4NWE3YTlkZjEwZDA0NzFlYTU5ZmU2MjE0MjhjMmNmNzBiZWM1MDkwNTU3NmQ2MmU2YzZmNjIyMzIwZjVlZjA4YzE5YzI4ZjM5OTk5NWQzNWQ4NzIsMiwx"
     }
   },
-  "updated_at": "2026-12-06T10:43:49.109521+00:00",
+  "updated_at": "2026-12-06T22:05:35.703192+00:00",
   "version": 3
 }
