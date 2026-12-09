@@ -10713,6 +10713,43 @@
       "title": "Suggested for you Sharon Wilson BEng (Hons) CEng MICHT Design Manager at Kier Design Services Follow 🚧 Highways engineers, this one’s for you... Our Civil Engineering Highways Design team at Kier Design is… see more 41 ·",
       "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7524454470731194369?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7524454470731194369&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=8or7QnLkS3G%2FWoNzpigSug%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B8or7QnLkS3G%2FWoNzpigSug%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3skPUGzbSGvYw1&trkEmail=eml-email_network_conversations_01-network~post-0-wrapper~link-null-uk2z7p~mwmg292b~q6-null-null&eid=uk2z7p-mwmg292b-q6&otpToken=ZDNjZDZiMzQ3N2U1ZDQ2YzcwODJmOWNmYjE3ODkwNGU5NzA5ZmIyZjlmOWIxZjYwZjMzMmJjYmI2Njk2NmI5NWY2NzIxNWM3ZDAwOTg5NWZjODEwODU4YmE4MTE3NTc0N2Y1Zjg5OWI2MzA3YjI5MjA5ZmVmYWRkYzAzYWQzZjY1NjhlMzQ0MGYyYjRiZmJlNjgsMiwx"
     },
+    "406ab9fe9523c50509441c5eb23b922e2ea1bb3a638e06510c5c120ee06899cc": {
+      "assessment": {
+        "gaps": [
+          "Chartered status is mentioned as desirable, may require verification",
+          "specialization in energy/renewables may differ from highways/roads background"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Strong civil-domain evidence, role/CV alignment, and Ireland employment-permit feasibility, but Chartered status is mentioned as desirable",
+        "relocation_fit": "high",
+        "role_family": "civil_engineer",
+        "score": 90,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "civil-domain evidence: civil engineering, roads, drainage, civil structural infrastructure",
+          "detailed design",
+          "site inspection",
+          "drainage",
+          "highways/roads/transport infrastructure experience relevant"
+        ]
+      },
+      "company": "AECOM",
+      "content_hash": "8c96e80df3a73f71ade7bc689490d22f345a8028a196ef07b28ef3c16b7d84bc",
+      "first_seen": "2026-12-09T15:16:19.134259+00:00",
+      "identity_key": "406ab9fe9523c50509441c5eb23b922e2ea1bb3a638e06510c5c120ee06899cc",
+      "last_seen": "2026-12-09T15:16:19.134275+00:00",
+      "location": "Dublin, ie",
+      "notified_at": "2026-12-09T15:16:25.670633+00:00",
+      "notified_hash": "8c96e80df3a73f71ade7bc689490d22f345a8028a196ef07b28ef3c16b7d84bc",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "AECOM",
+      "title": "Principal Civil Engineer - Renewables & Transmission & Distribution",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000166148009-principal-civil-engineer-renewables-transmission-distribution?oga=true"
+    },
     "4071e5b86100fc03cb59143b7de4e553e63a232ece03028e30fb3f4d580b7e0f": {
       "assessment": {
         "gaps": [
@@ -11654,6 +11691,36 @@
       "source": "AECOM",
       "title": "Senior Project Manager Strategy - Transport",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000164551159-senior-project-manager-strategy-transport?oga=true"
+    },
+    "463cc256401d686fad46ca958f31f310730e16eae44e94d4c50d5d652dff1f03": {
+      "assessment": {
+        "gaps": [
+          "No civil engineering responsibilities or domain-specific skills listed"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy is for an Engineer Grade 1 in the Irish Prison Service, which is a public sector role unrelated to civil engineering, roads, highways, or infrastructure design. No evidence of civil engineering duties or tools such as Civil 3D, AutoCAD, or alignment design is present.",
+        "relocation_fit": "low",
+        "role_family": "non_civil_engineering",
+        "score": 20,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "3f5762f17aa1b2e88316dabe8acf44f83a4c30598b91dced9d7ff566ae65f92d",
+      "first_seen": "2026-12-09T15:16:22.893577+00:00",
+      "identity_key": "463cc256401d686fad46ca958f31f310730e16eae44e94d4c50d5d652dff1f03",
+      "last_seen": "2026-12-09T15:16:22.893593+00:00",
+      "location": "Longford, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Engineer Grade 1",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-b469a3b9adcd/candidate/so/pm/1/pl/3/opp/11365-Engineer-Grade-1/en-GB"
     },
     "46e806281668038120c4d4b1b0f9d803d50f60099af8055cd6f672fb75036bff": {
       "assessment": {
@@ -26356,6 +26423,38 @@
       "title": "Mohd. Taquee Uddin Site Engineer @ AnS Decor Workshop | B.Tech in Civil…",
       "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7505879401084116992?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7505879401084116992&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B6OH0xuNtQy2GspaN1UhL%2Fw%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2wVPom_r-Ghcs1&trkEmail=eml-email_network_conversations_01-network_post-0-actor_card-null-uk2z7p~muefejgf~dg-null-null&eid=uk2z7p-muefejgf-dg&otpToken=NjhhMjAzMWMxZmVhNTljNGU0YTA1MjBlNTFiMWIwMDY4Zjg5MTAwM2RiMGU4MzZhNjNkZWYxM2VjM2MyY2UzM2I5NzliZjJiOWEzYTEzYzE1NWU3ZDUyYjg2NDIyYmQzMDc1MDEzNTQ1ODY1MWQ5ZWE1YzJkYjU3MjVkYzA1NGQ1YjlhMmUzMjZiMGQxMWU3YjMsMiwx"
     },
+    "a3977eeab4d238203a365555d4a6aec12faab4d09b4ba001aba405cba2d68da9": {
+      "assessment": {
+        "gaps": [
+          "bridge/viaduct design experience",
+          "structural analysis for bridges",
+          "specific bridge design software or standards"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy is for a Bridge Engineer – Junior (Design Review) which focuses on bridge and viaduct design, a specialized civil domain not explicitly covered in the candidate’s experience. The candidate’s background is strong in highways, roads, transport infrastructure, Civil 3D, AutoCAD, alignment design, DPRs, plans/profiles/cross‑sections, estimates/BOQ/tenders, construction/site supervision, QA/QC, and contractor/consultant/utility coordination. However, there is no evidence of bridge or viaduct design, structural analysis, or related bridge‑specific tasks. Consequently, the role does not align closely enough with the candidate’s demonstrated skill set, leading to a low match score. Permi",
+        "relocation_fit": "low",
+        "role_family": "civil_infrastructure_engineer",
+        "score": 20,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "3f84e6cd21c853e3bb8897feb68c5431596a25fe62ee00839a76cea65d2d271b",
+      "first_seen": "2026-12-09T15:16:14.235807+00:00",
+      "identity_key": "a3977eeab4d238203a365555d4a6aec12faab4d09b4ba001aba405cba2d68da9",
+      "last_seen": "2026-12-09T15:16:14.235822+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "SYSTRA",
+      "title": "Bridge Engineer – Junior (Design Review)",
+      "url": "https://www.systra.com/ireland/job-offers/bridge-engineer-junior-design-review-en-12476"
+    },
     "a3a05b1d3ed4a4499ff6f1feb82df53ca5643171128961eb6b80b50e0499b97a": {
       "assessment": {
         "gaps": [
@@ -34179,6 +34278,43 @@
       "title": "Head of Operations Engineering",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-c74def8f959a/candidate/so/pm/1/pl/3/opp/8970-Head-of-Operations-Engineering/en-GB"
     },
+    "d1c0785ceeea1570e55e2cb9683a7d2aec5243c7c2593e9d8e2e8c8cdf25c3e6": {
+      "assessment": {
+        "gaps": [
+          "No explicit mention of Irish work permit or sponsorship; candidate must verify eligibility",
+          "Duration is fixed-term (~6 months) which may not align with long-term career plans"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy is a resident engineer role on a national road project, matching the candidate’s civil engineering background in highways/roads, site supervision, QA/QC, and coordination duties. No explicit sponsorship requirement is stated, so permit eligibility remains unclear.",
+        "relocation_fit": "medium",
+        "role_family": "resident_engineer",
+        "score": 90,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "Civil engineering experience in road projects",
+          "Site supervision and quality control responsibilities",
+          "Alignment design and construction coordination",
+          "Experience with contractor and utility liaison",
+          "Relevant to N52 road realignment"
+        ]
+      },
+      "company": "Roughan & O'Donovan",
+      "content_hash": "b8f2055118ec4d49aa290b861f9f8a462d81218f3fb71f2e578af5109f010d23",
+      "first_seen": "2026-12-09T15:16:05.669768+00:00",
+      "identity_key": "d1c0785ceeea1570e55e2cb9683a7d2aec5243c7c2593e9d8e2e8c8cdf25c3e6",
+      "last_seen": "2026-12-09T15:16:05.669785+00:00",
+      "location": "Meath, IE",
+      "notified_at": "2026-12-09T15:16:25.670746+00:00",
+      "notified_hash": "b8f2055118ec4d49aa290b861f9f8a462d81218f3fb71f2e578af5109f010d23",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "Roughan O'Donovan",
+      "title": "Resident Engineer",
+      "url": "https://roughan-and-odonovan.hirehive.com/resident-engineer-meath-OXo6gX"
+    },
     "d1f22128d69d7872c8361ca2e6cc8167ae6415e9afe797d1e2526b39ea59b14e": {
       "assessment": {
         "gaps": [
@@ -35626,35 +35762,37 @@
     "dab5ded324532472d7a0251cd59213fd2862a2fad933f403dd398a73cec0d563": {
       "assessment": {
         "gaps": [
-          "fixed-term duration is unclear; verify the two-year Critical Skills offer requirement"
+          "lack of specific highways/roads/transport infrastructure experience",
+          "unclear fixed-term duration and Critical Skills offer requirement",
+          "no mention of required skills like Civil 3D and AutoCAD"
         ],
         "hard_reject": false,
         "matched": true,
         "permit_path": "unclear",
         "provisional": false,
-        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility, but lacks specific details on highways/roads/transport infrastructure experience and required skills like Civil 3D and AutoCAD",
         "relocation_fit": "medium",
         "role_family": "resident_engineer",
-        "score": 100,
+        "score": 90,
         "source": "ai-cloudflare",
         "strengths": [
-          "civil-domain evidence: civil engineering, civil engineer, wastewater, site supervision",
+          "civil-domain evidence: civil engineering, site supervision, water and wastewater infrastructure",
           "site supervision",
           "resident engineer"
         ]
       },
       "company": "TOBIN",
-      "content_hash": "9b913fe9b4819d40291116106d2e2dda167ccc5a12d02856f8e3507062afa976",
+      "content_hash": "504f356b46fe002fcc42bea3aaaa2823557532742210d144c532dec309faedfb",
       "first_seen": "2026-09-14T01:53:18.729186+00:00",
       "identity_key": "dab5ded324532472d7a0251cd59213fd2862a2fad933f403dd398a73cec0d563",
-      "last_seen": "2026-11-05T09:47:06.989124+00:00",
+      "last_seen": "2026-12-09T15:16:09.997246+00:00",
       "location": "None",
       "notified_at": "2026-09-14T19:45:14.192046+00:00",
       "notified_hash": "9b913fe9b4819d40291116106d2e2dda167ccc5a12d02856f8e3507062afa976",
       "policy_version": "2026-09-14.3",
       "profile_version": "2026-09-14.2",
       "source": "TOBIN",
-      "title": "Resident Engineer - All Levels",
+      "title": "Resident Engineer - All Levels (Various Locations)",
       "url": "https://www.tobin.ie/career/resident-engineer-all-levels"
     },
     "dab96ce49ca6d5515b69466239c28612425e12a8b102826bf7e8acd9ee6ae099": {
@@ -42647,6 +42785,6 @@
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BAvzHvPssQ6aelmqZ1Ndawg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2Zh0lUaREOHcw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mwxraseg~ht-null-null&eid=uk2z7p-mwxraseg-ht&otpToken=OGRlNTEwNWEwZjQ2ZDcyZTNmN2E0YzNlZTRkMTQ0YTNlMzQwNDJmM2U3NmExZTVjMzYxNmUwNzhhNDhkOWY4NWE3YTlkZjEwZDA0NzFlYTU5ZmU2MjE0MjhjMmNmNzBiZWM1MDkwNTU3NmQ2MmU2YzZmNjIyMzIwZjVlZjA4YzE5YzI4ZjM5OTk5NWQzNWQ4NzIsMiwx"
     }
   },
-  "updated_at": "2026-12-09T00:58:24.785995+00:00",
+  "updated_at": "2026-12-09T15:16:25.670750+00:00",
   "version": 3
 }
