@@ -329,42 +329,6 @@
       "title": "Senior Project Manager – New Luas Projects (Finglas)",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-423dd989250d/candidate/so/pm/1/pl/3/opp/8751-Senior-Project-Manager-New-Luas-Projects-Finglas/en-GB"
     },
-    "01dc7ee406bc6b44931ff361d04ce282b4ec4ff4420e43d33e4b78f9320dcdd3": {
-      "assessment": {
-        "gaps": [
-          "No explicit experience with TII standards or road safety audit frameworks; limited exposure to local authority coordination in Ireland"
-        ],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The vacancy is a civil engineering role focused on road safety, requiring experience in road design, safety analysis, and coordination with local authorities. The candidate’s background in highways, road design, Civil 3D, AutoCAD, DPRs, construction supervision, QA/QC, and alignment design aligns well with the job duties. No explicit sponsorship or work‑right requirements are stated, so permit status remains unclear.",
-        "relocation_fit": "high",
-        "role_family": "Road Safety Engineer",
-        "score": 85,
-        "source": "ai-groq_primary",
-        "strengths": [
-          "Road design and alignment experience",
-          "Civil 3D and AutoCAD proficiency",
-          "DPR and plan preparation",
-          "Construction supervision and QA/QC",
-          "Road safety analysis familiarity"
-        ]
-      },
-      "company": "",
-      "content_hash": "9edf1e6fec13fb169c125cc4ad085f06a80d1b78d740ff9c89ccb1c56ed787b8",
-      "first_seen": "2026-09-16T07:54:38.503720+00:00",
-      "identity_key": "01dc7ee406bc6b44931ff361d04ce282b4ec4ff4420e43d33e4b78f9320dcdd3",
-      "last_seen": "2026-09-16T07:54:38.503733+00:00",
-      "location": "Kerry, Ireland",
-      "notified_at": "2026-09-16T07:54:40.245238+00:00",
-      "notified_hash": "9edf1e6fec13fb169c125cc4ad085f06a80d1b78d740ff9c89ccb1c56ed787b8",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Regional Road Safety Engineer - Kerry County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-20d2f0afb2ec/candidate/so/pm/1/pl/3/opp/6851-Regional-Road-Safety-Engineer-Kerry-County-Council/en-GB"
-    },
     "02205efb7f63fbb8c6695afed6756dc25e149333721b30a6e81f344c091a45bc": {
       "assessment": {
         "gaps": [
@@ -635,7 +599,7 @@
       "content_hash": "7cee57c2b524901a910418bdcc0e378091bc18eed4cdf457e0a8f1b69f8b0433",
       "first_seen": "2026-12-02T12:40:26.502175+00:00",
       "identity_key": "03479473b186753724fb35a2a79681e66a047666becf9871be5bc1269d20447f",
-      "last_seen": "2026-12-14T17:51:24.623203+00:00",
+      "last_seen": "2026-12-15T22:00:34.496799+00:00",
       "location": "Dublin, Ireland",
       "notified_at": "2026-12-02T12:40:57.737208+00:00",
       "notified_hash": "7cee57c2b524901a910418bdcc0e378091bc18eed4cdf457e0a8f1b69f8b0433",
@@ -747,6 +711,37 @@
       "title": "Lead Engineer- Track",
       "url": "https://www.systra.com/ireland/job-offers/lead-engineer-track-ahmedabad-bangalore-chennai-en-5566"
     },
+    "040823aa2c32f3a7924be302c18eae688fb87b1290448556c57ee3c849427a3b": {
+      "assessment": {
+        "gaps": [
+          "lack of explicit civil domain mention",
+          "insufficient information about required skills and experience"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The job title and evidence do not explicitly mention civil engineering, highways/roads/transport infrastructure, or relevant skills like Civil 3D, AutoCAD, or alignment design.",
+        "relocation_fit": "medium",
+        "role_family": "ambiguous_engineering_role",
+        "score": 40,
+        "source": "ai-cloudflare",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "5741031a5053af53efbeb91401d0d7e3a61da25403e8da1a8a0efceb349681e7",
+      "first_seen": "2026-12-15T22:01:03.245452+00:00",
+      "identity_key": "040823aa2c32f3a7924be302c18eae688fb87b1290448556c57ee3c849427a3b",
+      "last_seen": "2026-12-15T22:01:03.245459+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Offshore Energy & Transmission – Engineering Opportunities Stantec · Dublin (Hybrid) View",
+      "url": "https://www.linkedin.com/comm/jobs/view/4480289421?lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3B2lTVnUf4R9ScwLHTOwwAGg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1ZEGt1jvQi5YA1&trkEmail=eml-email_career_insights_01-top~applicant~jobs~1-0-link-null-uk2z7p~mxownyo8~l8-null-null&eid=uk2z7p-mxownyo8-l8&otpToken=NWI2Njk5OWQzZWMwMzAxYTY3ZWE1NmM0NzQ1MTVjOTIzYjQwNzlmZWNiNjBjNjU3YmE3NjA3ZDFhNWQwMjIzNTg0MDA5NzU0MmM0NjIzOTc3ZjY5NGUyYzE4NWEzYjZkMDgzNTE3NTFiZmVmZjQxNWI4OWY1YTVjMjA2MDY0Njg2NzE3ZDQwYmYxYThkNjU2MzcsMiwx"
+    },
     "04273decad5a1b91621dcde18aff0d9db488d404212d9687dce52f90759b101c": {
       "assessment": {
         "gaps": [
@@ -814,7 +809,7 @@
       "content_hash": "70a8fd167256b5f60314c020cef57e60269415e88030966bc8e2eb8ea8508a62",
       "first_seen": "2026-09-23T07:58:59.099120+00:00",
       "identity_key": "04833c02383743983cb6a78bee6adb6354760e4924e8f35a0f9a100140ebdf7f",
-      "last_seen": "2026-12-14T17:51:24.621109+00:00",
+      "last_seen": "2026-12-15T22:00:34.495602+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": "2026-09-23T07:59:43.253369+00:00",
       "notified_hash": "70a8fd167256b5f60314c020cef57e60269415e88030966bc8e2eb8ea8508a62",
@@ -1423,39 +1418,6 @@
       "title": "Karthik Ganapavarapu, MIET Senior Engineer at AtkinsRéalis 🎉 Excited to share that I have joined AtkinsRéalis as a Senior Engineer! I'm delighted to begin this new… see more 387 · 14 Comments",
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3B9w1%2FO0I8Qe2wncmWj9bijg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1-UPS_4BbOEcw1&trkEmail=eml-email_next_best_action_digest_01-DmZ6lk3%2BT5uKFl0nEF5GvQ%3D%3D-0-%2FBNf9loX6hoOoWjJjanZ2A%3D%3D-null-uk2z7p~mwuwf1q5~ie-null-null&eid=uk2z7p-mwuwf1q5-ie&otpToken=NTVmZDIzYzhjY2E2ZmU1NWJiMDYwMjViNjc5YWZiZmE3YmU1NDQ1OTAzMTE2MGJhMWFlNDUzMzAzNjUxMmNjZGNlOTE5ZDM5OGY3NDE0ZTNhNWI2ZDI2YTBhNjYzNWU5NTU0MWI5MzI1NTJkNzFhOTNkYzdiYmQ5NzIzY2UwNzRmM2NlMTdkMDkyNjNkY2VkODgsMiwx"
     },
-    "07996934ddc631df85fda5ff85d3d4385e2bde07df1090188749150d8dc74efa": {
-      "assessment": {
-        "gaps": [],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "general",
-        "provisional": false,
-        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
-        "relocation_fit": "medium",
-        "role_family": "engineer",
-        "score": 78,
-        "source": "ai-groq_primary",
-        "strengths": [
-          "civil-domain evidence: roads, municipal, nta",
-          "roads",
-          "dpr",
-          "permanent role"
-        ]
-      },
-      "company": "",
-      "content_hash": "34df78410d1cc9767cc2498e9a1368f338ddc4a2136d55a70b4662f9c729f2aa",
-      "first_seen": "2026-09-16T07:54:29.895668+00:00",
-      "identity_key": "07996934ddc631df85fda5ff85d3d4385e2bde07df1090188749150d8dc74efa",
-      "last_seen": "2026-09-16T07:54:29.895687+00:00",
-      "location": "Wicklow, Ireland",
-      "notified_at": "2026-09-16T07:54:40.245648+00:00",
-      "notified_hash": "34df78410d1cc9767cc2498e9a1368f338ddc4a2136d55a70b4662f9c729f2aa",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Senior Engineer - Wicklow County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-20d2f0afb2ec/candidate/so/pm/1/pl/3/opp/7461-Senior-Engineer-Wicklow-County-Council/en-GB"
-    },
     "07d9a2c402e25512831c00e13c3a28f6fe99e63b8e7e0a487b73b15aba190acf": {
       "assessment": {
         "gaps": [
@@ -1731,6 +1693,44 @@
       "title": "Senior Project Manager:Residental projects",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000140463339-senior-project-manager-residental-projects?oga=true"
     },
+    "08f148bf7c5108a3caa56371d3f152c9c491a3a732d86331b80fe8e60fa958e9": {
+      "assessment": {
+        "gaps": [
+          "Chartered status not explicitly mentioned",
+          "specific experience with Civil 3D/AutoCAD not highlighted"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Strong civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility, with a focus on transportation infrastructure and civil engineering.",
+        "relocation_fit": "high",
+        "role_family": "senior_project_manager",
+        "score": 90,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "civil engineering",
+          "earthworks",
+          "structures",
+          "transportation infrastructure",
+          "construction management",
+          "project delivery"
+        ]
+      },
+      "company": "AECOM",
+      "content_hash": "e51911b90b2420946bfb16639ba6747da86fefab46009d706731869c06bb0758",
+      "first_seen": "2026-12-15T22:00:29.475819+00:00",
+      "identity_key": "08f148bf7c5108a3caa56371d3f152c9c491a3a732d86331b80fe8e60fa958e9",
+      "last_seen": "2026-12-15T22:00:29.475825+00:00",
+      "location": "Dublin, 1 BURLINGTON PLAZA, ie",
+      "notified_at": "2026-12-15T22:01:19.012084+00:00",
+      "notified_hash": "e51911b90b2420946bfb16639ba6747da86fefab46009d706731869c06bb0758",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "AECOM",
+      "title": "Senior Project Manager - Main Works",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000167118021-senior-project-manager-main-works?oga=true"
+    },
     "097a404d28719b4bb9f5aa7a07d7c57839937b959fcc4650088eb51aa3204c05": {
       "assessment": {
         "gaps": [
@@ -1883,7 +1883,7 @@
       "content_hash": "3f5762f17aa1b2e88316dabe8acf44f83a4c30598b91dced9d7ff566ae65f92d",
       "first_seen": "2026-12-03T16:49:24.067806+00:00",
       "identity_key": "0a113166a584c668b39bc675760ad4c9d57a9c1cb430d67e5e5a995186e61f9a",
-      "last_seen": "2026-12-14T17:51:30.055668+00:00",
+      "last_seen": "2026-12-15T22:00:42.942494+00:00",
       "location": "Longford, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -2267,7 +2267,7 @@
       "content_hash": "a0325d185fe065e6c64da3468d1caf8f0fd301fb538da754e715f47dcc75b22a",
       "first_seen": "2026-10-30T19:37:43.093738+00:00",
       "identity_key": "0c7c04f11d7a10543fcd54f856f6b55dace82d50f10aee964768166e603145eb",
-      "last_seen": "2026-12-14T17:51:24.617290+00:00",
+      "last_seen": "2026-12-15T22:00:34.493462+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": "2026-10-30T19:38:07.137687+00:00",
       "notified_hash": "a0325d185fe065e6c64da3468d1caf8f0fd301fb538da754e715f47dcc75b22a",
@@ -2558,6 +2558,37 @@
       "source": "PublicJobs",
       "title": "Technician in Engineering and Built Environment",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/10105-Technician-in-Engineering-and-Built-Environment/en-GB"
+    },
+    "0e05b5afad918729561cbf7bd67c32f2567a5358cec06d92490de32bbc2c9559": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit; AI review required",
+          "structural specialism is outside the strongest highways/roads CV evidence"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title is potentially relevant but the civil domain is ambiguous and requires AI adjudication.",
+        "relocation_fit": "medium",
+        "role_family": "ambiguous_engineering_role",
+        "score": 52,
+        "source": "deterministic",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "c30d1fa007ec27f37c260725e7a55e74381f0cb14309a4645acd8bda270f6926",
+      "first_seen": "2026-12-15T22:01:03.245975+00:00",
+      "identity_key": "0e05b5afad918729561cbf7bd67c32f2567a5358cec06d92490de32bbc2c9559",
+      "last_seen": "2026-12-15T22:01:03.245978+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Civil/Structural Engineer Mercury · Dublin (On-site) View",
+      "url": "https://www.linkedin.com/comm/jobs/view/4438978506?lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3B2lTVnUf4R9ScwLHTOwwAGg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1ZEGt1jvQi5YA1&trkEmail=eml-email_career_insights_01-top~applicant~jobs~2-0-link-null-uk2z7p~mxownyo8~l8-null-null&eid=uk2z7p-mxownyo8-l8&otpToken=NWI2Njk5OWQzZWMwMzAxYTY3ZWE1NmM0NzQ1MTVjOTIzYjQwNzlmZWNiNjBjNjU3YmE3NjA3ZDFhNWQwMjIzNTg0MDA5NzU0MmM0NjIzOTc3ZjY5NGUyYzE4NWEzYjZkMDgzNTE3NTFiZmVmZjQxNWI4OWY1YTVjMjA2MDY0Njg2NzE3ZDQwYmYxYThkNjU2MzcsMiwx"
     },
     "0e4732441555b66b7ff041bab2605a6d9e97b08fd88df6d3a5c7117fdab48672": {
       "assessment": {
@@ -2881,7 +2912,7 @@
       "content_hash": "561014eb7556aa7392394952a30a25b0f2b67af7b6561349caa93c15bbedf3f3",
       "first_seen": "2026-09-14T01:53:18.691838+00:00",
       "identity_key": "1041b868040a014f7e04c28d5a10bec692d4a24f561378d344c0bf00dd9efff6",
-      "last_seen": "2026-12-14T17:51:21.680447+00:00",
+      "last_seen": "2026-12-15T22:00:03.404111+00:00",
       "location": "Dublin, IE",
       "notified_at": null,
       "notified_hash": null,
@@ -4069,6 +4100,40 @@
       "title": "Regional Road Safety Engineer - Kerry County Council",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-c54ee0f9a215/candidate/so/pm/1/pl/3/opp/6851-Regional-Road-Safety-Engineer-Kerry-County-Council/en-GB"
     },
+    "192788343308db96cf15f12ecbdf4b5cb35fc432340c9d43fef0608e1c8af2d2": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit",
+          "structural specialism is outside the strongest highways/roads CV evidence",
+          "lack of evidence for highways/roads/transport infrastructure experience"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The role is a structural engineering position which is outside the strongest highways/roads CV evidence and does not explicitly match the civil domain required.",
+        "relocation_fit": "medium",
+        "role_family": "structural_engineering_role",
+        "score": 40,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "roads"
+        ]
+      },
+      "company": "",
+      "content_hash": "5c23b3d1084911beb9346a0a306d4c0ee9fff10dbca8da6065fadbfa8016f6d7",
+      "first_seen": "2026-12-15T22:00:51.284818+00:00",
+      "identity_key": "192788343308db96cf15f12ecbdf4b5cb35fc432340c9d43fef0608e1c8af2d2",
+      "last_seen": "2026-12-15T22:00:51.284824+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Suggested for you Conor Gorman Senior Structural Engineer at Iarnród Éireann Irish… Follow Another exciting opportunity to join the team at Iarnród Éireann Irish Rail! If you're an experienced… see more 9 · 1 Comment Rea",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7536518585863757824?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7536518585863757824&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=%2BI0jXtxnQdiOvyMHI1joZQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B%2BI0jXtxnQdiOvyMHI1joZQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3gHrjmUGii4IA1&trkEmail=eml-email_network_conversations_01-network~post-0-wrapper~link-null-uk2z7p~mxnpsr1t~87-null-null&eid=uk2z7p-mxnpsr1t-87&otpToken=OWUyZjFkZDg4Mzk3NDg5NzlhMDgyOTFjMjk3OTBlYzlhNzczMGEzNjA1M2NlMDAwNDk2NjQ3NTBhODZjZTI5ZmEyOGE4YTMwZDRkZjViMTBlODkzNjBjMzNlNTU1Y2YxOGQ1NTBhOTJiYjEwNmVhNWZhODRjMjZhN2ZkYzgxNDI0ZDA4MDEzZGFiYzY2ZGUyZWEsMiwx"
+    },
     "19662cc249ff5d3a346abc87afd4f7ff21f97e260abdf1a5b36bf9af04ca7f31": {
       "assessment": {
         "gaps": [
@@ -4233,7 +4298,7 @@
       "content_hash": "83ae1d60235050a2ac8d25919fab6f33ba00cd451ac34088fd6cb1c2ca110a43",
       "first_seen": "2026-12-11T18:32:55.461428+00:00",
       "identity_key": "1a78e49d040e36c4e0e3e3cdf47a77b641e6d79a0f85eb16d4a072fd9193c4e1",
-      "last_seen": "2026-12-14T17:51:30.058018+00:00",
+      "last_seen": "2026-12-15T22:00:42.942780+00:00",
       "location": "Ireland",
       "notified_at": "2026-12-11T18:33:06.118245+00:00",
       "notified_hash": "83ae1d60235050a2ac8d25919fab6f33ba00cd451ac34088fd6cb1c2ca110a43",
@@ -4532,7 +4597,7 @@
       "content_hash": "0e1259a0e1bdea3f6220877abc075c0fa4630b1f883df0b8cb1a495182d73009",
       "first_seen": "2026-11-25T11:37:10.309631+00:00",
       "identity_key": "1ca12d0f621f46f273cfc96fb3f1ed6fbe9854f005b105d4bd837cfe633e9843",
-      "last_seen": "2026-12-14T17:51:24.623909+00:00",
+      "last_seen": "2026-12-15T22:00:34.497198+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -4603,7 +4668,7 @@
       "content_hash": "2b43a0f37d7c741304d721cfc3b083c51addf76950d20e9fe37b988a7e3b07d3",
       "first_seen": "2026-12-11T18:33:00.518088+00:00",
       "identity_key": "1cf28bc97fd8c52b83c6df631f7926e0cd066674d33a8e4e64894920358a531f",
-      "last_seen": "2026-12-14T17:51:30.058191+00:00",
+      "last_seen": "2026-12-15T22:00:42.942866+00:00",
       "location": "Ireland",
       "notified_at": "2026-12-11T18:33:06.118385+00:00",
       "notified_hash": "2b43a0f37d7c741304d721cfc3b083c51addf76950d20e9fe37b988a7e3b07d3",
@@ -4774,7 +4839,7 @@
       "content_hash": "41487a1b6493799b9dc12378d440b111ab9414f75ed24aa3f0cc31ae432bfa39",
       "first_seen": "2026-09-14T01:53:18.688798+00:00",
       "identity_key": "1d8aa2b76a8d278d810e89598a8d8f7a9a8742dc5a4933d74681b975f85d29b6",
-      "last_seen": "2026-12-14T17:51:21.680895+00:00",
+      "last_seen": "2026-12-15T22:00:03.404318+00:00",
       "location": "Dublin, IE",
       "notified_at": "2026-09-14T19:45:14.199347+00:00",
       "notified_hash": "41487a1b6493799b9dc12378d440b111ab9414f75ed24aa3f0cc31ae432bfa39",
@@ -4840,7 +4905,7 @@
       "content_hash": "04e5d1febdf816796a457edfb2109b9d5d75b8cd8e10e7dc84ea58798b2fcdb1",
       "first_seen": "2026-12-10T17:08:07.575078+00:00",
       "identity_key": "1e048bd92d677aced14386dbfd10d3dc95105d3e6238f92467bb44048721bf7e",
-      "last_seen": "2026-12-14T17:51:24.606990+00:00",
+      "last_seen": "2026-12-15T22:00:34.487673+00:00",
       "location": "Cork, ie",
       "notified_at": "2026-12-10T17:08:47.591242+00:00",
       "notified_hash": "04e5d1febdf816796a457edfb2109b9d5d75b8cd8e10e7dc84ea58798b2fcdb1",
@@ -4879,7 +4944,7 @@
       "content_hash": "c5a100b0d8e5efee3be353cb62948a1fa9f87bf3884b1493527a2b62b645c90b",
       "first_seen": "2026-12-10T17:07:34.763870+00:00",
       "identity_key": "1e3998cffc8f693d8f90167bd5e07c1ef455f65e2a1588db2fef957d42bc3eab",
-      "last_seen": "2026-12-14T17:51:21.681990+00:00",
+      "last_seen": "2026-12-15T22:00:03.404893+00:00",
       "location": "Dublin, Ireland",
       "notified_at": "2026-12-10T17:08:47.590495+00:00",
       "notified_hash": "c5a100b0d8e5efee3be353cb62948a1fa9f87bf3884b1493527a2b62b645c90b",
@@ -6478,7 +6543,7 @@
       "content_hash": "2221cddb968d804730eccd8d0efdea26aed5ef16fb26edb0836537593a701f94",
       "first_seen": "2026-12-11T18:32:43.635311+00:00",
       "identity_key": "25565b651de52fccc47a51ff7f00deaf2ffb3db556c052334ac658e57bac4e7e",
-      "last_seen": "2026-12-14T17:51:24.626227+00:00",
+      "last_seen": "2026-12-15T22:00:40.022155+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -6783,40 +6848,6 @@
       "title": "Structural Engineer, Design (Rail/Metro)",
       "url": "https://www.systra.com/ireland/job-offers/structural-engineer-design-rail-en-10100"
     },
-    "26ee51c063685dad52039f3cd8d06a4441c49e1c6b49821c6d5457586a38aff6": {
-      "assessment": {
-        "gaps": [],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "general",
-        "provisional": false,
-        "reason": "The vacancy is a civil engineering role focused on roads, traffic and infrastructure within Wicklow County Council, matching the candidate’s experience in highways/roads and civil design. No explicit sponsorship requirement is stated, so permit path is general.",
-        "relocation_fit": "medium",
-        "role_family": "engineer",
-        "score": 80,
-        "source": "ai-groq_primary",
-        "strengths": [
-          "Civil engineering focus on roads and traffic",
-          "Experience in highways/roads/transport infrastructure",
-          "Proficiency in Civil 3D/AutoCAD",
-          "DPR and project management experience",
-          "Site supervision and QA/QC background"
-        ]
-      },
-      "company": "",
-      "content_hash": "34df78410d1cc9767cc2498e9a1368f338ddc4a2136d55a70b4662f9c729f2aa",
-      "first_seen": "2026-09-15T18:25:34.947167+00:00",
-      "identity_key": "26ee51c063685dad52039f3cd8d06a4441c49e1c6b49821c6d5457586a38aff6",
-      "last_seen": "2026-09-15T18:25:34.947181+00:00",
-      "location": "Wicklow, Ireland",
-      "notified_at": "2026-09-15T18:25:44.742035+00:00",
-      "notified_hash": "34df78410d1cc9767cc2498e9a1368f338ddc4a2136d55a70b4662f9c729f2aa",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Senior Engineer - Wicklow County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-e2e3d7a02757/candidate/so/pm/1/pl/3/opp/7461-Senior-Engineer-Wicklow-County-Council/en-GB"
-    },
     "2700590898aef08048ec9c04604838979129bc0ac070cbe381058c3deb8eeafb": {
       "assessment": {
         "gaps": [
@@ -6910,7 +6941,7 @@
       "content_hash": "1ffc3956c86c49951d86819489cdcbb48b5c9716816644c7ab845b7741215ad8",
       "first_seen": "2026-09-14T01:53:18.638703+00:00",
       "identity_key": "276ee494fa8f1bc223a4f04e225bd6928e74d19bbb8f2a0c1c8c83ff4f27de42",
-      "last_seen": "2026-12-14T17:51:13.217247+00:00",
+      "last_seen": "2026-12-15T22:00:03.403476+00:00",
       "location": "Otley, Leeds, GB",
       "notified_at": null,
       "notified_hash": null,
@@ -7077,7 +7108,7 @@
       "content_hash": "c79f05490d938e866d6cc479c2e1c654dba944fc51c6d709a65b9f5727b6ebb7",
       "first_seen": "2026-09-14T01:53:18.727679+00:00",
       "identity_key": "288d6cac63b85bff512448bb76a50aea08cdc30015fb72003e5c413a73cb33f5",
-      "last_seen": "2026-12-14T17:51:24.605583+00:00",
+      "last_seen": "2026-12-15T22:00:11.591823+00:00",
       "location": "None",
       "notified_at": null,
       "notified_hash": null,
@@ -7116,7 +7147,7 @@
       "content_hash": "35760f7b217a77d3dd88d90bb25a5d70a65f2b7b3cfd7416043e40de38714f39",
       "first_seen": "2026-09-23T07:58:42.095740+00:00",
       "identity_key": "289c8f69951c7aa7ac002f970970c8079a3cc21214ba90e27c144594ce012c1c",
-      "last_seen": "2026-12-14T17:51:24.620857+00:00",
+      "last_seen": "2026-12-15T22:00:34.495463+00:00",
       "location": "Cork, ie",
       "notified_at": "2026-09-23T07:59:43.253108+00:00",
       "notified_hash": "35760f7b217a77d3dd88d90bb25a5d70a65f2b7b3cfd7416043e40de38714f39",
@@ -7473,7 +7504,7 @@
       "content_hash": "378657cd3af6e7fba4949802230e975566d9870f917737a76c5cb3a36728e4c4",
       "first_seen": "2026-12-02T12:40:17.307339+00:00",
       "identity_key": "2b375c504acc60e0f9d618b451090db4184513dcaa6a70570d08ec500ea64ddd",
-      "last_seen": "2026-12-14T17:51:24.609958+00:00",
+      "last_seen": "2026-12-15T22:00:34.489330+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": "2026-12-02T12:40:57.739127+00:00",
       "notified_hash": "378657cd3af6e7fba4949802230e975566d9870f917737a76c5cb3a36728e4c4",
@@ -7568,7 +7599,7 @@
       "content_hash": "bb57c1e12493a2f84f25eeb4737e3fa23e8f4dea3acfb09b703d9af4b391afce",
       "first_seen": "2026-12-01T04:55:22.717957+00:00",
       "identity_key": "2c316376970e54c417a5e43f52c04253ff22ae255c3c691a9effefb36039231b",
-      "last_seen": "2026-12-14T17:51:24.610723+00:00",
+      "last_seen": "2026-12-15T22:00:34.489759+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -7927,6 +7958,37 @@
       "title": "Assistant Lecturer in Civil Engineering",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-3a1e79c8eabe/candidate/so/pm/1/pl/3/opp/11046-Assistant-Lecturer-in-Civil-Engineering/en-GB"
     },
+    "2fd61735660930c2eedd73c0d80a14aa408b1cf8fb524c7da5e5b4e2c32c75fd": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "high",
+        "role_family": "site_engineer",
+        "score": 98,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "civil-domain evidence: highway",
+          "highway"
+        ]
+      },
+      "company": "",
+      "content_hash": "ad0bd75954522cbb3aa170beffde6b6dbc8b10ee9670d42fe16a85429644d21a",
+      "first_seen": "2026-12-15T22:01:11.155568+00:00",
+      "identity_key": "2fd61735660930c2eedd73c0d80a14aa408b1cf8fb524c7da5e5b4e2c32c75fd",
+      "last_seen": "2026-12-15T22:01:11.155574+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-15T22:01:19.011737+00:00",
+      "notified_hash": "ad0bd75954522cbb3aa170beffde6b6dbc8b10ee9670d42fe16a85429644d21a",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Vikrant Kumar Site Engineer",
+      "url": "https://in.linkedin.com/comm/in/vikrant-kumar-a17967b2?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BNST4UxFdTXqpAhsjgNjchA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0m0GvP7qma5YA1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mxp0yawt~26-null-null&eid=uk2z7p-mxp0yawt-26&otpToken=ZjZjZGQxYTQ1MjBjZGNjN2NjYTA1YTUzYTVkYzFmYWEwODZiMzI3NDgwYzc4NTI1ZDk3OTFmZDQ3NGRmNGVjYWM1MGQ0OTUwYjE2MmI5ZDY1NWQwZTJlNjIxOGU1NGVlNWUyMDNkMDQ2YjNlY2VkNDY1MTJkNTJhOTI4NmRlYjg1Nzc1YjBlMzljMGZlMzhlYjIsMiwx"
+    },
     "2fea028dd5866e84c3b0ff65c495b70e8248b986150023028dadec492e4fc63f": {
       "assessment": {
         "gaps": [
@@ -8042,7 +8104,7 @@
       "content_hash": "c657875350665a9f35d18ba497f61788e530d8bd6c502ebeeba28af2213cd244",
       "first_seen": "2026-10-21T07:57:47.389219+00:00",
       "identity_key": "3082c9b94f40f296eadbe141ef47bf3d93797f7c6cd3f132bb611c3d882392e4",
-      "last_seen": "2026-12-14T17:51:24.617962+00:00",
+      "last_seen": "2026-12-15T22:00:34.493838+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -8186,14 +8248,14 @@
     "310f86f61b2fd4500cd1810d834789f15ea4930bd75a7f6c8b2c617be785e228": {
       "assessment": {
         "gaps": [
-          "Chartered status is mentioned as a pathway, which may be a requirement",
+          "Chartered status is mentioned as a potential career progression opportunity; verify whether essential or desirable",
           "specialization in water/wastewater may not fully align with highways/roads/transport infrastructure background"
         ],
         "hard_reject": false,
         "matched": true,
         "permit_path": "critical_skills",
         "provisional": false,
-        "reason": "Strong civil-domain evidence and role/CV alignment, but Chartered status is mentioned as a pathway, which may be a requirement",
+        "reason": "Strong civil-domain evidence and role/CV alignment, but Chartered status is mentioned as a potential career progression opportunity.",
         "relocation_fit": "high",
         "role_family": "civil_engineer",
         "score": 90,
@@ -8206,10 +8268,10 @@
         ]
       },
       "company": "",
-      "content_hash": "db1825ac941c707944035644a63dae334823b3f3bb3571887117e980450142cb",
+      "content_hash": "41b7a439ed6c39f25a0823986bd269feb9d6b9a7ed01216d6e86cdcdef6ce1c5",
       "first_seen": "2026-11-24T23:39:59.722564+00:00",
       "identity_key": "310f86f61b2fd4500cd1810d834789f15ea4930bd75a7f6c8b2c617be785e228",
-      "last_seen": "2026-12-14T17:51:24.624649+00:00",
+      "last_seen": "2026-12-15T22:00:40.021013+00:00",
       "location": "Dublin, Ireland",
       "notified_at": "2026-11-29T10:50:45.654344+00:00",
       "notified_hash": "41b7a439ed6c39f25a0823986bd269feb9d6b9a7ed01216d6e86cdcdef6ce1c5",
@@ -8246,7 +8308,7 @@
       "content_hash": "2f4b704aeebab1fe01bda1bd0d2573f5cfc9c5b31f9d8cdb2f0e4553ef3c28c9",
       "first_seen": "2026-09-14T01:53:18.650685+00:00",
       "identity_key": "31185ade7044710dc267c18fe45c8997fe16961d3221f4787ad2241bfeed715e",
-      "last_seen": "2026-12-14T17:51:13.215552+00:00",
+      "last_seen": "2026-12-15T22:00:03.402591+00:00",
       "location": "Rosslare, Co. Wexford, IE",
       "notified_at": "2026-09-14T11:54:55.986069+00:00",
       "notified_hash": "2f4b704aeebab1fe01bda1bd0d2573f5cfc9c5b31f9d8cdb2f0e4553ef3c28c9",
@@ -8905,7 +8967,7 @@
       "content_hash": "56048d1db37356eb87ae26beb54323f1868fef550428aaff39da1aeafd10c88b",
       "first_seen": "2026-11-20T10:19:11.352202+00:00",
       "identity_key": "345af0556a2828401f20019e648548aa6d20bff4ebf21fd78280edcc0444c6e2",
-      "last_seen": "2026-12-14T17:51:24.615449+00:00",
+      "last_seen": "2026-12-15T22:00:34.492423+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -9443,7 +9505,7 @@
       "content_hash": "4da00c63ad249a252fa8e034ea482f8c0ff46f46dca7948f9d9e369ca5f94570",
       "first_seen": "2026-09-14T01:53:19.043378+00:00",
       "identity_key": "38f8335e6a15d8f671c5a6b5ddfc04ee0dd27d0afbf50fc574ab716534974ac4",
-      "last_seen": "2026-12-14T17:51:24.623573+00:00",
+      "last_seen": "2026-12-15T22:00:34.497007+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -9553,7 +9615,7 @@
       "content_hash": "747d717592e495d74023b1279524ef7dd1ee88a413ab0eb99ffc6bb8cba97614",
       "first_seen": "2026-12-11T18:33:04.540536+00:00",
       "identity_key": "39a62dad03d4fd5729c70cc9a69cef6c784f40ca0d30999036bce9ddea379e9b",
-      "last_seen": "2026-12-14T17:51:30.058366+00:00",
+      "last_seen": "2026-12-15T22:00:42.942963+00:00",
       "location": "Ireland",
       "notified_at": "2026-12-11T18:33:06.118332+00:00",
       "notified_hash": "747d717592e495d74023b1279524ef7dd1ee88a413ab0eb99ffc6bb8cba97614",
@@ -9720,7 +9782,7 @@
       "content_hash": "0ee42d3edabe6c39efc9956f7478ba2195e6fa4a5e39fda1e7b1be19d4978eef",
       "first_seen": "2026-12-09T00:57:50.690454+00:00",
       "identity_key": "3a23534d740c0e7eca9f5e0e3742a74f20d58d1b00cf30b528e87ceeb6ab2a36",
-      "last_seen": "2026-12-14T17:51:24.608794+00:00",
+      "last_seen": "2026-12-15T22:00:34.488675+00:00",
       "location": "Dublin, ie",
       "notified_at": "2026-12-09T00:58:24.785993+00:00",
       "notified_hash": "0ee42d3edabe6c39efc9956f7478ba2195e6fa4a5e39fda1e7b1be19d4978eef",
@@ -9785,7 +9847,7 @@
       "content_hash": "cab2418a97dbad8b2099606585b775f408187d1e0ed3a8a089f83b3d5f861d3e",
       "first_seen": "2026-11-11T09:45:03.465702+00:00",
       "identity_key": "3ad2f24b2eda693542557e6b3f2926440e64a67a3ff24c5ef3a835043ba17e9b",
-      "last_seen": "2026-12-14T17:51:21.681099+00:00",
+      "last_seen": "2026-12-15T22:00:03.404424+00:00",
       "location": "Cork, IE",
       "notified_at": null,
       "notified_hash": null,
@@ -9863,42 +9925,6 @@
       "source": "PublicJobs",
       "title": "Senior Engineer - Wicklow County Council",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-99ba28af70f6/candidate/so/pm/1/pl/3/opp/7461-Senior-Engineer-Wicklow-County-Council/en-GB"
-    },
-    "3b2ab8c81797a6c473eea25b20ec86905b01127071bf6d399d4430118f655f70": {
-      "assessment": {
-        "gaps": [
-          "civil domain is not explicit",
-          "lack of specific mention of highways/roads/transport infrastructure",
-          "no clear evidence of Civil 3D/AutoCAD skills"
-        ],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "general",
-        "provisional": false,
-        "reason": "The role involves implementation of capital projects in areas such as transportation and infrastructure, which is relevant to the candidate's experience in highways/roads/transport infrastructure.",
-        "relocation_fit": "medium",
-        "role_family": "civil_engineer",
-        "score": 85,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "experience in transportation and infrastructure",
-          "permanent role",
-          "full-time working pattern"
-        ]
-      },
-      "company": "",
-      "content_hash": "3c7b7ae6533b47ba917bd30d90acc2002add708383438ff750fd51b8c8881f28",
-      "first_seen": "2026-09-15T18:25:38.463075+00:00",
-      "identity_key": "3b2ab8c81797a6c473eea25b20ec86905b01127071bf6d399d4430118f655f70",
-      "last_seen": "2026-09-15T18:25:38.463090+00:00",
-      "location": "Kilkenny, Ireland",
-      "notified_at": "2026-09-15T18:25:44.741734+00:00",
-      "notified_hash": "3c7b7ae6533b47ba917bd30d90acc2002add708383438ff750fd51b8c8881f28",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Senior Engineer - Kilkenny County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-e2e3d7a02757/candidate/so/pm/1/pl/3/opp/5280-Senior-Engineer-Kilkenny-County-Council/en-GB"
     },
     "3b60d80aefd798394385ed4459a084b158cf1669e2c86f266cebbb6e94f061e7": {
       "assessment": {
@@ -10371,7 +10397,7 @@
       "content_hash": "19d096d2e5e97d4a6d2417638398e7812698be7dcf81443c637011b4e0639b93",
       "first_seen": "2026-10-27T19:44:09.009391+00:00",
       "identity_key": "3e755f41b8da6e53f4eefb9cdeab86f93da9e44a423bed901d16596f4b5bc03c",
-      "last_seen": "2026-12-14T17:51:13.216829+00:00",
+      "last_seen": "2026-12-15T22:00:03.403261+00:00",
       "location": "Otley, Leeds, GB",
       "notified_at": null,
       "notified_hash": null,
@@ -10523,39 +10549,6 @@
       "source": "PublicJobs",
       "title": "Senior Engineer - Wicklow County Council",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-e7c016d6a221/candidate/so/pm/1/pl/3/opp/7461-Senior-Engineer-Wicklow-County-Council/en-GB"
-    },
-    "3f81300f70c233481167fd96473f20eb5afc19a3b28c10c47a47fccb51d9baca": {
-      "assessment": {
-        "gaps": [],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "general",
-        "provisional": false,
-        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
-        "relocation_fit": "medium",
-        "role_family": "engineer",
-        "score": 78,
-        "source": "ai-groq_primary",
-        "strengths": [
-          "civil-domain evidence: roads, municipal, nta",
-          "roads",
-          "dpr",
-          "permanent role"
-        ]
-      },
-      "company": "",
-      "content_hash": "34df78410d1cc9767cc2498e9a1368f338ddc4a2136d55a70b4662f9c729f2aa",
-      "first_seen": "2026-09-16T18:23:51.328572+00:00",
-      "identity_key": "3f81300f70c233481167fd96473f20eb5afc19a3b28c10c47a47fccb51d9baca",
-      "last_seen": "2026-09-16T18:23:51.328585+00:00",
-      "location": "Wicklow, Ireland",
-      "notified_at": "2026-09-16T18:24:00.911650+00:00",
-      "notified_hash": "34df78410d1cc9767cc2498e9a1368f338ddc4a2136d55a70b4662f9c729f2aa",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Senior Engineer - Wicklow County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-63a347c0909a/candidate/so/pm/1/pl/3/opp/7461-Senior-Engineer-Wicklow-County-Council/en-GB"
     },
     "3f8e911dc62cc6fd19c59440d560a1a9100ec00eaba38205b4de09b03f480fe7": {
       "assessment": {
@@ -10737,7 +10730,7 @@
       "content_hash": "a37c51d2a17605bbf439e648580177485040cf5e22edf320048a4e2a236b7cf3",
       "first_seen": "2026-12-10T17:08:15.378079+00:00",
       "identity_key": "4047a624d3a38ced0313397842a08bf4b64eb5ada4d6a29affa2ce0b120e1b40",
-      "last_seen": "2026-12-14T17:51:24.608109+00:00",
+      "last_seen": "2026-12-15T22:00:34.488300+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -10774,7 +10767,7 @@
       "content_hash": "8c96e80df3a73f71ade7bc689490d22f345a8028a196ef07b28ef3c16b7d84bc",
       "first_seen": "2026-12-09T15:16:19.134259+00:00",
       "identity_key": "406ab9fe9523c50509441c5eb23b922e2ea1bb3a638e06510c5c120ee06899cc",
-      "last_seen": "2026-12-14T17:51:24.608435+00:00",
+      "last_seen": "2026-12-15T22:00:34.488484+00:00",
       "location": "Dublin, ie",
       "notified_at": "2026-12-09T15:16:25.670633+00:00",
       "notified_hash": "8c96e80df3a73f71ade7bc689490d22f345a8028a196ef07b28ef3c16b7d84bc",
@@ -10880,7 +10873,7 @@
       "content_hash": "570a97e9333b1ec4c788fd89f204a8ac8c447112ddb6c8537323903bf6b7f763",
       "first_seen": "2026-11-27T11:10:06.344329+00:00",
       "identity_key": "409a94750e20cf710bc5247bfb0d72b8eb63e080fe9f875ca0219905b39c2a22",
-      "last_seen": "2026-12-14T17:51:24.612785+00:00",
+      "last_seen": "2026-12-15T22:00:34.490926+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": "2026-11-27T11:10:27.299151+00:00",
       "notified_hash": "570a97e9333b1ec4c788fd89f204a8ac8c447112ddb6c8537323903bf6b7f763",
@@ -11072,7 +11065,7 @@
       "content_hash": "1dfa7adaba9ced1a0ca660c9aa965a33412b9b907566caf08d21ca66f91262b5",
       "first_seen": "2026-10-13T20:25:02.470424+00:00",
       "identity_key": "420338cc122e9352c04077d6784ace4d96ac84c7da789d79f55e511b98e03f7e",
-      "last_seen": "2026-12-14T17:51:24.622047+00:00",
+      "last_seen": "2026-12-15T22:00:34.496141+00:00",
       "location": "Dublin, Ireland",
       "notified_at": "2026-10-13T20:25:45.390745+00:00",
       "notified_hash": "ab4e8f30bf15b21d98da1a341d08ac1c9889f165494f580e2e42bd031ae4c83c",
@@ -11453,7 +11446,7 @@
       "content_hash": "20201a25d9316d3bca3a8e192e223f1bc5249ba9e28cbe0acdb77a74856f28e8",
       "first_seen": "2026-12-13T16:24:41.889474+00:00",
       "identity_key": "44545f8e051670d5c940c65570685f979841e419aaac12d91c3e85793e8172a2",
-      "last_seen": "2026-12-14T17:51:30.059072+00:00",
+      "last_seen": "2026-12-15T22:00:42.943292+00:00",
       "location": "Ireland",
       "notified_at": "2026-12-13T16:24:42.926476+00:00",
       "notified_hash": "20201a25d9316d3bca3a8e192e223f1bc5249ba9e28cbe0acdb77a74856f28e8",
@@ -11746,7 +11739,7 @@
       "content_hash": "1cf51ef902f5f03fee03d987d1b554a529ebaf66df382e39d896f14585849fab",
       "first_seen": "2026-12-02T12:40:17.312379+00:00",
       "identity_key": "45b088394603d9ee1ca687964c44302cc51419c3bf95b456627c3be4647638a0",
-      "last_seen": "2026-12-14T17:51:24.610420+00:00",
+      "last_seen": "2026-12-15T22:00:34.489600+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -11755,6 +11748,43 @@
       "source": "AECOM",
       "title": "Senior Project Manager Strategy - Transport",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000164551159-senior-project-manager-strategy-transport?oga=true"
+    },
+    "461ca933996aae4e9474513041291eb98652b665d8e3b08d312575d6b140f9ab": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "high",
+        "role_family": "civil_engineer",
+        "score": 100,
+        "source": "deterministic",
+        "strengths": [
+          "civil-domain evidence: civil engineering, civil engineer, civil 3d, highway",
+          "civil 3d",
+          "highway",
+          "roads",
+          "road design",
+          "detailed design",
+          "quality control",
+          "transport infrastructure"
+        ]
+      },
+      "company": "",
+      "content_hash": "504dbb431b248824d0431ce86fa9cafdccc3467aae042c5f0fdc101eff277e03",
+      "first_seen": "2026-12-15T22:00:11.601815+00:00",
+      "identity_key": "461ca933996aae4e9474513041291eb98652b665d8e3b08d312575d6b140f9ab",
+      "last_seen": "2026-12-15T22:00:11.601818+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-15T22:01:19.011538+00:00",
+      "notified_hash": "504dbb431b248824d0431ce86fa9cafdccc3467aae042c5f0fdc101eff277e03",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "SYSTRA",
+      "title": "Senior/ Intermediate Civil Engineer",
+      "url": "https://www.systra.com/ireland/job-offers/senior-intermediate-civil-engineer-en-12741"
     },
     "463cc256401d686fad46ca958f31f310730e16eae44e94d4c50d5d652dff1f03": {
       "assessment": {
@@ -11886,6 +11916,36 @@
       "source": "AECOM",
       "title": "Project Engineer-Infrastructure",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000164187359-project-engineer-infrastructure?oga=true"
+    },
+    "4810aa35e2bb60c1571ec008e0f271a7cac5c3b0fe3f7571a5f5d7fa90cfeb7b": {
+      "assessment": {
+        "gaps": [
+          "No job description or responsibilities provided; cannot verify civil domain relevance; no location confirmation; no evidence of required skills or experience."
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy description provides only an email subject with no substantive details about duties, required skills, or location specifics. There is insufficient evidence to confirm a civil engineering role in Ireland or assess eligibility for a work permit.",
+        "relocation_fit": "low",
+        "role_family": "site_engineer",
+        "score": 10,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "4aee4866ec4e3f3823b7e40d493009c972cc611c7e11fe96903e5db3b74814db",
+      "first_seen": "2026-12-15T22:01:16.854217+00:00",
+      "identity_key": "4810aa35e2bb60c1571ec008e0f271a7cac5c3b0fe3f7571a5f5d7fa90cfeb7b",
+      "last_seen": "2026-12-15T22:01:16.854222+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "PARIDALA Tirupathi Rao Site Engineer at National highway…",
+      "url": "https://in.linkedin.com/comm/in/paridala-tirupathi-rao-046b51169?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BNST4UxFdTXqpAhsjgNjchA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0m0GvP7qma5YA1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mxp0yawt~26-null-null&eid=uk2z7p-mxp0yawt-26&otpToken=ZjZjZGQxYTQ1MjBjZGNjN2NjYTA1YTUzYTVkYzFmYWEwODZiMzI3NDgwYzc4NTI1ZDk3OTFmZDQ3NGRmNGVjYWM1MGQ0OTUwYjE2MmI5ZDY1NWQwZTJlNjIxOGU1NGVlNWUyMDNkMDQ2YjNlY2VkNDY1MTJkNTJhOTI4NmRlYjg1Nzc1YjBlMzljMGZlMzhlYjIsMiwx"
     },
     "48611b9c77fd207a19fb20627f7ea2c0c484d53484d6b58f7fefc8a90bba0b63": {
       "assessment": {
@@ -12799,7 +12859,7 @@
       "content_hash": "7cbb94495b536dba51796f41402630752a513d5a677c913f34b5d188484cd6ad",
       "first_seen": "2026-11-26T11:19:11.860405+00:00",
       "identity_key": "4ee92d385ad0addbbb418431e3dcd22dec2f5401186bd703093e269e3607f749",
-      "last_seen": "2026-12-14T17:51:24.614882+00:00",
+      "last_seen": "2026-12-15T22:00:34.492103+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -13144,7 +13204,7 @@
       "content_hash": "b9ced0ba11c826ce7ab63f30bb4e377212d3d5b49f58b0d4dbeaf1fb5e81d2c4",
       "first_seen": "2026-11-30T12:03:11.737599+00:00",
       "identity_key": "5026640f22075f86b9a563ff3312790cbf1c7e835f6efdcd7a876d7ca07240ad",
-      "last_seen": "2026-12-14T17:51:24.611427+00:00",
+      "last_seen": "2026-12-15T22:00:34.490168+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": "2026-11-30T12:03:43.631813+00:00",
       "notified_hash": "b9ced0ba11c826ce7ab63f30bb4e377212d3d5b49f58b0d4dbeaf1fb5e81d2c4",
@@ -13506,7 +13566,7 @@
       "content_hash": "4c261a900cc93ace6afdcf76759a2da1fce8a67dd9d3edc9be7270fec695c0a5",
       "first_seen": "2026-11-26T23:13:35.124530+00:00",
       "identity_key": "535eaed9be7bb8339f43a4f9b04522e15bdf11f64be738ec740e532e3fb218d0",
-      "last_seen": "2026-12-14T17:51:24.613386+00:00",
+      "last_seen": "2026-12-15T22:00:34.491268+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -13981,7 +14041,7 @@
       "content_hash": "cfa21a349e330fc8eb25bb448dac74d0437667e10e5450396e8aaf8545d7e3a7",
       "first_seen": "2026-11-30T12:03:08.346482+00:00",
       "identity_key": "57b88d5dd4d904564cd14ff0f41b2a0cf24b01454e012e3cdbd1ed21b57498a9",
-      "last_seen": "2026-12-14T17:51:24.611094+00:00",
+      "last_seen": "2026-12-15T22:00:34.489979+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -14009,7 +14069,7 @@
       "content_hash": "965d82b057147280bb52b5af04329a41be9880cc11e12a6b19fcad6824993ea0",
       "first_seen": "2026-12-09T00:57:55.375684+00:00",
       "identity_key": "586b403eb5079b6d6583d7b09747151ea82a6a6b9cb20d0b10b18f7df3ddb1d0",
-      "last_seen": "2026-12-14T17:51:24.609135+00:00",
+      "last_seen": "2026-12-15T22:00:34.488867+00:00",
       "location": "Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -14041,7 +14101,7 @@
       "content_hash": "9dbe9e861ee7c1a424d20c1bc689a30d746121a82a030a5a79f9ebede65c1f67",
       "first_seen": "2026-11-18T22:16:10.407189+00:00",
       "identity_key": "58abb9cb96d2f456f86588764ce9035912fb8d987b19165eef19bd9a8f55c8d4",
-      "last_seen": "2026-12-14T17:51:21.680677+00:00",
+      "last_seen": "2026-12-15T22:00:03.404207+00:00",
       "location": "Dublin, IE",
       "notified_at": null,
       "notified_hash": null,
@@ -14494,7 +14554,7 @@
       "content_hash": "c4174f6226e71635b778a53f39c63f374f83866f0bacffb58160534588f27cc6",
       "first_seen": "2026-10-01T19:49:34.088610+00:00",
       "identity_key": "5c7c1cd411e1b93ab7d88636eba950a60cbdff38c0a34447f7c0e91cc4e59058",
-      "last_seen": "2026-12-14T17:51:24.619703+00:00",
+      "last_seen": "2026-12-15T22:00:34.494814+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": "2026-10-01T19:49:56.922680+00:00",
       "notified_hash": "dd76368e5316abcb6588e7571b1865c182608839a0fb47830147ade5ce30f6bc",
@@ -14503,43 +14563,6 @@
       "source": "AECOM",
       "title": "Project Manager - Major Transportation Infrastructure Delivery, Metrolink, Roads & Public Transportation",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000152966200-project-manager-major-transportation-infrastructure-delivery-metrolink-roads-public-transportation?oga=true"
-    },
-    "5cc18f1cafd5eb49c94964609f5d807b3c8c9ed506117ac277d25236a4a35109": {
-      "assessment": {
-        "gaps": [
-          "Specific EU RISM directive knowledge",
-          "TII HD 15-19 standards familiarity",
-          "Experience with local authority road safety frameworks"
-        ],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The vacancy is a civil engineering role focused on road safety, aligning with the candidate’s experience in highways, road design, and safety. The role requires knowledge of EU RISM directives and TII standards, which are not explicitly mentioned in the candidate’s profile, creating a potential knowledge gap. No explicit sponsorship requirement is stated, so permit eligibility remains unclear.",
-        "relocation_fit": "high",
-        "role_family": "Road Safety Engineer",
-        "score": 85,
-        "source": "ai-groq_primary",
-        "strengths": [
-          "Roads and highways experience",
-          "Design and safety expertise",
-          "6.5+ years in civil engineering",
-          "Alignment design and Civil 3D skills"
-        ]
-      },
-      "company": "",
-      "content_hash": "9edf1e6fec13fb169c125cc4ad085f06a80d1b78d740ff9c89ccb1c56ed787b8",
-      "first_seen": "2026-09-16T18:23:59.845791+00:00",
-      "identity_key": "5cc18f1cafd5eb49c94964609f5d807b3c8c9ed506117ac277d25236a4a35109",
-      "last_seen": "2026-09-16T18:23:59.845806+00:00",
-      "location": "Kerry, Ireland",
-      "notified_at": "2026-09-16T18:24:00.911012+00:00",
-      "notified_hash": "9edf1e6fec13fb169c125cc4ad085f06a80d1b78d740ff9c89ccb1c56ed787b8",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Regional Road Safety Engineer - Kerry County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-63a347c0909a/candidate/so/pm/1/pl/3/opp/6851-Regional-Road-Safety-Engineer-Kerry-County-Council/en-GB"
     },
     "5d08745bb54adc5a471869fdd1cd3855fc7085923ce6ed3c7987bc0b159e3c55": {
       "assessment": {
@@ -15078,7 +15101,7 @@
       "content_hash": "a369f6a2af1bfb6a1ed85b8eeb32b8163673e17dd1794c51c8daaaf8ca5fdc8f",
       "first_seen": "2026-12-10T17:07:59.091440+00:00",
       "identity_key": "600f15183dd096380fdbbbc0ae419097eab1bd1b89bf13bf97fd726120bfb31d",
-      "last_seen": "2026-12-14T17:51:24.606149+00:00",
+      "last_seen": "2026-12-15T22:00:34.487211+00:00",
       "location": "Cork, ie",
       "notified_at": "2026-12-10T17:08:47.590203+00:00",
       "notified_hash": "a369f6a2af1bfb6a1ed85b8eeb32b8163673e17dd1794c51c8daaaf8ca5fdc8f",
@@ -15480,7 +15503,7 @@
       "content_hash": "06f8992615256bae212ae08ff2fea0f55411be8b8424896e388c545b9e15fcd0",
       "first_seen": "2026-11-18T22:16:54.913125+00:00",
       "identity_key": "639ea9cc7b767c24f0f33c0b7ccdf8b233e909778a888cd94ea128214b1e85cd",
-      "last_seen": "2026-12-14T17:51:24.625646+00:00",
+      "last_seen": "2026-12-15T22:00:40.021638+00:00",
       "location": "Dublin, Ireland",
       "notified_at": "2026-11-18T22:17:22.229623+00:00",
       "notified_hash": "06f8992615256bae212ae08ff2fea0f55411be8b8424896e388c545b9e15fcd0",
@@ -15942,7 +15965,7 @@
       "content_hash": "42229cb8c4bf1dc8cb81c0279b2b79cf50e6612a2af541ec2ec98ec06154cfaf",
       "first_seen": "2026-11-24T01:51:59.854085+00:00",
       "identity_key": "6757157760bf6c804c12277d9b3ef03031a382df12b1e53f27a3ceedece1db10",
-      "last_seen": "2026-12-14T17:51:21.681665+00:00",
+      "last_seen": "2026-12-15T22:00:03.404716+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -15979,42 +16002,6 @@
       "source": "LinkedIn",
       "title": "Site Engineer",
       "url": "https://www.linkedin.com/comm/jobs/view/4474426927?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BcGEt5H9MTIqNraR911vXaw%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1E6Ser-8liKIs1&trkEmail=eml-email_next_best_action_digest_01-gPLe3iiPQced3wqTlBIYOg%3D%3D-0-2wJIRPtryQT1SAgnGq9LmA%3D%3D-null-uk2z7p~mv8bd5o9~4g-null-null&eid=uk2z7p-mv8bd5o9-4g&otpToken=Yzg5YmRjOTdiY2FiNTc2ZWU5MWViYTZkODI2MWNlMzg3MWRhMjhmMjQwMTA4ZWY1YWI3Y2Y0ZjBmZWY0MzYzOTZjZjY3YWNhMWU4ZTNjZDc2YjU1MjEyNTZjNWYyY2I5Yjc5ZjAwMjUwMTA1ZDc4MDI0NDdhZjY0Y2YyMjEwOTBhNTkzOTE0NDA5ODAxMWQzOTAsMiwx"
-    },
-    "679c972340cbd19d5737a3bd4515c70b46a74dac81742a8658be701e386d150c": {
-      "assessment": {
-        "gaps": [
-          "civil domain is not explicit",
-          "lack of specific mention of highways/roads/transport infrastructure",
-          "no clear evidence of Civil 3D/AutoCAD skills"
-        ],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "general",
-        "provisional": false,
-        "reason": "The role involves implementation of capital projects in areas such as transportation and infrastructure, which is relevant to the candidate's experience in highways/roads/transport infrastructure.",
-        "relocation_fit": "medium",
-        "role_family": "civil_engineer",
-        "score": 85,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "experience in transportation and infrastructure",
-          "permanent role",
-          "full-time position with fixed hours"
-        ]
-      },
-      "company": "",
-      "content_hash": "3c7b7ae6533b47ba917bd30d90acc2002add708383438ff750fd51b8c8881f28",
-      "first_seen": "2026-09-16T07:54:33.643838+00:00",
-      "identity_key": "679c972340cbd19d5737a3bd4515c70b46a74dac81742a8658be701e386d150c",
-      "last_seen": "2026-09-16T07:54:33.643854+00:00",
-      "location": "Kilkenny, Ireland",
-      "notified_at": "2026-09-16T07:54:40.245437+00:00",
-      "notified_hash": "3c7b7ae6533b47ba917bd30d90acc2002add708383438ff750fd51b8c8881f28",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Senior Engineer - Kilkenny County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-20d2f0afb2ec/candidate/so/pm/1/pl/3/opp/5280-Senior-Engineer-Kilkenny-County-Council/en-GB"
     },
     "67b335f84ed90d32d7a7a92e239cb42e50808523c816e56189298a01dcec4865": {
       "assessment": {
@@ -16265,7 +16252,7 @@
       "content_hash": "097224e00b821e37a25662913cc6ede0cf472c2db3f4b39eff789083708ae53f",
       "first_seen": "2026-10-23T18:39:51.476119+00:00",
       "identity_key": "69be0e2f79efc759f3785282df5d1f550f7fc43250fe7b68c26a48bfb63be86b",
-      "last_seen": "2026-12-14T17:51:13.217009+00:00",
+      "last_seen": "2026-12-15T22:00:03.403354+00:00",
       "location": "Dublin, IE",
       "notified_at": "2026-10-23T18:41:03.884152+00:00",
       "notified_hash": "097224e00b821e37a25662913cc6ede0cf472c2db3f4b39eff789083708ae53f",
@@ -16297,7 +16284,7 @@
       "content_hash": "ff83d7b545eff5972f6a354fc9f2cbf97e726d2358108872121f3cb072621501",
       "first_seen": "2026-11-24T23:40:03.177244+00:00",
       "identity_key": "6a0ebc92603192dde26f5362455eef6f4a8ebbcb9853a7c74ef3261880e4d69c",
-      "last_seen": "2026-12-14T17:51:24.624259+00:00",
+      "last_seen": "2026-12-15T22:00:40.021245+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -16950,7 +16937,7 @@
       "content_hash": "cafec1c32b4aaeb99bb94b8a0bdef87894b4246694461acc79b5a329e172b096",
       "first_seen": "2026-11-24T23:39:51.230423+00:00",
       "identity_key": "6d0f5b7ecc6ddda17fbb2a89880636700a0de76e17c2d6f54870548a49e9acf1",
-      "last_seen": "2026-12-14T17:51:24.615147+00:00",
+      "last_seen": "2026-12-15T22:00:34.492251+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -17449,7 +17436,7 @@
       "content_hash": "76bb805861974db00740110c07242ae12db48b38dd0906988bb6559c80ad554f",
       "first_seen": "2026-12-10T17:08:12.878110+00:00",
       "identity_key": "6f737e8f4b481781b3390d6e917b686f06f13db57e53c9aaf2768e563af19c0b",
-      "last_seen": "2026-12-14T17:51:24.607706+00:00",
+      "last_seen": "2026-12-15T22:00:34.488070+00:00",
       "location": "Dublin, ie",
       "notified_at": "2026-12-10T17:08:47.589727+00:00",
       "notified_hash": "76bb805861974db00740110c07242ae12db48b38dd0906988bb6559c80ad554f",
@@ -17926,7 +17913,7 @@
       "content_hash": "1bf25bc8fec785ae98f91a94b76e7e7c98d5f31f344535fcc8b61e9a9367786c",
       "first_seen": "2026-11-18T10:33:22.019308+00:00",
       "identity_key": "71aba948c6ed60df666e7348c141b01fade261e3ceaf0935bad2bf65952477de",
-      "last_seen": "2026-12-14T17:51:21.681283+00:00",
+      "last_seen": "2026-12-15T22:00:03.404519+00:00",
       "location": "Dublin, Dublin, Ireland, dundalk, Louth, Ireland",
       "notified_at": "2026-11-18T10:33:54.387970+00:00",
       "notified_hash": "1bf25bc8fec785ae98f91a94b76e7e7c98d5f31f344535fcc8b61e9a9367786c",
@@ -18020,7 +18007,7 @@
       "content_hash": "f62b981c17a65ae509c38edcda24358cdceb1f6e46140409b0ec21bf921e6d18",
       "first_seen": "2026-10-07T20:09:02.921974+00:00",
       "identity_key": "72a6ec0bc8d38fbd03d38362e1f5e625923902f99949d193b674189151342fb0",
-      "last_seen": "2026-12-14T17:51:24.618593+00:00",
+      "last_seen": "2026-12-15T22:00:34.494194+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -18125,7 +18112,7 @@
       "content_hash": "c12fe1a92a27577e806c323067ab0bfc4b0b83cc488cad40f790ed5eb551d65a",
       "first_seen": "2026-09-23T07:58:25.061377+00:00",
       "identity_key": "732c502d670ea947891531c4195d9a682a698b26411336626bd0916f8ea7beef",
-      "last_seen": "2026-12-14T17:51:24.620331+00:00",
+      "last_seen": "2026-12-15T22:00:34.495185+00:00",
       "location": "Cork, ie",
       "notified_at": "2026-09-23T07:59:43.253632+00:00",
       "notified_hash": "c12fe1a92a27577e806c323067ab0bfc4b0b83cc488cad40f790ed5eb551d65a",
@@ -18303,6 +18290,37 @@
       "title": "Vinay Kumar Site Engineer | Civil Engineer |…",
       "url": "https://ie.linkedin.com/comm/in/vinay-kumar-baa5ab192?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3B6s71yH%2FnQLy92QTfobnOMA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0Jxkxw74haFcs1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mv2pw23w~av-null-null&eid=uk2z7p-mv2pw23w-av&otpToken=ODdmNjg1NTdhYzk5OGVlMTJhNGEwOTc3OGRkNTFmYTEyNGIzMjgyYzJkMzE5OTg1ZTQ0NTU2YTE3ZWQ5MTM4YWEyYzI5YzkxZmIyOTA3M2QwMDdmZTNjNmYxMTc3NTA5YjQzZmMzODg1ODkxYzA3ZDg5MGJhMjk4ODgwYTUxOWNmNzFkNTZhM2JkYzZhZjQyNjgsMiwx"
     },
+    "73a01746b123a35a56b666799276af47fc08e33b42d3bedfbb56d7260cb3e1e2": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "high",
+        "role_family": "civil_engineer",
+        "score": 98,
+        "source": "deterministic",
+        "strengths": [
+          "civil-domain evidence: civil engineer, highway",
+          "highway"
+        ]
+      },
+      "company": "",
+      "content_hash": "2824c2f313bffc355f76d9f056d585d1936d35466e1e24a5353bce10b6d4ed4c",
+      "first_seen": "2026-12-15T22:01:03.246318+00:00",
+      "identity_key": "73a01746b123a35a56b666799276af47fc08e33b42d3bedfbb56d7260cb3e1e2",
+      "last_seen": "2026-12-15T22:01:03.246319+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-15T22:01:19.011690+00:00",
+      "notified_hash": "2824c2f313bffc355f76d9f056d585d1936d35466e1e24a5353bce10b6d4ed4c",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Shreyas G Civil Engineer at National Highways…",
+      "url": "https://in.linkedin.com/comm/in/shreyas-g-a3737230a?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BNST4UxFdTXqpAhsjgNjchA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0m0GvP7qma5YA1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mxp0yawt~26-null-null&eid=uk2z7p-mxp0yawt-26&otpToken=ZjZjZGQxYTQ1MjBjZGNjN2NjYTA1YTUzYTVkYzFmYWEwODZiMzI3NDgwYzc4NTI1ZDk3OTFmZDQ3NGRmNGVjYWM1MGQ0OTUwYjE2MmI5ZDY1NWQwZTJlNjIxOGU1NGVlNWUyMDNkMDQ2YjNlY2VkNDY1MTJkNTJhOTI4NmRlYjg1Nzc1YjBlMzljMGZlMzhlYjIsMiwx"
+    },
     "73b084beda8c394320e01f6ebac635f8783a41f9d244af0fcb1d1f26f972b16a": {
       "assessment": {
         "gaps": [
@@ -18422,7 +18440,7 @@
       "content_hash": "0c0625eeeb2fcdc903d1d79fe1ec383156fdecd498677b6fc0aa939cfb8ae881",
       "first_seen": "2026-10-06T19:43:29.299656+00:00",
       "identity_key": "748160b555db6146d69887e3a4c8d7330a3b18bc180e25dd1ea5a034fee43a8b",
-      "last_seen": "2026-12-14T17:51:13.217752+00:00",
+      "last_seen": "2026-12-15T22:00:03.403728+00:00",
       "location": "Cork, IE",
       "notified_at": "2026-10-06T19:45:03.744746+00:00",
       "notified_hash": "0c0625eeeb2fcdc903d1d79fe1ec383156fdecd498677b6fc0aa939cfb8ae881",
@@ -18461,7 +18479,7 @@
       "content_hash": "6a9f75eb115ae8c1c647e451d7f8624d4f71bbe59b1cbe92a04d7859007372d3",
       "first_seen": "2026-09-14T01:53:18.625465+00:00",
       "identity_key": "74982f41cca716754e3e5993cbaf9f94c177866d6f9d0a94aa8c7dc5e74b18bb",
-      "last_seen": "2026-12-14T17:51:13.215329+00:00",
+      "last_seen": "2026-12-15T22:00:03.402486+00:00",
       "location": "Dublin, IE",
       "notified_at": "2026-09-14T11:54:55.986224+00:00",
       "notified_hash": "6a9f75eb115ae8c1c647e451d7f8624d4f71bbe59b1cbe92a04d7859007372d3",
@@ -18661,7 +18679,7 @@
       "content_hash": "85fd01b97dd3d22e3b7c4e8e23213c2f5481352a9ddcab02260fb6932a86cbcb",
       "first_seen": "2026-11-17T22:35:47.164383+00:00",
       "identity_key": "75b9eb9aedb15ab96dba15b47459afe4d6e0d53011b2c1cd487e50d83afa7973",
-      "last_seen": "2026-12-14T17:51:13.215111+00:00",
+      "last_seen": "2026-12-15T22:00:03.402383+00:00",
       "location": "Dublin or Cork, IE",
       "notified_at": "2026-11-17T22:36:31.725002+00:00",
       "notified_hash": "85fd01b97dd3d22e3b7c4e8e23213c2f5481352a9ddcab02260fb6932a86cbcb",
@@ -18883,6 +18901,41 @@
       "source": "LinkedIn",
       "title": "Irewole Abiodun Civil Engineering Technician at Irewole…",
       "url": "https://ng.linkedin.com/comm/in/irewole-abiodun-992041447?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BONqbEuBOSaCM4NOZsIjlpw%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2XsCjS_Sza5cw1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mvvap45c~cs-null-null&eid=uk2z7p-mvvap45c-cs&otpToken=NTgwYjJkNWQwNzZmYzkwZDc0NmI2MTliYWYxYjViYjlkNDY2ZGYxM2RjYWNiNGQxOGY0ZGQwNTAzY2RkZGJlMGY4ZDdlZGY5ZmQzMzE3NGYwYWM1ZmZlODY5ZTQ2MzJhOWJkM2U4MjQ2NmNlOTljMjA0N2Q4MTFhY2MwODdmOWYxNjgyNzBiZDcwZmU4OTdlMjUsMiwx"
+    },
+    "781af1cc3be970c8de36fd71e47d0af443bb8ccdc0e70b7b3c8de7e47f4a2f55": {
+      "assessment": {
+        "gaps": [
+          "no mention of alignment design or DPRs experience",
+          "no mention of QA/QC or contractor/consultant/utility coordination experience"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "high",
+        "role_family": "site_engineer",
+        "score": 92,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "highways/roads/transport infrastructure experience",
+          "Civil 3D and AutoCAD skills",
+          "construction/site supervision experience"
+        ]
+      },
+      "company": "",
+      "content_hash": "1d7646898ae49986782672687c3fca62e459a7e2c86d3b51972a064c4d3c7f63",
+      "first_seen": "2026-12-15T22:00:55.700458+00:00",
+      "identity_key": "781af1cc3be970c8de36fd71e47d0af443bb8ccdc0e70b7b3c8de7e47f4a2f55",
+      "last_seen": "2026-12-15T22:00:55.700464+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-15T22:01:19.011832+00:00",
+      "notified_hash": "1d7646898ae49986782672687c3fca62e459a7e2c86d3b51972a064c4d3c7f63",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Site Engineer Reach Active Limited · Dublin (On-site) View",
+      "url": "https://www.linkedin.com/comm/jobs/view/4490888404?lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3B2lTVnUf4R9ScwLHTOwwAGg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1ZEGt1jvQi5YA1&trkEmail=eml-email_career_insights_01-top~jobs~applied~1-0-link-null-uk2z7p~mxownyo8~l8-null-null&eid=uk2z7p-mxownyo8-l8&otpToken=NWI2Njk5OWQzZWMwMzAxYTY3ZWE1NmM0NzQ1MTVjOTIzYjQwNzlmZWNiNjBjNjU3YmE3NjA3ZDFhNWQwMjIzNTg0MDA5NzU0MmM0NjIzOTc3ZjY5NGUyYzE4NWEzYjZkMDgzNTE3NTFiZmVmZjQxNWI4OWY1YTVjMjA2MDY0Njg2NzE3ZDQwYmYxYThkNjU2MzcsMiwx"
     },
     "78ea28817a071d63c62fc9303579f282a4711622a7a65ab12dba5bddda949a82": {
       "assessment": {
@@ -19884,7 +19937,7 @@
       "content_hash": "321d55a3f53fc1cfc7fa8ca08c95507b7fab8383c33a8a0ce1123dd2b6ebe2ff",
       "first_seen": "2026-09-14T01:53:18.677622+00:00",
       "identity_key": "804ba67cdf4a52b8caed85b2eff1f63c2f9f65cc23526eca952559813d654014",
-      "last_seen": "2026-12-14T17:51:13.217395+00:00",
+      "last_seen": "2026-12-15T22:00:03.403552+00:00",
       "location": "Dublin, Cork or Leeds, OO",
       "notified_at": "2026-09-14T11:54:55.988053+00:00",
       "notified_hash": "321d55a3f53fc1cfc7fa8ca08c95507b7fab8383c33a8a0ce1123dd2b6ebe2ff",
@@ -21204,34 +21257,6 @@
       "title": "Delivery Engineer, Operations – ALTO project / Cadence",
       "url": "https://www.systra.com/ireland/job-offers/delivery-engineer-operations-alto-project-cadence-en-10854"
     },
-    "8851c3d8e0c8cdce4fda950f9b7a8c8afe74b0ff037e19949e4e4e136689f465": {
-      "assessment": {
-        "gaps": [],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The vacancy contains insufficient civil-domain evidence and lacks explicit mention of required skills such as Civil 3D, AutoCAD, alignment design, DPRs, plans/profiles/cross-sections, estimates/BOQ/tenders, construction/site supervision, QA/QC, and contractor/consultant/utility coordination.",
-        "relocation_fit": "low",
-        "role_family": "unclear",
-        "score": 0,
-        "source": "ai-cloudflare",
-        "strengths": []
-      },
-      "company": "",
-      "content_hash": "5d6c0e52d7f1f0f91a7acd428eb74f822a77c7188c45242bef2a2590001a2b7d",
-      "first_seen": "2026-09-15T18:25:12.140557+00:00",
-      "identity_key": "8851c3d8e0c8cdce4fda950f9b7a8c8afe74b0ff037e19949e4e4e136689f465",
-      "last_seen": "2026-09-16T07:54:24.579550+00:00",
-      "location": "Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "SYSTRA",
-      "title": "Ingeniørpraktikant, Digital Engineering til foråret 2027",
-      "url": "https://www.systra.com/ireland/job-offers/ingeniorpraktikant-digital-engineering-til-foraret-2027-en-8313"
-    },
     "88602ad873a0c1896f38c10d08b56cc27ca0cbd34602ac3d4c054afb3e1521fd": {
       "assessment": {
         "gaps": [
@@ -21460,7 +21485,7 @@
       "content_hash": "b5377c4efafb42cf91f640aa1b9d7f544f9302e455663dd4609847d2fac32c4e",
       "first_seen": "2026-11-26T23:13:59.273409+00:00",
       "identity_key": "893fe9f189a249e7e6ec47f43983312da5304f6eb61a1f8c8586ef6d8d0d05f3",
-      "last_seen": "2026-12-14T17:51:24.614561+00:00",
+      "last_seen": "2026-12-15T22:00:34.491924+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": "2026-11-26T23:14:38.571387+00:00",
       "notified_hash": "b5377c4efafb42cf91f640aa1b9d7f544f9302e455663dd4609847d2fac32c4e",
@@ -22891,7 +22916,7 @@
       "content_hash": "a632ea34234b78fbef79e144ba71390749428ad2de2e48ac854efe12675575a2",
       "first_seen": "2026-12-13T16:24:37.575626+00:00",
       "identity_key": "919810a5b80c6273d77b50160093cbe2113a9d8cf617a8f7c6cb5109f2d6e379",
-      "last_seen": "2026-12-14T17:51:30.058728+00:00",
+      "last_seen": "2026-12-15T22:00:42.943129+00:00",
       "location": "Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -23020,7 +23045,7 @@
       "content_hash": "c2caed4835b97e47b0e6f77f3103b5575c8170ac21c854a4d2f558982777035d",
       "first_seen": "2026-12-02T12:40:22.286071+00:00",
       "identity_key": "924c2795d6375e318e024a4900fe9995ac5f8881d977ba0e350030d17af90787",
-      "last_seen": "2026-12-14T17:51:24.622834+00:00",
+      "last_seen": "2026-12-15T22:00:34.496588+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -23253,7 +23278,7 @@
       "content_hash": "1af9e054c0de2e12ac9b9c31191de44dc0c8af0c594e46ff3406dc58a4d6e563",
       "first_seen": "2026-10-19T20:08:26.731406+00:00",
       "identity_key": "93b559c3cb1542b86c5365d1a494a26d9540910ae70f01ef98d12daa94d9a149",
-      "last_seen": "2026-12-14T17:51:24.626024+00:00",
+      "last_seen": "2026-12-15T22:00:40.022036+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -23681,7 +23706,7 @@
       "content_hash": "3ea590fdbd185cd7e240d18f30373269092e231914769efa9318368d05c9654b",
       "first_seen": "2026-11-30T12:03:16.862108+00:00",
       "identity_key": "961f078254379a0ce20aa6afa384096555f68d27134f25a9b7b2ddaabde3d3b2",
-      "last_seen": "2026-12-14T17:51:24.611817+00:00",
+      "last_seen": "2026-12-15T22:00:34.490380+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -24091,7 +24116,7 @@
       "content_hash": "570cf86074771bece76dffddf4faf6ce674101c1957b567c71883b402c695df4",
       "first_seen": "2026-12-11T18:32:51.975517+00:00",
       "identity_key": "977ae63f1bfe856e5d9edc9501c3ebf6f97f3db51003b8ffa2bb9dc9caa84297",
-      "last_seen": "2026-12-14T17:51:30.057838+00:00",
+      "last_seen": "2026-12-15T22:00:42.942690+00:00",
       "location": "Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -24587,7 +24612,7 @@
       "content_hash": "52202ff6044c7c168f1e1f98bbb3659cc9fd1424e6323d54208cf2306a1d9884",
       "first_seen": "2026-12-04T22:10:57.162041+00:00",
       "identity_key": "9928dd2567f1aa222a9058cbda6b34848f56f00ac2e0ef5091b590f02d500c32",
-      "last_seen": "2026-12-14T17:51:24.609502+00:00",
+      "last_seen": "2026-12-15T22:00:34.489081+00:00",
       "location": "Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -24653,7 +24678,7 @@
       "content_hash": "b96658d0deaa4b88461e88e20b576e596983ba68f85607816cafce1ae69e4f13",
       "first_seen": "2026-12-14T17:51:18.201601+00:00",
       "identity_key": "996497332505c9b3ce059e15c6d20a93422e102ce9303bac4f3c9f8d64c64a91",
-      "last_seen": "2026-12-14T17:51:18.201616+00:00",
+      "last_seen": "2026-12-15T22:00:03.403931+00:00",
       "location": "Waterford, IE",
       "notified_at": null,
       "notified_hash": null,
@@ -24724,6 +24749,38 @@
       "source": "PublicJobs",
       "title": "Assistant Staff Officer - Faculty of Engineering & Computing",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-423dd989250d/candidate/so/pm/1/pl/3/opp/9172-Assistant-Staff-Officer-Faculty-of-Engineering-Computing/en-GB"
+    },
+    "99e2a6df83e8242577a2e338668d1f593f39af6a497f061e2e7613b73fc32772": {
+      "assessment": {
+        "gaps": [
+          "No civil engineering tasks mentioned",
+          "No reference to roads, highways, or transport infrastructure",
+          "No mention of Civil 3D/AutoCAD or construction site work"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy description lacks specific civil engineering duties such as road/highway design, alignment, Civil 3D, AutoCAD, or construction supervision. It appears to be a generic engineering role with no evidence of civil infrastructure responsibilities, making it unsuitable for a B.Tech Civil Engineer with highway expertise.",
+        "relocation_fit": "low",
+        "role_family": "civil_infrastructure_engineer",
+        "score": 15,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "fe467b6764f96dbb6da2ac561243ee63d2fa8d24832ac9c7f6522b385c457d7e",
+      "first_seen": "2026-12-15T22:00:25.660535+00:00",
+      "identity_key": "99e2a6df83e8242577a2e338668d1f593f39af6a497f061e2e7613b73fc32772",
+      "last_seen": "2026-12-15T22:00:25.660542+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "SYSTRA",
+      "title": "Station Team Leader Engineer – Section 1",
+      "url": "https://www.systra.com/ireland/job-offers/resident-engineer-section-1-en-12123"
     },
     "9a7aa319374fef4fc6925087fa0e88ffd06ff53a59e41a0cfbf6b8760d920cc8": {
       "assessment": {
@@ -24814,7 +24871,7 @@
       "content_hash": "ea842d5bc8e9204363557ca114c6ad492a50976a18eebcf981056a8936958c72",
       "first_seen": "2026-10-30T19:37:43.853116+00:00",
       "identity_key": "9a9ee82cc46a2d14103ff0f0c83f232ea31c8d3072fdbee9eb44a6728de2f63f",
-      "last_seen": "2026-12-14T17:51:24.617662+00:00",
+      "last_seen": "2026-12-15T22:00:34.493669+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -24989,7 +25046,7 @@
       "content_hash": "8eab1064c01040edc98d145448de5628052628e1bcc90c4ac89db26ca8235ef6",
       "first_seen": "2026-10-01T09:16:56.984541+00:00",
       "identity_key": "9b9158e6532e83585d1c8e1bdea5f958092106cc8caaa4d5d87325b6ea321f69",
-      "last_seen": "2026-12-14T17:51:24.620081+00:00",
+      "last_seen": "2026-12-15T22:00:34.495043+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": "2026-10-01T09:17:27.683046+00:00",
       "notified_hash": "c934b9f5ab01d8d3dade1a96208383392be7594984cea25f8d74a4d64c92fca1",
@@ -25471,7 +25528,7 @@
       "content_hash": "b115fc659a360cee4f43b8cb12352e9caa6c7aa9d943529ffd7d6ff1f444a649",
       "first_seen": "2026-11-27T22:54:35.692488+00:00",
       "identity_key": "9e426b17fd887aa92c0bf2e0481c346edb28dc2f93aaa342e5de3da5caf73fca",
-      "last_seen": "2026-12-14T17:51:24.612168+00:00",
+      "last_seen": "2026-12-15T22:00:34.490581+00:00",
       "location": "Cork, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -25537,7 +25594,7 @@
       "content_hash": "bbaaf5349312d488d2a4803d75ea90d9c7806b268069bc3b77f19cc360562fc6",
       "first_seen": "2026-09-23T07:58:33.546389+00:00",
       "identity_key": "9eaa5396b40c27a7248157c288c9a12b8c60b79307f93fd612406ae4f98a4081",
-      "last_seen": "2026-12-14T17:51:24.620601+00:00",
+      "last_seen": "2026-12-15T22:00:34.495323+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": "2026-09-23T07:59:43.253898+00:00",
       "notified_hash": "bbaaf5349312d488d2a4803d75ea90d9c7806b268069bc3b77f19cc360562fc6",
@@ -25570,7 +25627,7 @@
       "content_hash": "104fd5a277f2c4be62e95ce733e51cf4577a1711ed335d55e2e8072f3cc49409",
       "first_seen": "2026-11-20T10:19:16.516461+00:00",
       "identity_key": "9eb62f7a20e40f7234217c3c94a7531e9a86d4a2fd1a3c820b299fc4ab24407f",
-      "last_seen": "2026-12-14T17:51:24.615732+00:00",
+      "last_seen": "2026-12-15T22:00:34.492573+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": "2026-11-20T10:19:34.726412+00:00",
       "notified_hash": "104fd5a277f2c4be62e95ce733e51cf4577a1711ed335d55e2e8072f3cc49409",
@@ -25762,7 +25819,7 @@
       "content_hash": "a943cdba35dfc2edf01ee3abaf8ec3ccb5621e542060d2218c552469ba08dbce",
       "first_seen": "2026-11-16T23:32:30.782438+00:00",
       "identity_key": "9fd54174312832227cbc5c8ed00958ca57f7ca18a756ef9a8c546cc24c360d60",
-      "last_seen": "2026-12-14T17:51:24.605214+00:00",
+      "last_seen": "2026-12-15T22:00:08.516352+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -26791,29 +26848,24 @@
     "a481cb72cb6fdf9b1ef978184a873c23954bb1fe911fb65a9509c84199d514f1": {
       "assessment": {
         "gaps": [
-          "no explicit mention of highways/transport infrastructure experience",
-          "no explicit mention of Civil 3D/AutoCAD skills"
+          "No clear civil engineering tasks (roads/highways, Civil 3D, alignment design, DPRs, BOQ, construction supervision, QA/QC, coordination) mentioned; generic title only; no location specificity; no salary or requirements."
         ],
         "hard_reject": false,
-        "matched": true,
+        "matched": false,
         "permit_path": "unclear",
         "provisional": false,
-        "reason": "Civil engineering and roads/highways evidence in job search results, including a Site Infrastructure Design Engineer role in Dublin, Ireland",
+        "reason": "Insufficient evidence of civil engineering duties or alignment with required skill set; vacancy text lacks specific responsibilities, qualifications, or domain focus.",
         "relocation_fit": "medium",
         "role_family": "civil_infrastructure_engineer",
-        "score": 80,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "civil-domain evidence: civil engineering, roads",
-          "roads/highways",
-          "infrastructure design"
-        ]
+        "score": 0,
+        "source": "ai-groq_primary",
+        "strengths": []
       },
       "company": "",
-      "content_hash": "7975cd280bb97c0303aa58d33b84bbd60d7bb5fa88ec5de2a2a450de06904d65",
+      "content_hash": "bcb07a3ff6bef3aa860b484afbe074b0bf3fd732ee5d98a213acf6e0f74c0851",
       "first_seen": "2026-12-02T12:39:47.861171+00:00",
       "identity_key": "a481cb72cb6fdf9b1ef978184a873c23954bb1fe911fb65a9509c84199d514f1",
-      "last_seen": "2026-12-14T17:51:24.605047+00:00",
+      "last_seen": "2026-12-15T22:00:08.516250+00:00",
       "location": "Dublin, Ireland",
       "notified_at": "2026-12-05T11:03:25.099884+00:00",
       "notified_hash": "f97db3cec3eac58508ce16adbecdc7dc4dea6a2e47dd7ba508d6c6b43a4f0fe4",
@@ -26850,7 +26902,7 @@
       "content_hash": "c093ea46b085ecc9c3912a824aeac78e96cb0ffbbb96d1acb7608fdde86ddb2e",
       "first_seen": "2026-10-07T20:09:06.819082+00:00",
       "identity_key": "a48d4158b6e6f703d6d7bbb1b189f08b156ef4b9524ef86b90b008c305bb10cf",
-      "last_seen": "2026-12-14T17:51:24.618902+00:00",
+      "last_seen": "2026-12-15T22:00:34.494369+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": "2026-10-07T20:09:43.076069+00:00",
       "notified_hash": "c093ea46b085ecc9c3912a824aeac78e96cb0ffbbb96d1acb7608fdde86ddb2e",
@@ -27635,7 +27687,7 @@
       "content_hash": "21cda70c2508139e82ac1ba032f4cb6f70805b164850ccb9c583f02383297930",
       "first_seen": "2026-09-14T01:53:18.664773+00:00",
       "identity_key": "a94b80669d7223a0deed250cb5383eec7515f6e7c7a45099952a7270a5b41294",
-      "last_seen": "2026-12-14T17:51:13.215992+00:00",
+      "last_seen": "2026-12-15T22:00:03.402816+00:00",
       "location": "Limerick, IE",
       "notified_at": "2026-09-14T11:54:55.987822+00:00",
       "notified_hash": "21cda70c2508139e82ac1ba032f4cb6f70805b164850ccb9c583f02383297930",
@@ -27716,6 +27768,37 @@
       "source": "Arup",
       "title": "Highways Engineer",
       "url": "https://jobs.arup.com/jobs/highways-engineer-32926"
+    },
+    "a9bc66db2c349827dfdb5b391f03a26ac55d0a9af53a4747aab20eea44b1dfa9": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "high",
+        "role_family": "site_engineer",
+        "score": 98,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "civil-domain evidence: highway",
+          "highway"
+        ]
+      },
+      "company": "",
+      "content_hash": "975e093b23dceefe61a9465d70051582666f2e4be99a02693e1bee893c44cd6e",
+      "first_seen": "2026-12-15T22:01:08.574472+00:00",
+      "identity_key": "a9bc66db2c349827dfdb5b391f03a26ac55d0a9af53a4747aab20eea44b1dfa9",
+      "last_seen": "2026-12-15T22:01:08.574482+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-15T22:01:19.011636+00:00",
+      "notified_hash": "975e093b23dceefe61a9465d70051582666f2e4be99a02693e1bee893c44cd6e",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Akshay Ghatole Site Engineer at National Highway…",
+      "url": "https://in.linkedin.com/comm/in/akshay-ghatole-968bbb3ab?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BNST4UxFdTXqpAhsjgNjchA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0m0GvP7qma5YA1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mxp0yawt~26-null-null&eid=uk2z7p-mxp0yawt-26&otpToken=ZjZjZGQxYTQ1MjBjZGNjN2NjYTA1YTUzYTVkYzFmYWEwODZiMzI3NDgwYzc4NTI1ZDk3OTFmZDQ3NGRmNGVjYWM1MGQ0OTUwYjE2MmI5ZDY1NWQwZTJlNjIxOGU1NGVlNWUyMDNkMDQ2YjNlY2VkNDY1MTJkNTJhOTI4NmRlYjg1Nzc1YjBlMzljMGZlMzhlYjIsMiwx"
     },
     "a9e71c1dcf5c68987fa8ea096c8f9a807d847ce4dd696e39bbac23b6ae939404": {
       "assessment": {
@@ -28894,7 +28977,7 @@
       "content_hash": "0fd7d406c6a99fca660ed13f8b0b2038d52e0a7d7d29918cc8367936f83e8807",
       "first_seen": "2026-12-10T17:08:04.174851+00:00",
       "identity_key": "b0e9156dcefe35a744732f35ca19e68a431672e43d6adf17cafead3d87418684",
-      "last_seen": "2026-12-14T17:51:24.606584+00:00",
+      "last_seen": "2026-12-15T22:00:34.487446+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": "2026-12-10T17:08:47.592216+00:00",
       "notified_hash": "0fd7d406c6a99fca660ed13f8b0b2038d52e0a7d7d29918cc8367936f83e8807",
@@ -29487,7 +29570,7 @@
       "content_hash": "8e55f75168f48ed5bcbd49d8f4818ce71a19035ef70cacca5f9e33254099a9a4",
       "first_seen": "2026-10-29T19:51:09.709785+00:00",
       "identity_key": "b3bc952bad2612ce66bde19dc3da4e5e35432543935a3f59e1526cce1368c74a",
-      "last_seen": "2026-12-14T17:51:21.681513+00:00",
+      "last_seen": "2026-12-15T22:00:03.404642+00:00",
       "location": "Dublin, Dublin, Ireland, Cork, Ireland, Galway, Galway, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -29653,7 +29736,7 @@
       "content_hash": "4e22a77c308a6f40d26b92255e6e524e3dd9da76a5417d2dffe85db8b5592979",
       "first_seen": "2026-10-06T19:44:11.697964+00:00",
       "identity_key": "b44ed9855411832f95b2dfadc24410c8ba6e271016a9503d0cb4f0abf21d9cdb",
-      "last_seen": "2026-12-14T17:51:24.622443+00:00",
+      "last_seen": "2026-12-15T22:00:34.496370+00:00",
       "location": "Dublin, Ireland",
       "notified_at": "2026-10-06T19:45:03.745350+00:00",
       "notified_hash": "4e22a77c308a6f40d26b92255e6e524e3dd9da76a5417d2dffe85db8b5592979",
@@ -30370,7 +30453,7 @@
       "content_hash": "986f4b6c7892e31ef3168f595f59c6aa1aafe6ad59db8e326538d3f298a5c0e0",
       "first_seen": "2026-12-03T16:48:15.374316+00:00",
       "identity_key": "b977780df2c5a1b7d60088a4e7452bd41e2f16856995dadd4d8c9e3b36a4bd65",
-      "last_seen": "2026-12-14T17:51:13.214850+00:00",
+      "last_seen": "2026-12-15T22:00:03.402264+00:00",
       "location": "Dublin, IE",
       "notified_at": "2026-12-03T16:49:54.235611+00:00",
       "notified_hash": "986f4b6c7892e31ef3168f595f59c6aa1aafe6ad59db8e326538d3f298a5c0e0",
@@ -30432,7 +30515,7 @@
       "content_hash": "e0ecf169e7da02bbcfbc4502dfb27225815f09c2ebec5ff9972f8bd744fe1f24",
       "first_seen": "2026-11-20T10:19:19.970657+00:00",
       "identity_key": "b9bd154b2776db1bf1eeff15c0709e3824dde764c735ca44903b8f6e3d0caed7",
-      "last_seen": "2026-12-14T17:51:24.616253+00:00",
+      "last_seen": "2026-12-15T22:00:34.492879+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -30657,42 +30740,6 @@
       "source": "AtkinsRealis",
       "title": "Senior Design Engineer",
       "url": "https://careers.atkinsrealis.com/en/jobs/senior-design-engineer-r-159574"
-    },
-    "bb0705cdb73623d4161dd3768c205761daefbfe3699980f5666467a0d6ccd9e3": {
-      "assessment": {
-        "gaps": [
-          "civil domain is not explicit",
-          "lack of specific mention of highways/roads/transport infrastructure",
-          "no clear evidence of Civil 3D/AutoCAD skills"
-        ],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "general",
-        "provisional": false,
-        "reason": "The role involves implementation of capital projects in areas such as transportation and infrastructure, which is relevant to the candidate's experience in highways/roads/transport infrastructure.",
-        "relocation_fit": "medium",
-        "role_family": "civil engineer",
-        "score": 85,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "experience in transportation and infrastructure",
-          "permanent role",
-          "full-time position with fixed hours"
-        ]
-      },
-      "company": "",
-      "content_hash": "3c7b7ae6533b47ba917bd30d90acc2002add708383438ff750fd51b8c8881f28",
-      "first_seen": "2026-09-16T18:23:55.096647+00:00",
-      "identity_key": "bb0705cdb73623d4161dd3768c205761daefbfe3699980f5666467a0d6ccd9e3",
-      "last_seen": "2026-09-16T18:23:55.096660+00:00",
-      "location": "Kilkenny, Ireland",
-      "notified_at": "2026-09-16T18:24:00.911218+00:00",
-      "notified_hash": "3c7b7ae6533b47ba917bd30d90acc2002add708383438ff750fd51b8c8881f28",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Senior Engineer - Kilkenny County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-63a347c0909a/candidate/so/pm/1/pl/3/opp/5280-Senior-Engineer-Kilkenny-County-Council/en-GB"
     },
     "bb18a1a943a8678edf9b4239b2a9323ef2877e54bee4c6eb551a4953c60ad560": {
       "assessment": {
@@ -30967,7 +31014,7 @@
       "content_hash": "fafb669407c6afd568760288252fbc2a2bcb56877ab1606a28486992aac8aeac",
       "first_seen": "2026-11-26T23:13:26.521499+00:00",
       "identity_key": "bc7af3535bddff963acda41af362a46ab4321dbe8134e3827bd307d82eaa10b5",
-      "last_seen": "2026-12-14T17:51:24.613055+00:00",
+      "last_seen": "2026-12-15T22:00:34.491078+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -31210,7 +31257,7 @@
       "content_hash": "d8f4fcc3f70348f79e4a7887d2cd9cbffcddb067352992c3a69f34245f14ce11",
       "first_seen": "2026-09-14T01:53:18.654576+00:00",
       "identity_key": "bd62585dacf086aa3607c613e84b43e3319cea8fe20db95f5fbf4d7bada36f55",
-      "last_seen": "2026-12-14T17:51:13.215774+00:00",
+      "last_seen": "2026-12-15T22:00:03.402703+00:00",
       "location": "Rosslare, Co. Wexford, IE",
       "notified_at": "2026-09-14T11:54:55.987543+00:00",
       "notified_hash": "d8f4fcc3f70348f79e4a7887d2cd9cbffcddb067352992c3a69f34245f14ce11",
@@ -31572,34 +31619,6 @@
       "title": "Assistant Engineer",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-89ee6eb4eed5/candidate/so/pm/1/pl/3/opp/9489-Assistant-Engineer/en-GB"
     },
-    "bf6ab14779ae0eb090288ac5aa775bf3f411b81e1b435e1c4f8493841f0b248f": {
-      "assessment": {
-        "gaps": [],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "No sufficiently plausible civil-engineering occupational identity was found.",
-        "relocation_fit": "low",
-        "role_family": "other",
-        "score": 0,
-        "source": "deterministic",
-        "strengths": []
-      },
-      "company": "Employers",
-      "content_hash": "5e48ed4e14636be6cf431ee04a84bdb382863c23a142c81a91d81975619f581a",
-      "first_seen": "2026-09-14T08:05:24.149942+00:00",
-      "identity_key": "bf6ab14779ae0eb090288ac5aa775bf3f411b81e1b435e1c4f8493841f0b248f",
-      "last_seen": "2026-09-16T07:54:24.582201+00:00",
-      "location": "Dublin, Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "JobsIreland",
-      "title": "Job Details",
-      "url": "https://jobsireland.ie/en-US/job-Details?id=2466992"
-    },
     "bf715435692e8df50fa94eddf44e23c7a61577a32fce85c1e5803f66472a116e": {
       "assessment": {
         "gaps": [
@@ -31651,7 +31670,7 @@
       "content_hash": "3859f43d578bc8f8c335cb6dd0b28f7d0b13a50fe875eb81e4c98fa45f351b2d",
       "first_seen": "2026-11-05T21:15:06.611447+00:00",
       "identity_key": "bfddbcd3becae71869cd7cd4af7d3ae8f3ba15480c363b702e779ef2a5e44cfc",
-      "last_seen": "2026-12-14T17:51:24.616640+00:00",
+      "last_seen": "2026-12-15T22:00:34.493094+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -31781,7 +31800,7 @@
       "content_hash": "cc930cfec00ec5068f6d4670b26b1d4d3aa4b9f3606002479c427d859e5db050",
       "first_seen": "2026-09-14T01:53:18.698114+00:00",
       "identity_key": "c0fcf6ea19284186fa87f2ecd4f422f5b9c96dcfc33fba219e99ce1356a29ee2",
-      "last_seen": "2026-12-14T17:51:13.217937+00:00",
+      "last_seen": "2026-12-15T22:00:03.403827+00:00",
       "location": "Dublin, IE",
       "notified_at": "2026-09-14T19:45:14.192943+00:00",
       "notified_hash": "b5de4e6aa5827f7cb7de99d5bf1012e763bee5c765acd57270c1c8ce59e806c9",
@@ -31871,7 +31890,7 @@
       "content_hash": "a5d3acf72ce2cde9400553aa7ec17422ab815e469a0589f2e1c3260e737db4fd",
       "first_seen": "2026-11-24T23:40:08.329677+00:00",
       "identity_key": "c209896443b40acc0f620f3fc2ffbbc879cf914527115b7b165f3d6f4ed3451f",
-      "last_seen": "2026-12-14T17:51:24.625017+00:00",
+      "last_seen": "2026-12-15T22:00:40.021462+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -32145,43 +32164,6 @@
       "title": "Civil Engineering",
       "url": "https://jobs.arup.com/jobs/32926/other-jobs-matching/location-and-category"
     },
-    "c32251a3bb5b1c4e37e888eb9dcd151814d1ca099a58701f2bf205fc0eec8431": {
-      "assessment": {
-        "gaps": [
-          "no explicit mention of Civil 3D or AutoCAD usage",
-          "no detail on alignment design or BOQ/estimate preparation",
-          "no clear requirement for construction/site supervision or QA/QC"
-        ],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The vacancy is for a Senior Surveyor Engineer in Ireland with responsibilities in transport infrastructure, highways, drainage, and civil engineering services, matching the candidate’s civil domain expertise. No explicit sponsorship requirement is stated, so permit eligibility remains unclear.",
-        "relocation_fit": "medium",
-        "role_family": "civil_infrastructure_engineer",
-        "score": 85,
-        "source": "ai-groq_primary",
-        "strengths": [
-          "civil engineering focus",
-          "highways and drainage experience",
-          "transport infrastructure",
-          "surveying and design responsibilities"
-        ]
-      },
-      "company": "",
-      "content_hash": "cfb9838812c944aa05dfa7b1a62e99dfa6dac04925e4598be53386ba48bce3d2",
-      "first_seen": "2026-09-14T19:37:18.258387+00:00",
-      "identity_key": "c32251a3bb5b1c4e37e888eb9dcd151814d1ca099a58701f2bf205fc0eec8431",
-      "last_seen": "2026-09-15T18:25:26.501330+00:00",
-      "location": "Ireland",
-      "notified_at": "2026-09-14T19:45:14.195338+00:00",
-      "notified_hash": "612d6e06a93b1e5bd53511d7afa7c6c353ad9ded2a0aa2809bf799e1fd8c5d06",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "SYSTRA",
-      "title": "Senior Surveyor Engineer ‒ Depot",
-      "url": "https://www.systra.com/ireland/job-offers/surveyor-engineer-lead-section-1-en-7763"
-    },
     "c357ae4feb3c5552b585c77caa6b45913b9ff231d258bb4720f77c574497e523": {
       "assessment": {
         "gaps": [
@@ -32207,7 +32189,7 @@
       "content_hash": "b3519fdd305dbe366c8c8d406df1cb76869993e8eacdb3113c19403ebbf1a962",
       "first_seen": "2026-11-05T21:15:10.508200+00:00",
       "identity_key": "c357ae4feb3c5552b585c77caa6b45913b9ff231d258bb4720f77c574497e523",
-      "last_seen": "2026-12-14T17:51:24.617014+00:00",
+      "last_seen": "2026-12-15T22:00:34.493305+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": "2026-11-05T21:15:33.215096+00:00",
       "notified_hash": "b3519fdd305dbe366c8c8d406df1cb76869993e8eacdb3113c19403ebbf1a962",
@@ -32406,34 +32388,6 @@
       "source": "LinkedIn",
       "title": "Shreyas G Civil Engineer at National Highways…",
       "url": "https://in.linkedin.com/comm/in/shreyas-g-a3737230a?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BIsDQY163RUGn9G0rTOMAyA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3rYFA8vQoy-ss1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mvo9s5rs~2u-null-null&eid=uk2z7p-mvo9s5rs-2u&otpToken=YjMwNmM3OTdjOGI1ZDJiZmJjYjJiZGU2YzBkZmZhNzk2YjM2NjIwOTc2NjdkZWNjOGFkZGZmYzQxMDYxNDQ2MWZiZWVjOGYyYmY4NDkzOGEwNmJkYjczOGJiMGQxOTNmMzA1ZjdmY2I5YjdjNTk3MGI5NWM5NGJjNjk2OTk0MGE0NWZiM2Y4MzlkYWJlYTc1MjIsMiwx"
-    },
-    "c54213ab6ad17bbbdc64dce4207dd3cecec26c82ee4bccfd282852a695033529": {
-      "assessment": {
-        "gaps": [],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "Lack of explicit civil engineering, highways/roads/transport infrastructure, and relevant technical skills such as Civil 3D, AutoCAD, alignment design, DPRs, plans/profiles/cross-sections, estimates/BOQ/tenders, construction/site supervision, QA/QC, and contractor/consultant/utility coordination in the job description",
-        "relocation_fit": "low",
-        "role_family": "health_and_safety_engineer",
-        "score": 0,
-        "source": "ai-cloudflare",
-        "strengths": []
-      },
-      "company": "",
-      "content_hash": "2705480fbd282b2530a9d6a52672343abf45555e2d7fb1986019c3649710cfa3",
-      "first_seen": "2026-09-15T18:25:23.296404+00:00",
-      "identity_key": "c54213ab6ad17bbbdc64dce4207dd3cecec26c82ee4bccfd282852a695033529",
-      "last_seen": "2026-09-15T18:25:23.296418+00:00",
-      "location": "Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "SYSTRA",
-      "title": "HSE Engineer – Junior- Section 1",
-      "url": "https://www.systra.com/ireland/job-offers/hse-engineer-lead-section-1-en-5510"
     },
     "c543b886f7bd0bb5067ef85459ff818efcc9f631c2a7a9354d1f9f82484f1b2e": {
       "assessment": {
@@ -32832,7 +32786,7 @@
       "content_hash": "9bbf1d914da69d2f375725122bb73608992ab1db82485188d7d0df856676512c",
       "first_seen": "2026-11-27T11:10:00.337849+00:00",
       "identity_key": "c8a7cda83db401d8706d5bf314507699eadd38572c20eff572267976c1e820fd",
-      "last_seen": "2026-12-14T17:51:24.612479+00:00",
+      "last_seen": "2026-12-15T22:00:34.490756+00:00",
       "location": "Cork, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -33128,7 +33082,7 @@
       "content_hash": "24d89d87d9e7e3fd0cbcdee19e74e1e2644f4a16475435b0ff28cc011c54f9a1",
       "first_seen": "2026-09-14T01:53:18.670815+00:00",
       "identity_key": "ca4fd6f93a76967992fa6ec92a0f2d3919b13767aa0d1e57fedb21403b0b75ee",
-      "last_seen": "2026-12-14T17:51:13.216338+00:00",
+      "last_seen": "2026-12-15T22:00:03.403016+00:00",
       "location": "Dublin, Cork or Leeds, OO",
       "notified_at": null,
       "notified_hash": null,
@@ -33961,6 +33915,37 @@
       "title": "Job Details",
       "url": "https://jobsireland.ie/en-US/job-Details?id=2471949"
     },
+    "cf29ada9fc1c452f855d78bc59b963b642bb0242169274475671d90edb652fba": {
+      "assessment": {
+        "gaps": [
+          "No evidence of road/highway design or Civil 3D usage",
+          "Structural focus outside candidate’s primary expertise"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy is for a Senior Structural Engineer focused on rail infrastructure, which does not align with the candidate’s strongest experience in highways, roads, and transport infrastructure. The role lacks the required civil engineering duties such as alignment design, Civil 3D, and road construction supervision.",
+        "relocation_fit": "low",
+        "role_family": "structural_engineer",
+        "score": 20,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "7b552e4f98def20e04db8a8d4f6530ed124439c16c0e6f534189745de2c9aa10",
+      "first_seen": "2026-12-15T22:00:51.863997+00:00",
+      "identity_key": "cf29ada9fc1c452f855d78bc59b963b642bb0242169274475671d90edb652fba",
+      "last_seen": "2026-12-15T22:00:51.864002+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Conor Gorman Senior Structural Engineer at Iarnród Éireann Irish…",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7536518585863757824?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7536518585863757824&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=%2BI0jXtxnQdiOvyMHI1joZQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B%2BI0jXtxnQdiOvyMHI1joZQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3gHrjmUGii4IA1&trkEmail=eml-email_network_conversations_01-network_post-0-actor_card-null-uk2z7p~mxnpsr1t~87-null-null&eid=uk2z7p-mxnpsr1t-87&otpToken=OWUyZjFkZDg4Mzk3NDg5NzlhMDgyOTFjMjk3OTBlYzlhNzczMGEzNjA1M2NlMDAwNDk2NjQ3NTBhODZjZTI5ZmEyOGE4YTMwZDRkZjViMTBlODkzNjBjMzNlNTU1Y2YxOGQ1NTBhOTJiYjEwNmVhNWZhODRjMjZhN2ZkYzgxNDI0ZDA4MDEzZGFiYzY2ZGUyZWEsMiwx"
+    },
     "cf5acfef5ca8f294fb7fc55d55074ba69ce6cfbee1eedbb2e86fa89d57c36610": {
       "assessment": {
         "gaps": [
@@ -34116,7 +34101,7 @@
       "content_hash": "6a214e3bf8bb0a9fbde8a3469bb7c9c9551c923f1ed2bc090df13f71588cb587",
       "first_seen": "2026-11-26T23:13:52.136674+00:00",
       "identity_key": "cfedc385f055664f1f5dc6bd7247882148af8e3bb9d1970562b453008027cab0",
-      "last_seen": "2026-12-14T17:51:24.614162+00:00",
+      "last_seen": "2026-12-15T22:00:34.491699+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -34510,7 +34495,7 @@
       "content_hash": "b8f2055118ec4d49aa290b861f9f8a462d81218f3fb71f2e578af5109f010d23",
       "first_seen": "2026-12-09T15:16:05.669768+00:00",
       "identity_key": "d1c0785ceeea1570e55e2cb9683a7d2aec5243c7c2593e9d8e2e8c8cdf25c3e6",
-      "last_seen": "2026-12-14T17:51:13.217581+00:00",
+      "last_seen": "2026-12-15T22:00:03.403641+00:00",
       "location": "Meath, IE",
       "notified_at": "2026-12-09T15:16:25.670746+00:00",
       "notified_hash": "b8f2055118ec4d49aa290b861f9f8a462d81218f3fb71f2e578af5109f010d23",
@@ -34935,7 +34920,7 @@
       "content_hash": "07958479094c9e0312f2bbd47bf94802468993e9b6a409bb16126c90d431ff4f",
       "first_seen": "2026-09-23T07:59:07.567725+00:00",
       "identity_key": "d3b3045476dcca2301077b94947c1a5f8adcd5bd5aba035799bfc92c6f60488b",
-      "last_seen": "2026-12-14T17:51:24.621615+00:00",
+      "last_seen": "2026-12-15T22:00:34.495873+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": "2026-09-23T07:59:43.254657+00:00",
       "notified_hash": "07958479094c9e0312f2bbd47bf94802468993e9b6a409bb16126c90d431ff4f",
@@ -35786,7 +35771,7 @@
       "content_hash": "3ed6a3b122145a8ba6af3a37b65b4eb3c4808470ea79dfa931079c138f4380c5",
       "first_seen": "2026-12-13T16:24:31.803384+00:00",
       "identity_key": "d9a9c3ed1b9aa44ee6777c81160dc36be6ee55f2d765d7e80e955c415244a984",
-      "last_seen": "2026-12-14T17:51:30.058553+00:00",
+      "last_seen": "2026-12-15T22:00:42.943047+00:00",
       "location": "Ireland",
       "notified_at": "2026-12-13T16:24:42.926343+00:00",
       "notified_hash": "3ed6a3b122145a8ba6af3a37b65b4eb3c4808470ea79dfa931079c138f4380c5",
@@ -35855,7 +35840,7 @@
       "content_hash": "fa4d210640262cccea4577a1b0a24e8a56d264b8651850dfbc1f6accbbcab472",
       "first_seen": "2026-09-14T01:53:18.667654+00:00",
       "identity_key": "d9b3ca946de560afd14cd69e67759e0e906ea93c63f0f8ba4a4440c7d6e45150",
-      "last_seen": "2026-12-14T17:51:13.216164+00:00",
+      "last_seen": "2026-12-15T22:00:03.402919+00:00",
       "location": "Dublin, Cork or Leeds, OO",
       "notified_at": null,
       "notified_hash": null,
@@ -36021,7 +36006,7 @@
       "content_hash": "504f356b46fe002fcc42bea3aaaa2823557532742210d144c532dec309faedfb",
       "first_seen": "2026-09-14T01:53:18.729186+00:00",
       "identity_key": "dab5ded324532472d7a0251cd59213fd2862a2fad933f403dd398a73cec0d563",
-      "last_seen": "2026-12-14T17:51:24.605710+00:00",
+      "last_seen": "2026-12-15T22:00:11.591894+00:00",
       "location": "None",
       "notified_at": "2026-09-14T19:45:14.192046+00:00",
       "notified_hash": "9b913fe9b4819d40291116106d2e2dda167ccc5a12d02856f8e3507062afa976",
@@ -36089,7 +36074,7 @@
       "content_hash": "d2b690fd32cba291bbbd7d2dd39d607702daf728362cbbd6b07017bdb39bdf51",
       "first_seen": "2026-10-07T20:08:54.492249+00:00",
       "identity_key": "dac74bcd17fa6f73a9ddb7148c8fde92b1bbe00c4644fb64f3e28a8d908af379",
-      "last_seen": "2026-12-14T17:51:24.618267+00:00",
+      "last_seen": "2026-12-15T22:00:34.494019+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": "2026-10-07T20:09:43.076394+00:00",
       "notified_hash": "d2b690fd32cba291bbbd7d2dd39d607702daf728362cbbd6b07017bdb39bdf51",
@@ -36690,7 +36675,7 @@
       "content_hash": "2464ebe88c320e2663cf3d3f45310dac8bc71fa02a309abeb25130c94344dc4b",
       "first_seen": "2026-12-02T12:40:34.325660+00:00",
       "identity_key": "ddf0bbe7446873799f1dd74341d039ca7c9ffc731d760da8262b026d6130c97c",
-      "last_seen": "2026-12-14T17:51:30.055803+00:00",
+      "last_seen": "2026-12-15T22:00:42.942562+00:00",
       "location": "Leitrim, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -36990,7 +36975,7 @@
       "content_hash": "1e0b36d8bbdcbe148a3eb7e7f0a4cba8dd1fe6e6095df5f4bcfc4d9ed837ed12",
       "first_seen": "2026-12-13T16:24:41.888728+00:00",
       "identity_key": "df822d4f946797ed21a1529f70bb4b4d24bdacad622f0163fcd7508cc3b4f1b1",
-      "last_seen": "2026-12-14T17:51:30.058898+00:00",
+      "last_seen": "2026-12-15T22:00:42.943210+00:00",
       "location": "Ireland",
       "notified_at": "2026-12-13T16:24:42.926585+00:00",
       "notified_hash": "1e0b36d8bbdcbe148a3eb7e7f0a4cba8dd1fe6e6095df5f4bcfc4d9ed837ed12",
@@ -37488,7 +37473,7 @@
       "content_hash": "337978099c4f80dda2f5677882993eca606426fd1f586d5cce9bfa0cee1179bc",
       "first_seen": "2026-12-14T17:51:13.214554+00:00",
       "identity_key": "e1be3f6901276cec1ac8c1dd54292b3a38cb47b5113338351a01a8c63b341213",
-      "last_seen": "2026-12-14T17:51:13.214568+00:00",
+      "last_seen": "2026-12-15T22:00:03.402140+00:00",
       "location": "Dublin, IE",
       "notified_at": "2026-12-14T17:51:31.255197+00:00",
       "notified_hash": "337978099c4f80dda2f5677882993eca606426fd1f586d5cce9bfa0cee1179bc",
@@ -37817,7 +37802,7 @@
       "content_hash": "d62f42b2bc2b5fc48c98d9f02156734b45ddf11cd122dc350ca4c408d101d779",
       "first_seen": "2026-10-02T19:33:36.973113+00:00",
       "identity_key": "e4082bcb38a41e31461fc6be526c8676cf6e009db64fd48af42b7e791f3a0a64",
-      "last_seen": "2026-12-14T17:51:24.619262+00:00",
+      "last_seen": "2026-12-15T22:00:34.494573+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -37989,13 +37974,13 @@
     "e495c5aaf7952c5cbb008d64ad18769cd931b123bfeb531f3d8bc82b7991d5fc": {
       "assessment": {
         "gaps": [
-          "lack of civil-domain evidence"
+          "civil-domain evidence: no civil engineering, no highways/roads/transport infrastructure experience"
         ],
         "hard_reject": false,
         "matched": false,
         "permit_path": "not_eligible",
         "provisional": false,
-        "reason": "The job title 'Electrical Engineering' and evidence do not contain civil-domain keywords, indicating it is not a civil infrastructure engineer role.",
+        "reason": "The job title 'Electrical Engineering' and job description do not match the required civil engineering skills and experience.",
         "relocation_fit": "low",
         "role_family": "not_civil_infrastructure_engineer",
         "score": 0,
@@ -38003,10 +37988,10 @@
         "strengths": []
       },
       "company": "",
-      "content_hash": "4b7e1f6a14852fcaf7323fc55ec14d5afa9d5be99429dfec2dc60a9dd8cbacdd",
+      "content_hash": "538f42846754d50505cf5810a96dc262c33ebef90e0d95f22742283d2fe395e2",
       "first_seen": "2026-11-16T23:32:34.424062+00:00",
       "identity_key": "e495c5aaf7952c5cbb008d64ad18769cd931b123bfeb531f3d8bc82b7991d5fc",
-      "last_seen": "2026-12-14T17:51:24.605370+00:00",
+      "last_seen": "2026-12-15T22:00:11.591693+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -38179,7 +38164,7 @@
       "content_hash": "cfdc55c00a156d9a420e14bf43c19248fd1f8ce86583fb19d860cd94fd97f841",
       "first_seen": "2026-12-10T17:08:12.872176+00:00",
       "identity_key": "e5e385cafe686b2051bd31458c28181575b2eb96031566064b28e14e1f9ecfe9",
-      "last_seen": "2026-12-14T17:51:24.607394+00:00",
+      "last_seen": "2026-12-15T22:00:34.487897+00:00",
       "location": "Dublin, 1 BURLINGTON PLAZA, ie",
       "notified_at": "2026-12-10T17:08:47.591613+00:00",
       "notified_hash": "cfdc55c00a156d9a420e14bf43c19248fd1f8ce86583fb19d860cd94fd97f841",
@@ -38606,7 +38591,7 @@
       "content_hash": "b790ee8111c41db8ad64f6f043c93cd8e92750af8dcf86c3c034827831f369a7",
       "first_seen": "2026-11-26T23:13:39.323081+00:00",
       "identity_key": "e8831352ccf5f711267cbcb5a8dba5746cf057f5219f49f990e6e3d04d2a15c0",
-      "last_seen": "2026-12-14T17:51:24.613784+00:00",
+      "last_seen": "2026-12-15T22:00:34.491484+00:00",
       "location": "Dublin, County Dublin, ie",
       "notified_at": null,
       "notified_hash": null,
@@ -38805,42 +38790,6 @@
       "title": "Senior Engineer - Wicklow County Council",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-bab47017738e/candidate/so/pm/1/pl/3/opp/7461-Senior-Engineer-Wicklow-County-Council/en-GB"
     },
-    "e9803ff146c5259f8ca092bcfd98ce6b68d2337064a74c581f1950657b4504e5": {
-      "assessment": {
-        "gaps": [
-          "No explicit mention of experience with EU RISM or TII standards; no direct road safety audit experience; no stated experience with temporary traffic management or collision cluster analysis."
-        ],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The vacancy is a civil engineering role focused on road safety, requiring experience in road design, safety analysis, and coordination with local authorities. The candidate’s background in highways, road design, Civil 3D, AutoCAD, DPRs, construction supervision, QA/QC, and alignment design aligns well with the responsibilities. No explicit sponsorship requirement is stated, so permit eligibility remains unclear.",
-        "relocation_fit": "high",
-        "role_family": "Road Safety Engineer",
-        "score": 85,
-        "source": "ai-groq_primary",
-        "strengths": [
-          "Road design and alignment experience",
-          "Civil 3D and AutoCAD proficiency",
-          "DPR and plan preparation",
-          "Construction supervision and QA/QC",
-          "Road safety and traffic management exposure"
-        ]
-      },
-      "company": "",
-      "content_hash": "9edf1e6fec13fb169c125cc4ad085f06a80d1b78d740ff9c89ccb1c56ed787b8",
-      "first_seen": "2026-09-15T18:25:43.565802+00:00",
-      "identity_key": "e9803ff146c5259f8ca092bcfd98ce6b68d2337064a74c581f1950657b4504e5",
-      "last_seen": "2026-09-15T18:25:43.565815+00:00",
-      "location": "Kerry, Ireland",
-      "notified_at": "2026-09-15T18:25:44.741468+00:00",
-      "notified_hash": "9edf1e6fec13fb169c125cc4ad085f06a80d1b78d740ff9c89ccb1c56ed787b8",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Regional Road Safety Engineer - Kerry County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-e2e3d7a02757/candidate/so/pm/1/pl/3/opp/6851-Regional-Road-Safety-Engineer-Kerry-County-Council/en-GB"
-    },
     "e982a6fbe665fb8427b7b58e1b29bdeae35a422a93bc0e596e1fe59b9824439e": {
       "assessment": {
         "gaps": [
@@ -38901,7 +38850,7 @@
       "content_hash": "8872070b3aaa4d0dbf14a93dce3c5e8ee185c234e169b7ba094100e7754c4a14",
       "first_seen": "2026-09-23T07:59:04.043904+00:00",
       "identity_key": "e99378f93ac790065ea8fca40eebf3c248cd20902f2035162bd0365ae2a493f5",
-      "last_seen": "2026-12-14T17:51:24.621353+00:00",
+      "last_seen": "2026-12-15T22:00:34.495738+00:00",
       "location": "Cork, ie",
       "notified_at": "2026-09-23T07:59:43.254408+00:00",
       "notified_hash": "8872070b3aaa4d0dbf14a93dce3c5e8ee185c234e169b7ba094100e7754c4a14",
@@ -38991,7 +38940,7 @@
       "content_hash": "5a143c25bbea6234b84aaf1253e23d53450ecf8ab29935618e1fb8a7866f01b4",
       "first_seen": "2026-09-14T01:53:18.675156+00:00",
       "identity_key": "e9cf779f36e61aed85f97394ff6c0394eef00c6c5084dd7fe93f08aad0f6390c",
-      "last_seen": "2026-12-14T17:51:13.216588+00:00",
+      "last_seen": "2026-12-15T22:00:03.403136+00:00",
       "location": "Dublin, Cork or Leeds, OO",
       "notified_at": null,
       "notified_hash": null,
@@ -39000,37 +38949,6 @@
       "source": "Roughan O'Donovan",
       "title": "Senior Engineer - Water Services",
       "url": "https://roughan-and-odonovan.hirehive.com/senior-engineer-water-services-dublin-cork-or-leeds-tRYkZ5"
-    },
-    "e9e66ed42c6ecab9f8daf3b7e5aab114c12a3aa652cf9ea2a69867d2a47182e9": {
-      "assessment": {
-        "gaps": [
-          "No demonstrated experience in water/wastewater projects or related civil engineering domains",
-          "Lack of specific skills in water utility design, treatment processes, and flood risk management"
-        ],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The vacancy is focused on water and wastewater infrastructure, requiring experience in dams, reservoirs, treatment plants and flood risk management, which does not align with the candidate's primary expertise in highways/roads/transport infrastructure and related design tools.",
-        "relocation_fit": "low",
-        "role_family": "civil_engineer",
-        "score": 30,
-        "source": "ai-groq_backup",
-        "strengths": []
-      },
-      "company": "AECOM",
-      "content_hash": "bb937ba00a518bbbbb143040568cf968208f7536b8ddfb6205afcb59877453cc",
-      "first_seen": "2026-09-14T01:53:18.864458+00:00",
-      "identity_key": "e9e66ed42c6ecab9f8daf3b7e5aab114c12a3aa652cf9ea2a69867d2a47182e9",
-      "last_seen": "2026-09-16T07:54:24.587104+00:00",
-      "location": "Cork, ie",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "AECOM",
-      "title": "Civil Engineer - Water/Wastewater",
-      "url": "https://jobs.smartrecruiters.com/AECOM2/744000146184699-civil-engineer-water-wastewater?oga=true"
     },
     "ea0f838c5f2a512e93485dd4d218c8c2c77512a89295652b7b052cfef95d10de": {
       "assessment": {
@@ -39216,7 +39134,7 @@
       "content_hash": "29690620a396ec2de43dcdef5711bbd24e3d6bcd28a82ae95e00cd0dade8cd32",
       "first_seen": "2026-09-14T01:53:18.701292+00:00",
       "identity_key": "eb2af0533f4bc22b0cdd3d00ba0c3a92763daa5b7acb738f28b3f7fee20e4998",
-      "last_seen": "2026-12-14T17:51:21.680223+00:00",
+      "last_seen": "2026-12-15T22:00:03.404024+00:00",
       "location": "Waterford, IE",
       "notified_at": "2026-09-14T19:45:14.197076+00:00",
       "notified_hash": "693e525bd5292e5db19fc1cca644690c464e719c69909e220d930b0efe02a75e",
@@ -39537,7 +39455,7 @@
       "content_hash": "58b15713867dd8124d1b48c7edbf462d1df65da9344c581dcad5e85c65717c6f",
       "first_seen": "2026-11-18T22:16:44.650865+00:00",
       "identity_key": "ec4cc1f04c379629711af23e9475af0ce27fdb6cb241bbf003f339829eea802f",
-      "last_seen": "2026-12-14T17:51:24.625324+00:00",
+      "last_seen": "2026-12-15T22:00:40.021812+00:00",
       "location": "Dublin, Ireland",
       "notified_at": "2026-11-18T22:17:22.230128+00:00",
       "notified_hash": "58b15713867dd8124d1b48c7edbf462d1df65da9344c581dcad5e85c65717c6f",
@@ -40555,6 +40473,44 @@
       "title": "Site Engineer",
       "url": "https://www.linkedin.com/comm/jobs/view/4474426927?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3B3Q2Fo6hvQv%2BqTE%2BgJldHxg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3lMD_t4tKhCcs1&trkEmail=eml-email_next_best_action_digest_01-tfT%2FviqyTiyaef539t8c0A%3D%3D-0-1OJ%2BtBJ2YTz7Xj4bZfPy1A%3D%3D-null-uk2z7p~muzqpzmn~fd-null-null&eid=uk2z7p-muzqpzmn-fd&otpToken=ZmFhNTIxN2JlZmYwNjRlMjQ4ZTE5NTQ0ZGFmYTlmZjExNWMxY2ZmZWFlNGRlNTE0ZDFjNmU3MDJkZTA0YzRhZDRmMDU4ZTUyMWI5M2E3NjhmZDM4YmQ3MzhhNjFiNTU3YTc1MzAwMDcxYTdjM2E0NzBjYWYzZTM2YjQ1MTYwMDk2NWQ5OTNiNzkzNWFkZDJkODQsMiwx"
     },
+    "f19e58cbf8d671974e989286e841004897dfe65c30f1495d74e68dd32a06423e": {
+      "assessment": {
+        "gaps": [
+          "no rail or transit infrastructure experience",
+          "no evidence of alignment design for rail",
+          "no mention of chartered status or Irish work experience"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "Candidate has solid civil engineering background with roads/highways and construction supervision experience, but lacks explicit rail or transit infrastructure experience required for enabling works in a rail context. Permit eligibility unclear due to lack of specific evidence of Irish work experience or sponsorship.",
+        "relocation_fit": "medium",
+        "role_family": "project_manager",
+        "score": 60,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "civil engineering background",
+          "roads/highways experience",
+          "construction site supervision",
+          "QA/QC and contractor coordination",
+          "detailed design and drafting skills"
+        ]
+      },
+      "company": "AECOM",
+      "content_hash": "91d2deb97f53e00774374186f63073f51f6b3e14e61088ae17f88b0e6783cb8e",
+      "first_seen": "2026-12-15T22:00:34.486936+00:00",
+      "identity_key": "f19e58cbf8d671974e989286e841004897dfe65c30f1495d74e68dd32a06423e",
+      "last_seen": "2026-12-15T22:00:34.486943+00:00",
+      "location": "Dublin, 1 BURLINGTON PLAZA, ie",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "AECOM",
+      "title": "Senior Project Manager - Enabling Works",
+      "url": "https://jobs.smartrecruiters.com/AECOM2/744000167117339-senior-project-manager-enabling-works?oga=true"
+    },
     "f1a49fc541000eea4f4453c6e3c663b65206106c18ade6b99bde426c38e38be5": {
       "assessment": {
         "gaps": [],
@@ -41056,6 +41012,36 @@
       "source": "SYSTRA",
       "title": "Principal Engineer (PRAMS)",
       "url": "https://www.systra.com/ireland/job-offers/principal-engineer-prams-en-9459"
+    },
+    "f56572092835b28c491fd4decf2c302dbc590a4df5abfaebb9289fe4c060d8f1": {
+      "assessment": {
+        "gaps": [
+          "No evidence of civil engineering responsibilities such as alignment design, Civil 3D, AutoCAD, DPRs, construction supervision, QA/QC, or infrastructure coordination."
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy title and description focus on technology transformation delivery and do not mention civil engineering, roads, highways, or related civil design duties. Therefore it does not match the required civil domain for a B.Tech Civil Engineer with highway/road expertise.",
+        "relocation_fit": "medium",
+        "role_family": "project_manager",
+        "score": 20,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "3db8e249ab8faa0fa1e6c4a332851eaea859fbfd3d46960027367180edb9479e",
+      "first_seen": "2026-12-15T22:00:42.942407+00:00",
+      "identity_key": "f56572092835b28c491fd4decf2c302dbc590a4df5abfaebb9289fe4c060d8f1",
+      "last_seen": "2026-12-15T22:00:42.942412+00:00",
+      "location": "Dublin, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Technical Project Manager – Technology Transformation Delivery - Fixed Term Contract - Three (3) Years",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-f402d02f89d9/candidate/so/pm/1/pl/3/opp/11588-Technical-Project-Manager-Technology-Transformation-Delivery-Fixed-Term-Contract-Three-3-Years/en-GB"
     },
     "f5a7d0618b0378eba07a7d816de8cfb521ea620cdeea9c556a3b3848a1f2f53a": {
       "assessment": {
@@ -42413,36 +42399,6 @@
       "title": "Civil Engineering Technician Grade I, Flood Risk Management Services",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-145ac0951db5/candidate/so/pm/1/pl/3/opp/9139-Civil-Engineering-Technician-Grade-I-Flood-Risk-Management-Services/en-GB"
     },
-    "fc4fb27255f1f6f71ec33a16135e3762d5217c954671e73a6d82b30ed5da56cf": {
-      "assessment": {
-        "gaps": [
-          "No civil engineering responsibilities or tools mentioned; role is not a civil engineering position"
-        ],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "not_eligible",
-        "provisional": false,
-        "reason": "The vacancy is titled Renewable Energy Engineer and the description focuses on renewable energy, environmental advisory, and transport demand management rather than specific civil engineering tasks such as road/highway design, Civil 3D, AutoCAD, alignment design, or construction supervision. No evidence of civil engineering duties or required skills. Therefore it does not match the civil infrastructure engineer role family.",
-        "relocation_fit": "low",
-        "role_family": "civil_infrastructure_engineer",
-        "score": 0,
-        "source": "ai-groq_primary",
-        "strengths": []
-      },
-      "company": "",
-      "content_hash": "0bcd070a94543eddc05a81ddd40256146bf3e890a5100ab1b97580810fbc2fe0",
-      "first_seen": "2026-09-16T18:23:42.904269+00:00",
-      "identity_key": "fc4fb27255f1f6f71ec33a16135e3762d5217c954671e73a6d82b30ed5da56cf",
-      "last_seen": "2026-09-16T18:23:42.904283+00:00",
-      "location": "Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "SYSTRA",
-      "title": "Renewable Energy Engineer_ BID Position",
-      "url": "https://www.systra.com/ireland/job-offers/renewable-energy-engineer_-bid-position-en-10643"
-    },
     "fcf5f24afe879f3fff0f0e95aab8a67fc4c203266b1f44a66545c67ec4b797d6": {
       "assessment": {
         "gaps": [
@@ -42504,6 +42460,44 @@
       "source": "LinkedIn",
       "title": "Archi Mudgal Highway Engineer at NHAI",
       "url": "https://in.linkedin.com/comm/in/archi-mudgal-889011220?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BIsDQY163RUGn9G0rTOMAyA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3rYFA8vQoy-ss1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mvo9s5rs~2u-null-null&eid=uk2z7p-mvo9s5rs-2u&otpToken=YjMwNmM3OTdjOGI1ZDJiZmJjYjJiZGU2YzBkZmZhNzk2YjM2NjIwOTc2NjdkZWNjOGFkZGZmYzQxMDYxNDQ2MWZiZWVjOGYyYmY4NDkzOGEwNmJkYjczOGJiMGQxOTNmMzA1ZjdmY2I5YjdjNTk3MGI5NWM5NGJjNjk2OTk0MGE0NWZiM2Y4MzlkYWJlYTc1MjIsMiwx"
+    },
+    "fd2e0e64c6a4f5d3c28e90ecd83bf4596d8f1bd5daf3aa865c2d7ef110b6e138": {
+      "assessment": {
+        "gaps": [
+          "No explicit mention of rail civil works or large‑scale public realm projects"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "The vacancy is for a Site Engineer in Ireland, a role that aligns with the candidate’s 6.5+ years of civil engineering experience in highways, roads, and transport infrastructure. The candidate’s expertise in Civil 3D, AutoCAD, alignment design, DPRs, plans/profiles/cross‑sections, BOQ, tenders, construction supervision, QA/QC, and contractor/consultant coordination directly matches the duties expected for a site engineer. No evidence of non‑civil or IT infrastructure roles is present, and the role does not require a Chartered status or specialist structural/geotechnical focus beyond the candidate’s breadth. Therefore, the role is a strong match and the candidate’s work permit status is like",
+        "relocation_fit": "high",
+        "role_family": "site_engineer",
+        "score": 92,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "6.5+ years civil engineering experience",
+          "Highways/roads/transport infrastructure specialization",
+          "Civil 3D & AutoCAD proficiency",
+          "Alignment design & DPR preparation",
+          "BOQ & tender experience",
+          "Construction site supervision",
+          "QA/QC & contractor coordination"
+        ]
+      },
+      "company": "",
+      "content_hash": "2f03a5f90be90189526e1fd7523546178b77ed3e841838836aa5f1adbe815f42",
+      "first_seen": "2026-12-15T22:01:00.295403+00:00",
+      "identity_key": "fd2e0e64c6a4f5d3c28e90ecd83bf4596d8f1bd5daf3aa865c2d7ef110b6e138",
+      "last_seen": "2026-12-15T22:01:00.295408+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-15T22:01:19.011788+00:00",
+      "notified_hash": "2f03a5f90be90189526e1fd7523546178b77ed3e841838836aa5f1adbe815f42",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Site Engineer Evara Ireland · Dublin View",
+      "url": "https://www.linkedin.com/comm/jobs/view/4473522327?lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3B2lTVnUf4R9ScwLHTOwwAGg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1ZEGt1jvQi5YA1&trkEmail=eml-email_career_insights_01-top~jobs~applied~2-0-link-null-uk2z7p~mxownyo8~l8-null-null&eid=uk2z7p-mxownyo8-l8&otpToken=NWI2Njk5OWQzZWMwMzAxYTY3ZWE1NmM0NzQ1MTVjOTIzYjQwNzlmZWNiNjBjNjU3YmE3NjA3ZDFhNWQwMjIzNTg0MDA5NzU0MmM0NjIzOTc3ZjY5NGUyYzE4NWEzYjZkMDgzNTE3NTFiZmVmZjQxNWI4OWY1YTVjMjA2MDY0Njg2NzE3ZDQwYmYxYThkNjU2MzcsMiwx"
     },
     "fd3b63c12f9dbb3611995591a1365afc8cfb354f296e6a40f3878b76ac6dd813": {
       "assessment": {
@@ -42627,43 +42621,6 @@
       "source": "LinkedIn",
       "title": "Civil Engineers World 596,381 followers",
       "url": "https://www.linkedin.com/comm/feed/update/ugcPost:7509613150800031747?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BLimG5ceUSH%2B59INARPRQqw%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=26brsJonIilss1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~muilftai~3j-null-null&eid=uk2z7p-muilftai-3j&otpToken=OWI3MTI3NTQwZmJmMWQ3YTMwMWFkODc2MjVjMTlmZGYxMWE4YWMxYTI2MmI5OGViYzMzNDI3MDZhZjVlOTc4MGM5NDBmZjU4NWNmMjgwNTQ3ZWQxM2ZkYjZlNjhlNDQ5MjM4Y2ZkNTkzMWVlMTZiNTNjNzdlOGI0NDljMDdmYjM4MjMxMTA3ODk0YWYzZWZlZDUsMiwx"
-    },
-    "fe06200dd860e3322548ecaed2a0406908b9e3061f60a4a66ae2f8b80ffa0c5d": {
-      "assessment": {
-        "gaps": [],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
-        "relocation_fit": "medium",
-        "role_family": "design_engineer",
-        "score": 100,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "civil-domain evidence: civil engineering, civil engineer, highway, road design",
-          "highway",
-          "roads",
-          "road design",
-          "detailed design",
-          "tender",
-          "transport infrastructure",
-          "road safety"
-        ]
-      },
-      "company": "",
-      "content_hash": "835a22e7e88687ed0570eaf3180094f0a95e8240c8bc6394c2549671c2897116",
-      "first_seen": "2026-09-16T18:23:37.693195+00:00",
-      "identity_key": "fe06200dd860e3322548ecaed2a0406908b9e3061f60a4a66ae2f8b80ffa0c5d",
-      "last_seen": "2026-09-16T18:23:37.693211+00:00",
-      "location": "Ireland",
-      "notified_at": "2026-09-16T18:24:00.910481+00:00",
-      "notified_hash": "835a22e7e88687ed0570eaf3180094f0a95e8240c8bc6394c2549671c2897116",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "SYSTRA",
-      "title": "Design Engineer- Roads & Civil Infrastructure (Mekkah)",
-      "url": "https://www.systra.com/ireland/job-offers/design-engineer-roads-civil-infrastructure-mekkah-en-10645"
     },
     "fe3a283cb75e8d31bf3e5577af63517305ff26ba2ea9d01c3db9d1517a5880e3": {
       "assessment": {
@@ -43052,6 +43009,6 @@
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BAvzHvPssQ6aelmqZ1Ndawg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2Zh0lUaREOHcw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mwxraseg~ht-null-null&eid=uk2z7p-mwxraseg-ht&otpToken=OGRlNTEwNWEwZjQ2ZDcyZTNmN2E0YzNlZTRkMTQ0YTNlMzQwNDJmM2U3NmExZTVjMzYxNmUwNzhhNDhkOWY4NWE3YTlkZjEwZDA0NzFlYTU5ZmU2MjE0MjhjMmNmNzBiZWM1MDkwNTU3NmQ2MmU2YzZmNjIyMzIwZjVlZjA4YzE5YzI4ZjM5OTk5NWQzNWQ4NzIsMiwx"
     }
   },
-  "updated_at": "2026-12-14T17:51:31.255214+00:00",
+  "updated_at": "2026-12-15T22:01:19.012087+00:00",
   "version": 3
 }
