@@ -4881,6 +4881,37 @@
       "title": "Nitin singh Highway Engineer at RRSM INFRA PRIVATE LIMITED #NHAI #GOVERMENT #TELANGANA #SITEENGINEER #HIGHWAY #ROAD #CONSTRUCTIONWORK #CIVILWORK #MORTH",
       "url": "https://www.linkedin.com/comm/feed/update/share:7511316392126881792?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BhJNdhcrOSpG6Jw%2BItbelqw%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1A53UVzQbiEYs1&trkEmail=eml-email_next_best_action_digest_01-l60mMDv7SR6zOCZunN%2BpSA%3D%3D-0-htENDfnZ3ZD7RP%2Fh8ADV6A%3D%3D-null-uk2z7p~mv2llr3w~gg-null-null&eid=uk2z7p-mv2llr3w-gg&otpToken=MzRiZTJlMjAyZjQ1N2I2ZGY3MzhlZTgyODVhZWU2OWNlN2ZmMzc1MWFmOTA1MjA0ZTU4MDQ0YmUxOWVkZmZhMzA2YzUzM2M0MTlhMzFiYjAwYTliOWZhMGRjNTFlZjE1OTM1NDRmYzliZjViZTQ4MGI2NTU1MGE0YjAxZGNlYTBlMWVmODk3YjEzMDE3MGM1MmEsMiwx"
     },
+    "1d6ba98368824943c1b018f51bac6c0d9cb987bd1e6b8010be90b82095e30e0e": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit; AI review required",
+          "structural specialism is outside the strongest highways/roads CV evidence"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title is potentially relevant but the civil domain is ambiguous and requires AI adjudication.",
+        "relocation_fit": "medium",
+        "role_family": "ambiguous_engineering_role",
+        "score": 52,
+        "source": "deterministic",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "c9b3f5ce07b36f3ef02daeba8ffba2b075279a4fd42081a1cf41e12092e2fcbc",
+      "first_seen": "2026-12-16T22:22:09.917279+00:00",
+      "identity_key": "1d6ba98368824943c1b018f51bac6c0d9cb987bd1e6b8010be90b82095e30e0e",
+      "last_seen": "2026-12-16T22:22:09.917284+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Suggested for you Ela Siwek Principal Structural Engineer | Technical Lead |… Follow Join our growing Structures team in Galway! We're looking for a Structural Engineer to join us at… see more 15 Read more",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7535751634140725248?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7535751634140725248&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=%2Fc43hg5HRPel25atj9XEhQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B%2Fc43hg5HRPel25atj9XEhQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2VJoIY8PyT7sA1&trkEmail=eml-email_network_conversations_01-network~post-0-wrapper~link-null-uk2z7p~mxqkogjq~bs-null-null&eid=uk2z7p-mxqkogjq-bs&otpToken=OTY2YjZlNWQyY2U5ZjNiY2Y0MzM2ZjgxZDI0ODk5MmQ5YTg4YWMxYmJkYjFkYjgzYzY3N2Y2NmNhYzlhYmZmZDM5MWFjMzM0OTU1NzJhN2NkZmJkNzU1YzAyZWI4YzY3MGMzNTBkZDM5NzM0MDUxYmVjZmVjZTRkMDczYThlMWRlNjdkYzJkNzcxOWQxMjgyYjIsMiwx"
+    },
     "1d8aa2b76a8d278d810e89598a8d8f7a9a8742dc5a4933d74681b975f85d29b6": {
       "assessment": {
         "gaps": [
@@ -5284,36 +5315,6 @@
       "source": "LinkedIn",
       "title": "Site Engineer",
       "url": "https://www.linkedin.com/comm/widgets/promo?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3By2EbRj8WSKuo3b35lN3L%2Fw%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1VPF_Oc9TOpss1&trkEmail=eml-email_next_best_action_digest_01-widget~promo~v1-0-footer~link-null-uk2z7p~mumvrdfw~53-null-null&eid=uk2z7p-mumvrdfw-53&otpToken=ZjRlY2U5YWQzNjEwMTYwODg1ODdhYTQ4OTgyNGIzZTJlMWE3MjhkNGMyODUzNDQ2NTc3NmYwNDVmYWFmNzNkYTRkY2EwMjc0Yzg2YTNlZjIzY2FkMzU4ZmUyZGVmYzQwODc1MjM3Yjg1YzNhYjNmODRiMTVlMDU4NDcwZDE3N2YxNDNjNzQ0ZDhmNjJjZmMzYmUsMiwx"
-    },
-    "1f7a46e683697f9747a5f5b570ee92c72ccc9fc41e6a73d6b394b5392ab78aa1": {
-      "assessment": {
-        "gaps": [
-          "No explicit civil engineering responsibilities or tools listed; unclear if the role requires civil engineering expertise."
-        ],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The vacancy title and description are generic and cover a broad range of municipal services (transportation, water, wastewater, housing, environmental protection). No explicit mention of civil engineering duties such as road/highway design, Civil 3D, alignment design, or construction supervision. Therefore it does not clearly match the required civil engineering profile.",
-        "relocation_fit": "medium",
-        "role_family": "engineer",
-        "score": 30,
-        "source": "ai-groq_primary",
-        "strengths": []
-      },
-      "company": "",
-      "content_hash": "3c7b7ae6533b47ba917bd30d90acc2002add708383438ff750fd51b8c8881f28",
-      "first_seen": "2026-09-17T18:30:00.539172+00:00",
-      "identity_key": "1f7a46e683697f9747a5f5b570ee92c72ccc9fc41e6a73d6b394b5392ab78aa1",
-      "last_seen": "2026-09-17T18:30:00.539185+00:00",
-      "location": "Kilkenny, Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Senior Engineer - Kilkenny County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-831310ea11b0/candidate/so/pm/1/pl/3/opp/5280-Senior-Engineer-Kilkenny-County-Council/en-GB"
     },
     "1f8ba20c16f337e74e1a26cd792f936c5d411bd668a5d8872bdca9ba2594af93": {
       "assessment": {
@@ -8693,6 +8694,37 @@
       "title": "Senior Infrastructure Project Manager - Aviation",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000146914569-senior-infrastructure-project-manager-aviation-?oga=true"
     },
+    "32749f43d3cb80dbc7bef035f5844dd5bdb2483e08c9d2499766048efbbb5a28": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit; AI review required",
+          "structural specialism is outside the strongest highways/roads CV evidence"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title is potentially relevant but the civil domain is ambiguous and requires AI adjudication.",
+        "relocation_fit": "medium",
+        "role_family": "ambiguous_engineering_role",
+        "score": 52,
+        "source": "deterministic",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "128c2f21871235917e0d5dea487315a27b509d4777853189e0485ce4810878a4",
+      "first_seen": "2026-12-16T22:22:09.919361+00:00",
+      "identity_key": "32749f43d3cb80dbc7bef035f5844dd5bdb2483e08c9d2499766048efbbb5a28",
+      "last_seen": "2026-12-16T22:22:09.919366+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Structural Engineer",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7535751634140725248?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7535751634140725248&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=%2Fc43hg5HRPel25atj9XEhQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B%2Fc43hg5HRPel25atj9XEhQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2VJoIY8PyT7sA1&trkEmail=eml-email_network_conversations_01-truncated~share~message-0-see~more-null-uk2z7p~mxqkogjq~bs-null-null&eid=uk2z7p-mxqkogjq-bs&otpToken=OTY2YjZlNWQyY2U5ZjNiY2Y0MzM2ZjgxZDI0ODk5MmQ5YTg4YWMxYmJkYjFkYjgzYzY3N2Y2NmNhYzlhYmZmZDM5MWFjMzM0OTU1NzJhN2NkZmJkNzU1YzAyZWI4YzY3MGMzNTBkZDM5NzM0MDUxYmVjZmVjZTRkMDczYThlMWRlNjdkYzJkNzcxOWQxMjgyYjIsMiwx"
+    },
     "3283128dc83f34dcee2f7b1eb7dc77884eb341a98657cfd675b54b9f598b6386": {
       "assessment": {
         "gaps": [
@@ -8764,6 +8796,37 @@
       "source": "PublicJobs",
       "title": "Civil Engineering Technician Grade I, Flood Risk Management Services",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-5fd1c81b8620/candidate/so/pm/1/pl/3/opp/9139-Civil-Engineering-Technician-Grade-I-Flood-Risk-Management-Services/en-GB"
+    },
+    "32b97d105499fe97719ea28137c7f09050c4cd4555c85fb9417e68bca39786fd": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit; AI review required",
+          "structural specialism is outside the strongest highways/roads CV evidence"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title is potentially relevant but the civil domain is ambiguous and requires AI adjudication.",
+        "relocation_fit": "medium",
+        "role_family": "ambiguous_engineering_role",
+        "score": 52,
+        "source": "deterministic",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "7c7afe84367dd6aa0e03bde1bcbf91bd33651b40e85670b5ed8b57e96c901329",
+      "first_seen": "2026-12-16T22:22:09.915171+00:00",
+      "identity_key": "32b97d105499fe97719ea28137c7f09050c4cd4555c85fb9417e68bca39786fd",
+      "last_seen": "2026-12-16T22:22:09.915176+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Conor Gorman Senior Structural Engineer at Iarnród Éireann Irish…",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7536518585863757824?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7536518585863757824&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=%2Fc43hg5HRPel25atj9XEhQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B%2Fc43hg5HRPel25atj9XEhQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2VJoIY8PyT7sA1&trkEmail=eml-email_network_conversations_01-network_post-0-actor_card-null-uk2z7p~mxqkogjq~bs-null-null&eid=uk2z7p-mxqkogjq-bs&otpToken=OTY2YjZlNWQyY2U5ZjNiY2Y0MzM2ZjgxZDI0ODk5MmQ5YTg4YWMxYmJkYjFkYjgzYzY3N2Y2NmNhYzlhYmZmZDM5MWFjMzM0OTU1NzJhN2NkZmJkNzU1YzAyZWI4YzY3MGMzNTBkZDM5NzM0MDUxYmVjZmVjZTRkMDczYThlMWRlNjdkYzJkNzcxOWQxMjgyYjIsMiwx"
     },
     "32c42fe70a37886640ba5b99d68e32e9b5ae55a7c786b57a2c178ef1b0346b50": {
       "assessment": {
@@ -9994,6 +10057,37 @@
       "source": "PublicJobs",
       "title": "Senior Engineer - Wicklow County Council",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-99ba28af70f6/candidate/so/pm/1/pl/3/opp/7461-Senior-Engineer-Wicklow-County-Council/en-GB"
+    },
+    "3b47757611b6c3ad4f5fbecf815d163b94ad4e107aed570bd853eeba81f90868": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "high",
+        "role_family": "highway_engineer",
+        "score": 100,
+        "source": "deterministic",
+        "strengths": [
+          "civil-domain evidence: highway",
+          "highway"
+        ]
+      },
+      "company": "",
+      "content_hash": "dd6a048e9624711ac281c857778cbb38c93692b3bd59aa5f4001033bb8aaa429",
+      "first_seen": "2026-12-16T22:22:09.911756+00:00",
+      "identity_key": "3b47757611b6c3ad4f5fbecf815d163b94ad4e107aed570bd853eeba81f90868",
+      "last_seen": "2026-12-16T22:22:09.911761+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-16T22:22:13.295277+00:00",
+      "notified_hash": "dd6a048e9624711ac281c857778cbb38c93692b3bd59aa5f4001033bb8aaa429",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Subhadra Verma Highway Design Engineer at Atkins Réalis",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7536814483168657409?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7536814483168657409&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=%2Fc43hg5HRPel25atj9XEhQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B%2Fc43hg5HRPel25atj9XEhQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2VJoIY8PyT7sA1&trkEmail=eml-email_network_conversations_01-network_post-0-actor_card-null-uk2z7p~mxqkogjq~bs-null-null&eid=uk2z7p-mxqkogjq-bs&otpToken=OTY2YjZlNWQyY2U5ZjNiY2Y0MzM2ZjgxZDI0ODk5MmQ5YTg4YWMxYmJkYjFkYjgzYzY3N2Y2NmNhYzlhYmZmZDM5MWFjMzM0OTU1NzJhN2NkZmJkNzU1YzAyZWI4YzY3MGMzNTBkZDM5NzM0MDUxYmVjZmVjZTRkMDczYThlMWRlNjdkYzJkNzcxOWQxMjgyYjIsMiwx"
     },
     "3b60d80aefd798394385ed4459a084b158cf1669e2c86f266cebbb6e94f061e7": {
       "assessment": {
@@ -12638,41 +12732,6 @@
       "source": "PublicJobs",
       "title": "Civil Engineering Technician Grade I, Flood Risk Management Services",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-2693684f19f7/candidate/so/pm/1/pl/3/opp/9139-Civil-Engineering-Technician-Grade-I-Flood-Risk-Management-Services/en-GB"
-    },
-    "4c85c710bac22f58c485dd289393fe937f59f84dfd517215ab03dcae0b084212": {
-      "assessment": {
-        "gaps": [],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "critical_skills",
-        "provisional": false,
-        "reason": "The role is a strong match for a civil engineer with experience in roads/highways and transport infrastructure, and the job duties include road safety engineering techniques and collaboration with local authority engineers.",
-        "relocation_fit": "high",
-        "role_family": "civil_engineer",
-        "score": 95,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "roads",
-          "highways",
-          "transport infrastructure",
-          "road safety",
-          "civil engineering techniques",
-          "collaboration with local authority engineers"
-        ]
-      },
-      "company": "",
-      "content_hash": "9edf1e6fec13fb169c125cc4ad085f06a80d1b78d740ff9c89ccb1c56ed787b8",
-      "first_seen": "2026-09-17T18:30:04.229308+00:00",
-      "identity_key": "4c85c710bac22f58c485dd289393fe937f59f84dfd517215ab03dcae0b084212",
-      "last_seen": "2026-09-17T18:30:04.229323+00:00",
-      "location": "Kerry, Ireland",
-      "notified_at": "2026-09-17T18:30:23.859332+00:00",
-      "notified_hash": "9edf1e6fec13fb169c125cc4ad085f06a80d1b78d740ff9c89ccb1c56ed787b8",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Regional Road Safety Engineer - Kerry County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-831310ea11b0/candidate/so/pm/1/pl/3/opp/6851-Regional-Road-Safety-Engineer-Kerry-County-Council/en-GB"
     },
     "4d1401fc1e4a75fb474b119a3b6f212bb676f4d69a090d9ada3ff7cdc5e779be": {
       "assessment": {
@@ -15537,6 +15596,37 @@
       "title": "Senior Development Infrastructure Engineer (Civil)",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000147179189-senior-development-infrastructure-engineer-civil-?oga=true"
     },
+    "626e96223e3fcc6b7f74c44c4508de24625c827f27db1b558d1c572c740084f1": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "high",
+        "role_family": "highway_engineer",
+        "score": 100,
+        "source": "deterministic",
+        "strengths": [
+          "civil-domain evidence: highway",
+          "highway"
+        ]
+      },
+      "company": "",
+      "content_hash": "a56fdfefc7b2b9823413b435cae1001645100f061d2abc901ad11a7b83678b87",
+      "first_seen": "2026-12-16T22:22:09.910874+00:00",
+      "identity_key": "626e96223e3fcc6b7f74c44c4508de24625c827f27db1b558d1c572c740084f1",
+      "last_seen": "2026-12-16T22:22:09.910879+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-16T22:22:13.295518+00:00",
+      "notified_hash": "a56fdfefc7b2b9823413b435cae1001645100f061d2abc901ad11a7b83678b87",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Suggested for you Subhadra Verma Highway Design Engineer at Atkins Réalis Follow After an incredible journey, I'm closing one chapter and stepping into a new one. What started as my first… see more 125 · 15 Comments Read",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7536814483168657409?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7536814483168657409&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=%2Fc43hg5HRPel25atj9XEhQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B%2Fc43hg5HRPel25atj9XEhQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2VJoIY8PyT7sA1&trkEmail=eml-email_network_conversations_01-network~post-0-wrapper~link-null-uk2z7p~mxqkogjq~bs-null-null&eid=uk2z7p-mxqkogjq-bs&otpToken=OTY2YjZlNWQyY2U5ZjNiY2Y0MzM2ZjgxZDI0ODk5MmQ5YTg4YWMxYmJkYjFkYjgzYzY3N2Y2NmNhYzlhYmZmZDM5MWFjMzM0OTU1NzJhN2NkZmJkNzU1YzAyZWI4YzY3MGMzNTBkZDM5NzM0MDUxYmVjZmVjZTRkMDczYThlMWRlNjdkYzJkNzcxOWQxMjgyYjIsMiwx"
+    },
     "6315b1697bd71201b6fd40ee0e5887ac905fb25c305d9deb1ccb1b9309643502": {
       "assessment": {
         "gaps": [
@@ -17696,41 +17786,6 @@
       "source": "PublicJobs",
       "title": "Senior Engineer - Wicklow County Council",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-ef9c8057dcf5/candidate/so/pm/1/pl/3/opp/7461-Senior-Engineer-Wicklow-County-Council/en-GB"
-    },
-    "6ff8e80ea2a88927e87753a06708ead07652f7f1e2c6d6febb01f9a4b94bc7b8": {
-      "assessment": {
-        "gaps": [],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "general",
-        "provisional": false,
-        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
-        "relocation_fit": "medium",
-        "role_family": "engineer",
-        "score": 85,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "civil-domain evidence: roads, municipal, nta",
-          "roads",
-          "dpr",
-          "permanent role",
-          "full-time job with fixed hours",
-          "competitive salary scale"
-        ]
-      },
-      "company": "",
-      "content_hash": "34df78410d1cc9767cc2498e9a1368f338ddc4a2136d55a70b4662f9c729f2aa",
-      "first_seen": "2026-09-17T18:29:55.157591+00:00",
-      "identity_key": "6ff8e80ea2a88927e87753a06708ead07652f7f1e2c6d6febb01f9a4b94bc7b8",
-      "last_seen": "2026-09-17T18:29:55.157605+00:00",
-      "location": "Wicklow, Ireland",
-      "notified_at": "2026-09-17T18:30:23.859685+00:00",
-      "notified_hash": "34df78410d1cc9767cc2498e9a1368f338ddc4a2136d55a70b4662f9c729f2aa",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Senior Engineer - Wicklow County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-831310ea11b0/candidate/so/pm/1/pl/3/opp/7461-Senior-Engineer-Wicklow-County-Council/en-GB"
     },
     "701631995b1eea4f9c769894fe8dca843b4f5f87248069061db577c7bf49de27": {
       "assessment": {
@@ -22878,6 +22933,36 @@
       "title": "Structural Engineer",
       "url": "https://www.systra.com/ireland/job-offers/structural-engineer-en-9681"
     },
+    "90e6b3ecadfbdf429fd2467ced923dfb243eac146d632cfc98084a86df300f4b": {
+      "assessment": {
+        "gaps": [
+          "No civil engineering responsibilities or required skills identified; generic systems engineering title; no evidence of road/highway/transport infrastructure work"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy title and primary responsibilities are for a Requirements Engineer – Systems Engineering, which is a generic systems engineering role with no explicit civil engineering duties or evidence of road/highway/transport infrastructure work. The description, while mentioning civil engineering services, does not indicate that the role itself requires civil engineering expertise. Therefore it does not meet the civil domain criteria.",
+        "relocation_fit": "low",
+        "role_family": "civil_infrastructure_engineer",
+        "score": 0,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "93fe713078b7d40282ec43addf02ca65f4efc5c49b468dc4abadb7326fcdafb5",
+      "first_seen": "2026-12-16T22:22:09.880350+00:00",
+      "identity_key": "90e6b3ecadfbdf429fd2467ced923dfb243eac146d632cfc98084a86df300f4b",
+      "last_seen": "2026-12-16T22:22:09.880364+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "SYSTRA",
+      "title": "Requirements Engineer – Systems Engineering",
+      "url": "https://www.systra.com/ireland/job-offers/requirements-engineer-systems-engineering-en-12802"
+    },
     "9147cdb9702c9d0c33cb367944bab2b047657ee049e0f5d5e2891fa31176dcd1": {
       "assessment": {
         "gaps": [
@@ -23404,6 +23489,37 @@
       "source": "SYSTRA",
       "title": "Structural Bridge Engineer",
       "url": "https://www.systra.com/ireland/job-offers/structural-bridge-engineer-en-7932"
+    },
+    "941cdb432368421bde0c08069d952f55a073007ba95c4c4dd8ffb28a35b6e06c": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit; AI review required",
+          "structural specialism is outside the strongest highways/roads CV evidence"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title is potentially relevant but the civil domain is ambiguous and requires AI adjudication.",
+        "relocation_fit": "medium",
+        "role_family": "ambiguous_engineering_role",
+        "score": 52,
+        "source": "deterministic",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "7cb09cab0e8de6b6eda7c1885b23ad2b158462fb5a53d08b289b3b91a1e8d65a",
+      "first_seen": "2026-12-16T22:22:09.913977+00:00",
+      "identity_key": "941cdb432368421bde0c08069d952f55a073007ba95c4c4dd8ffb28a35b6e06c",
+      "last_seen": "2026-12-16T22:22:09.913982+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Suggested for you Conor Gorman Senior Structural Engineer at Iarnród Éireann Irish… Follow Another exciting opportunity to join the team at Iarnród Éireann Irish Rail! If you're an experienced… see more 9 · 1 Comment Rea",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7536518585863757824?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7536518585863757824&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=%2Fc43hg5HRPel25atj9XEhQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B%2Fc43hg5HRPel25atj9XEhQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2VJoIY8PyT7sA1&trkEmail=eml-email_network_conversations_01-network~post-0-wrapper~link-null-uk2z7p~mxqkogjq~bs-null-null&eid=uk2z7p-mxqkogjq-bs&otpToken=OTY2YjZlNWQyY2U5ZjNiY2Y0MzM2ZjgxZDI0ODk5MmQ5YTg4YWMxYmJkYjFkYjgzYzY3N2Y2NmNhYzlhYmZmZDM5MWFjMzM0OTU1NzJhN2NkZmJkNzU1YzAyZWI4YzY3MGMzNTBkZDM5NzM0MDUxYmVjZmVjZTRkMDczYThlMWRlNjdkYzJkNzcxOWQxMjgyYjIsMiwx"
     },
     "9459b12e256ccfc5cddf5b1485a4ae2e0e29bc689f4d3bbb69ffea99a4720a41": {
       "assessment": {
@@ -30791,6 +30907,37 @@
       "title": "Senior Design Engineer",
       "url": "https://careers.atkinsrealis.com/en/jobs/senior-design-engineer-r-159574"
     },
+    "bad2bd3cb535be0d793e628443f61ff820ac119b89fe18233b7d4e0457988e25": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit; AI review required",
+          "structural specialism is outside the strongest highways/roads CV evidence"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title is potentially relevant but the civil domain is ambiguous and requires AI adjudication.",
+        "relocation_fit": "medium",
+        "role_family": "ambiguous_engineering_role",
+        "score": 52,
+        "source": "deterministic",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "73d44cbff4f4992eb16b7def6a5af5edec453086668861b04f8f86316fdfaf76",
+      "first_seen": "2026-12-16T22:22:09.918389+00:00",
+      "identity_key": "bad2bd3cb535be0d793e628443f61ff820ac119b89fe18233b7d4e0457988e25",
+      "last_seen": "2026-12-16T22:22:09.918394+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Ela Siwek Principal Structural Engineer | Technical Lead |…",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7535751634140725248?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7535751634140725248&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=%2Fc43hg5HRPel25atj9XEhQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B%2Fc43hg5HRPel25atj9XEhQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2VJoIY8PyT7sA1&trkEmail=eml-email_network_conversations_01-network_post-0-actor_card-null-uk2z7p~mxqkogjq~bs-null-null&eid=uk2z7p-mxqkogjq-bs&otpToken=OTY2YjZlNWQyY2U5ZjNiY2Y0MzM2ZjgxZDI0ODk5MmQ5YTg4YWMxYmJkYjFkYjgzYzY3N2Y2NmNhYzlhYmZmZDM5MWFjMzM0OTU1NzJhN2NkZmJkNzU1YzAyZWI4YzY3MGMzNTBkZDM5NzM0MDUxYmVjZmVjZTRkMDczYThlMWRlNjdkYzJkNzcxOWQxMjgyYjIsMiwx"
+    },
     "bb18a1a943a8678edf9b4239b2a9323ef2877e54bee4c6eb551a4953c60ad560": {
       "assessment": {
         "gaps": [],
@@ -35455,36 +35602,6 @@
       "source": "PublicJobs",
       "title": "Field Engineer",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-19d3f88d060a/candidate/so/pm/1/pl/3/opp/9535-Field-Engineer/en-GB"
-    },
-    "d7bb0869fefa858b569ac304568e5c788995bd9de85f61b5d9d8829f99c0814b": {
-      "assessment": {
-        "gaps": [
-          "No civil engineering duties or tools (Civil 3D, AutoCAD, alignment design, DPRs, etc.) mentioned."
-        ],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "not_eligible",
-        "provisional": false,
-        "reason": "The vacancy is for a Senior Project Manager in the Health Service Executive, focused on health service delivery and integration, with no evidence of civil engineering, road/highway, or infrastructure design responsibilities. It does not match the required civil domain expertise.",
-        "relocation_fit": "low",
-        "role_family": "project_manager",
-        "score": 0,
-        "source": "ai-groq_primary",
-        "strengths": []
-      },
-      "company": "",
-      "content_hash": "e7771d712eb3512d070b96b4d1121943d6ffcd8fd00f974982e7f05a195b4b76",
-      "first_seen": "2026-09-17T18:30:08.937523+00:00",
-      "identity_key": "d7bb0869fefa858b569ac304568e5c788995bd9de85f61b5d9d8829f99c0814b",
-      "last_seen": "2026-09-17T18:30:08.937537+00:00",
-      "location": "Dublin, Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Grade VIII, Senior Project Manager NRS15582",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-831310ea11b0/candidate/so/pm/1/pl/3/opp/8829-Grade-VIII-Senior-Project-Manager-NRS15582/en-GB"
     },
     "d868dd80add1fbdad716553c0dfa43384fbc8fa749e7dd469a242dec9201c955": {
       "assessment": {
@@ -43020,6 +43137,6 @@
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BAvzHvPssQ6aelmqZ1Ndawg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2Zh0lUaREOHcw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mwxraseg~ht-null-null&eid=uk2z7p-mwxraseg-ht&otpToken=OGRlNTEwNWEwZjQ2ZDcyZTNmN2E0YzNlZTRkMTQ0YTNlMzQwNDJmM2U3NmExZTVjMzYxNmUwNzhhNDhkOWY4NWE3YTlkZjEwZDA0NzFlYTU5ZmU2MjE0MjhjMmNmNzBiZWM1MDkwNTU3NmQ2MmU2YzZmNjIyMzIwZjVlZjA4YzE5YzI4ZjM5OTk5NWQzNWQ4NzIsMiwx"
     }
   },
-  "updated_at": "2026-12-16T13:45:07.554491+00:00",
+  "updated_at": "2026-12-16T22:22:13.295523+00:00",
   "version": 3
 }
