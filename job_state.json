@@ -900,41 +900,6 @@
       "title": "Resident Engineer- S&T, Bengaluru",
       "url": "https://www.systra.com/ireland/job-offers/resident-engineer-st-bengaluru-en-8956"
     },
-    "054814d1dc58e57ac1da2cb6129dac31dbd564cb2bff38c50e8983f773acd3c4": {
-      "assessment": {
-        "gaps": [],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "general",
-        "provisional": false,
-        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
-        "relocation_fit": "medium",
-        "role_family": "engineer",
-        "score": 85,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "civil-domain evidence: roads, municipal, nta",
-          "roads",
-          "dpr",
-          "permanent role",
-          "full-time job with fixed hours",
-          "competitive salary scale"
-        ]
-      },
-      "company": "",
-      "content_hash": "34df78410d1cc9767cc2498e9a1368f338ddc4a2136d55a70b4662f9c729f2aa",
-      "first_seen": "2026-09-18T17:52:01.623962+00:00",
-      "identity_key": "054814d1dc58e57ac1da2cb6129dac31dbd564cb2bff38c50e8983f773acd3c4",
-      "last_seen": "2026-09-18T17:52:01.623978+00:00",
-      "location": "Wicklow, Ireland",
-      "notified_at": "2026-09-18T17:52:20.967816+00:00",
-      "notified_hash": "34df78410d1cc9767cc2498e9a1368f338ddc4a2136d55a70b4662f9c729f2aa",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Senior Engineer - Wicklow County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-be1706eba676/candidate/so/pm/1/pl/3/opp/7461-Senior-Engineer-Wicklow-County-Council/en-GB"
-    },
     "05a4ae15b4ac7adfb4f7b14487f1c451999899dbee553be65331d94c2fe32953": {
       "assessment": {
         "gaps": [
@@ -4378,36 +4343,6 @@
       "title": "Pravin Borde Civil Engineer | Civil Construction &…",
       "url": "https://ae.linkedin.com/comm/in/pravin-borde-48469310b?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BYx1QxS9WSI6fuEtHxE0UVg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3Ul1VBnw0Gqsw1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mwgqavei~2k-null-null&eid=uk2z7p-mwgqavei-2k&otpToken=OWMxY2JkYjlhNmVmZmU4OGJhODI5NzA0ZWJlNzhmOWE0NmQ5ZjY2ZTY2MjJiNWFiNmJmNWM2YjBhODk0ZDc4MWI0YzA2OTY4M2Y1MTE2ZTNmYTVmZWVmNDAzZjE0NzU1YjgzNTY1Y2I2M2JlNDMwNTZlMzVlYTI4OGYzNDAwNThkZmUyYzZhN2M4MTI0ZWM2NWYsMiwx"
     },
-    "1ae47582aa322962d18e05c59d5aea3a2fb4beeff1847f32736035e78a318e2b": {
-      "assessment": {
-        "gaps": [
-          "No explicit civil engineering responsibilities or required skills listed; role appears multidisciplinary and not specifically civil"
-        ],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The vacancy title and description are generic and cover a broad range of municipal services (transportation, water, wastewater, housing, environmental protection). No explicit mention of civil engineering duties such as road/highway design, Civil 3D, AutoCAD, alignment design, DPRs, or construction supervision. Therefore it does not clearly match the required civil engineering profile.",
-        "relocation_fit": "medium",
-        "role_family": "engineer",
-        "score": 30,
-        "source": "ai-groq_primary",
-        "strengths": []
-      },
-      "company": "",
-      "content_hash": "3c7b7ae6533b47ba917bd30d90acc2002add708383438ff750fd51b8c8881f28",
-      "first_seen": "2026-09-18T17:52:07.502457+00:00",
-      "identity_key": "1ae47582aa322962d18e05c59d5aea3a2fb4beeff1847f32736035e78a318e2b",
-      "last_seen": "2026-09-18T17:52:07.502473+00:00",
-      "location": "Kilkenny, Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Senior Engineer - Kilkenny County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-be1706eba676/candidate/so/pm/1/pl/3/opp/5280-Senior-Engineer-Kilkenny-County-Council/en-GB"
-    },
     "1b921c29fe92be8988a12314a45f8725cf292c8726e2a84a4f0ad6d1706eb3af": {
       "assessment": {
         "gaps": [],
@@ -5415,41 +5350,6 @@
       "title": "Megha Mohan Civil Engineer at Coffey",
       "url": "https://ie.linkedin.com/comm/in/megha-mohan-6a700a263?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3Bx4d93vcvRtuUBSDGtuBgTA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0wQwmrkrmadIw1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mw3vc7vr~g6-null-null&eid=uk2z7p-mw3vc7vr-g6&otpToken=NDhjMDk1ZjFkMzBiZDY0NzIxMTRkOTAyNmRiMDQ1YTQ2ODYzNjVhZWM0MzNiNGNhMDc2OGQyN2QyZTBiZTZmY2Y2NTYyMWEwZjJlY2NiZTQ5YThhZjdhYjUzYjNiNTkwODIwNzUyNGVlZmVjZTY3MzQ5OWY2MTc2MjJmMjJjYjVlOGE0N2ZjYTQwMTNkMTE2YTQsMiwx"
     },
-    "20b62f5a8350f97020cc170b045ce11767cf8af12c776c1df6649abc3c5f0d81": {
-      "assessment": {
-        "gaps": [],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "critical_skills",
-        "provisional": false,
-        "reason": "The role is a strong match for a civil engineer with experience in roads and highways, and the job duties include road safety engineering and collaboration with local authority engineers.",
-        "relocation_fit": "high",
-        "role_family": "civil_engineering",
-        "score": 95,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "roads",
-          "highways",
-          "road safety",
-          "civil engineering",
-          "design briefs",
-          "collaboration with local authority engineers"
-        ]
-      },
-      "company": "",
-      "content_hash": "9edf1e6fec13fb169c125cc4ad085f06a80d1b78d740ff9c89ccb1c56ed787b8",
-      "first_seen": "2026-09-18T17:52:10.786493+00:00",
-      "identity_key": "20b62f5a8350f97020cc170b045ce11767cf8af12c776c1df6649abc3c5f0d81",
-      "last_seen": "2026-09-18T17:52:10.786509+00:00",
-      "location": "Kerry, Ireland",
-      "notified_at": "2026-09-18T17:52:20.966876+00:00",
-      "notified_hash": "9edf1e6fec13fb169c125cc4ad085f06a80d1b78d740ff9c89ccb1c56ed787b8",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Regional Road Safety Engineer - Kerry County Council",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-be1706eba676/candidate/so/pm/1/pl/3/opp/6851-Regional-Road-Safety-Engineer-Kerry-County-Council/en-GB"
-    },
     "20f2d7448140f608ac9a75e28c509168f3b69bb1fd0f271d3cd6ad0c258983f2": {
       "assessment": {
         "gaps": [
@@ -5515,6 +5415,34 @@
       "source": "SYSTRA",
       "title": "Lead Structure Engineer-Underground Structures",
       "url": "https://www.systra.com/ireland/job-offers/lead-structure-engineer-underground-structures-en-12243"
+    },
+    "21115e4b52628ec0d6ffe9609ee5233bacbbff4db18ce02d9c6510121df78ca8": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy is for a Senior Electrical Building Services Engineer, which is an electrical engineering role with no evidence of civil engineering duties such as roads, highways, or civil design. Therefore it does not match the required civil domain criteria.",
+        "relocation_fit": "low",
+        "role_family": "civil_infrastructure_engineer",
+        "score": 0,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "4734c93ae8bf36c2aec4a3548ac5299fabc6fbc3082c49ca8c47b7eba5e5733a",
+      "first_seen": "2026-12-17T19:17:38.269741+00:00",
+      "identity_key": "21115e4b52628ec0d6ffe9609ee5233bacbbff4db18ce02d9c6510121df78ca8",
+      "last_seen": "2026-12-17T19:17:38.269755+00:00",
+      "location": "Dublin, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "Mott MacDonald",
+      "title": "Senior Electrical Building Services Engineer",
+      "url": "https://apply.mottmac.com/job/Dublin-Senior-Electrical-Building-Services-Engineer/1380469257"
     },
     "21183946b08eb759fc294392119b77178ceafc9c128de52d1832b6283129bd3a": {
       "assessment": {
@@ -7838,6 +7766,37 @@
       "title": "Grade VII ICT Project Manager NRS15682",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-0a0d25852a44/candidate/so/pm/1/pl/3/opp/11396-Grade-VII-ICT-Project-Manager-NRS15682/en-GB"
     },
+    "2e192631aab62195e4ed0f0030bc36a21c223b2f1d68cf22bb93857331162b6a": {
+      "assessment": {
+        "gaps": [
+          "The role requires electrical engineering expertise, which is not present in the CV",
+          "The role is not related to highways/roads/transport infrastructure, which is the required domain"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The role is not a civil engineering position, but rather an electrical building services engineer role, which does not match the required skills and experience.",
+        "relocation_fit": "low",
+        "role_family": "electrical_building_services_engineer",
+        "score": 0,
+        "source": "ai-cloudflare",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "2381ea6e824744592a0ba27181463e92dc77eb29b3b888279ba68213586b7034",
+      "first_seen": "2026-12-17T19:17:34.532789+00:00",
+      "identity_key": "2e192631aab62195e4ed0f0030bc36a21c223b2f1d68cf22bb93857331162b6a",
+      "last_seen": "2026-12-17T19:17:34.532802+00:00",
+      "location": "Dublin, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "Mott MacDonald",
+      "title": "Principal Electrical Building Services Engineer",
+      "url": "https://apply.mottmac.com/job/Dublin-Principal-Electrical-Building-Services-Engineer/1380467357"
+    },
     "2e33448fed31a5660d1abe2a6bf7a9c0e6fac2e533bda498250a8fe66f5b8f4e": {
       "assessment": {
         "gaps": [
@@ -8256,7 +8215,7 @@
       "assessment": {
         "gaps": [
           "Chartered status is mentioned as a pathway, which may be a requirement",
-          "specialization in water/wastewater may not fully align with highways/roads/transport infrastructure background"
+          "lack of explicit mention of highways/roads/transport infrastructure experience"
         ],
         "hard_reject": false,
         "matched": true,
@@ -8275,10 +8234,10 @@
         ]
       },
       "company": "",
-      "content_hash": "db1825ac941c707944035644a63dae334823b3f3bb3571887117e980450142cb",
+      "content_hash": "41b7a439ed6c39f25a0823986bd269feb9d6b9a7ed01216d6e86cdcdef6ce1c5",
       "first_seen": "2026-11-24T23:39:59.722564+00:00",
       "identity_key": "310f86f61b2fd4500cd1810d834789f15ea4930bd75a7f6c8b2c617be785e228",
-      "last_seen": "2026-12-17T08:46:45.700162+00:00",
+      "last_seen": "2026-12-17T19:17:43.394721+00:00",
       "location": "Dublin, Ireland",
       "notified_at": "2026-11-29T10:50:45.654344+00:00",
       "notified_hash": "41b7a439ed6c39f25a0823986bd269feb9d6b9a7ed01216d6e86cdcdef6ce1c5",
@@ -14088,6 +14047,36 @@
       "title": "Senior Project Manager – Aviation",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000164189049-senior-project-manager-aviation?oga=true"
     },
+    "5869dac65203962e44e436f271541a1266de86c9568ba9710914cbc6818264fb": {
+      "assessment": {
+        "gaps": [
+          "No civil engineering responsibilities or relevant technical skills identified"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy is for an instructor role within the Longford and Westmeath Education and Training Board, with duties centred on teaching and educational administration. It does not involve civil engineering tasks such as road/highway design, Civil 3D, AutoCAD, or construction supervision, and therefore does not match the required civil engineering profile.",
+        "relocation_fit": "low",
+        "role_family": "education_instructor",
+        "score": 20,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "07bcb3ec3c594f802fe0d1f53e9fd360b46f41b7d53652a70b60efe951ebb5bc",
+      "first_seen": "2026-12-17T19:17:55.317521+00:00",
+      "identity_key": "5869dac65203962e44e436f271541a1266de86c9568ba9710914cbc6818264fb",
+      "last_seen": "2026-12-17T19:17:55.317534+00:00",
+      "location": "Westmeath, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "FE 36/2026 Instructor (Permanent) Initial Duties: Engineering",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11784-FE-36-2026-Instructor-Permanent-Initial-Duties-Engineering/en-GB"
+    },
     "586b403eb5079b6d6583d7b09747151ea82a6a6b9cb20d0b10b18f7df3ddb1d0": {
       "assessment": {
         "gaps": [],
@@ -16059,24 +16048,24 @@
     "6757157760bf6c804c12277d9b3ef03031a382df12b1e53f27a3ceedece1db10": {
       "assessment": {
         "gaps": [
-          "No evidence of civil engineering, highways, or transport infrastructure responsibilities"
+          "civil-domain evidence: no civil engineering, no roads/highways, no transport infrastructure"
         ],
         "hard_reject": false,
         "matched": false,
         "permit_path": "not_eligible",
         "provisional": false,
-        "reason": "The vacancy title and description indicate a Mechanical Engineering role, lacking any civil engineering, roads/highways, or infrastructure-specific duties. It does not match the required civil domain expertise for a B.Tech Civil Engineer specializing in highways and transport infrastructure.",
+        "reason": "The job title 'Mechanical Engineering' does not match the required civil engineering domain.",
         "relocation_fit": "low",
-        "role_family": "mechanical_engineer",
-        "score": 10,
-        "source": "ai-groq_primary",
+        "role_family": "not_civil_infrastructure_engineer",
+        "score": 0,
+        "source": "ai-cloudflare",
         "strengths": []
       },
       "company": "",
-      "content_hash": "7f0a5e0b2560b33cd5024227cfc5e40709045567a310b10dd63707c00a145ba4",
+      "content_hash": "3aaf13d014d4a2f746b201b44ff3715462935db5d8a96ff006505b2497ef227e",
       "first_seen": "2026-11-24T01:51:59.854085+00:00",
       "identity_key": "6757157760bf6c804c12277d9b3ef03031a382df12b1e53f27a3ceedece1db10",
-      "last_seen": "2026-12-17T08:46:33.581521+00:00",
+      "last_seen": "2026-12-17T19:17:06.956851+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -17758,6 +17747,39 @@
       "title": "Engineer (Civil)",
       "url": "https://www.systra.com/ireland/job-offers/engineer-civil-en-9588"
     },
+    "708acde224e1b709e0b589ce6d59afc0b91a52e7b8dff9f9915b6ae13a690d99": {
+      "assessment": {
+        "gaps": [
+          "civil engineering experience",
+          "road/highway design duties",
+          "Civil 3D/AutoCAD usage",
+          "transport infrastructure responsibilities"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy title and description indicate an Electrical Engineer role, lacking any civil engineering, road/highway, or infrastructure design responsibilities required for a civil engineer fit. Therefore it does not match the specified civil domain criteria.",
+        "relocation_fit": "low",
+        "role_family": "engineer",
+        "score": 0,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "aba05f899a269196e9f27b6dd8dc12ffead9cb763b2362ed4aa37128871f625e",
+      "first_seen": "2026-12-17T19:17:29.916624+00:00",
+      "identity_key": "708acde224e1b709e0b589ce6d59afc0b91a52e7b8dff9f9915b6ae13a690d99",
+      "last_seen": "2026-12-17T19:17:29.916637+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "SYSTRA",
+      "title": "Senior Engineer – Electrical",
+      "url": "https://www.systra.com/ireland/job-offers/senior-engineer-electrical-en-10126"
+    },
     "709c1887265d5e4cf5504e90395d5d241aa498893aa39119641de5f45ec2833f": {
       "assessment": {
         "gaps": [],
@@ -19171,6 +19193,43 @@
       "source": "SYSTRA",
       "title": "Engineer- UG Structures",
       "url": "https://www.systra.com/ireland/job-offers/engineer-ug-structures-en-11173"
+    },
+    "7a5c8daab578fa74d567f08f1bd5d9dd1e856637322594846335afb76c01ec24": {
+      "assessment": {
+        "gaps": [
+          "Job posting lacks explicit mention of Critical Skills designation or sponsorship details",
+          "No information on required qualifications such as Chartered status or specific certifications"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy title and description indicate a Resident Engineer role focused on public infrastructure in Kerry, Ireland. The candidate’s background in civil engineering, highways, road design, Civil 3D, AutoCAD, DPRs, BOQ, construction supervision, QA/QC, and coordination aligns with the duties of a Resident Engineer. However, the job posting does not specify whether it falls under the Critical Skills list or provide details on sponsorship, so the permit pathway remains unclear.",
+        "relocation_fit": "medium",
+        "role_family": "resident_engineer",
+        "score": 100,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "Civil engineering expertise in highways/roads and transport infrastructure",
+          "Proficiency in Civil 3D and AutoCAD for design and alignment",
+          "Experience with DPRs, BOQ, tender preparation",
+          "Construction site supervision and QA/QC",
+          "Coordination with contractors, consultants, and utilities"
+        ]
+      },
+      "company": "",
+      "content_hash": "88f8b57382e00810daf1ffc2943a8e50757da54171ad3b0ab03c3ec3670033fd",
+      "first_seen": "2026-12-17T19:17:46.940063+00:00",
+      "identity_key": "7a5c8daab578fa74d567f08f1bd5d9dd1e856637322594846335afb76c01ec24",
+      "last_seen": "2026-12-17T19:17:46.940076+00:00",
+      "location": "Kerry, Ireland",
+      "notified_at": "2026-12-17T19:18:14.102238+00:00",
+      "notified_hash": "88f8b57382e00810daf1ffc2943a8e50757da54171ad3b0ab03c3ec3670033fd",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Resident Engineer",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11778-Resident-Engineer/en-GB"
     },
     "7a64479cb988d483054958692fc9e6711a7efc94ebb53308343b4339358a5af6": {
       "assessment": {
@@ -23626,36 +23685,6 @@
       "title": "Civil Engineering Technician Grade I, Flood Risk Management Services",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a0b9ede3bcf5/candidate/so/pm/1/pl/3/opp/9139-Civil-Engineering-Technician-Grade-I-Flood-Risk-Management-Services/en-GB"
     },
-    "961c34facab2a8cbad7bb49be93300a7af967620a39a341d2d79e38bce26ff1b": {
-      "assessment": {
-        "gaps": [
-          "No civil engineering duties or tools mentioned; no alignment design, DPR, BOQ, or site supervision responsibilities identified."
-        ],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The vacancy title and description lack explicit civil engineering responsibilities such as road/highway design, Civil 3D usage, or construction supervision. It appears to be a general operations engineering role within a police department, with no evidence of civil infrastructure work.",
-        "relocation_fit": "medium",
-        "role_family": "ambiguous_engineering_role",
-        "score": 30,
-        "source": "ai-groq_primary",
-        "strengths": []
-      },
-      "company": "",
-      "content_hash": "cb3f72c7eeec4baea2a475b468505920b859837c70491869bda16ddfe7cf0b59",
-      "first_seen": "2026-09-18T17:51:58.478781+00:00",
-      "identity_key": "961c34facab2a8cbad7bb49be93300a7af967620a39a341d2d79e38bce26ff1b",
-      "last_seen": "2026-09-18T17:51:58.478797+00:00",
-      "location": "Dublin, Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Head of Operations Engineering",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-be1706eba676/candidate/so/pm/1/pl/3/opp/8970-Head-of-Operations-Engineering/en-GB"
-    },
     "961f078254379a0ce20aa6afa384096555f68d27134f25a9b7b2ddaabde3d3b2": {
       "assessment": {
         "gaps": [],
@@ -25666,67 +25695,28 @@
       "title": "Asset Planning Lead Engineer",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a407780f906f/candidate/so/pm/1/pl/3/opp/9865-Asset-Planning-Lead-Engineer/en-GB"
     },
-    "9f8aefc9ae957b589763a62b81e0bd0dcbee27d95bb3a90fce17dc0b51764294": {
-      "assessment": {
-        "gaps": [
-          "posting asks for 7+ years; candidate has about 6.5",
-          "fixed-term duration is unclear; verify the two-year Critical Skills offer requirement"
-        ],
-        "hard_reject": false,
-        "matched": true,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
-        "relocation_fit": "medium",
-        "role_family": "transportation_engineer",
-        "score": 81,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "civil-domain evidence: civil engineering, civil engineer, highway, roads",
-          "highway",
-          "roads",
-          "geometric design",
-          "detailed design",
-          "tender",
-          "transport infrastructure",
-          "public realm"
-        ]
-      },
-      "company": "",
-      "content_hash": "edd543882f85957f784526955711d01aec1a38d4b50fcb12105d289697be1894",
-      "first_seen": "2026-09-14T01:53:18.718655+00:00",
-      "identity_key": "9f8aefc9ae957b589763a62b81e0bd0dcbee27d95bb3a90fce17dc0b51764294",
-      "last_seen": "2026-09-18T17:51:28.408793+00:00",
-      "location": "Dublin, Ireland",
-      "notified_at": "2026-09-14T19:45:14.199152+00:00",
-      "notified_hash": "111464d5228f9b4ee620f3f0ab66c06f8838e04a4bc76de024285761918c130b",
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "Arup",
-      "title": "Senior Transportation Engineer",
-      "url": "https://jobs.arup.com/jobs/senior-transportation-engineer-32779"
-    },
     "9fd54174312832227cbc5c8ed00958ca57f7ca18a756ef9a8c546cc24c360d60": {
       "assessment": {
         "gaps": [
-          "No civil engineering responsibilities identified"
+          "lack of civil infrastructure engineering skills and experience",
+          "job title and description do not match the required skills"
         ],
         "hard_reject": false,
         "matched": false,
         "permit_path": "not_eligible",
         "provisional": false,
-        "reason": "The vacancy is for a Wind Engineering role, which is not a civil engineering position and lacks evidence of civil infrastructure duties such as roads, highways, or construction site work. Therefore it does not match the required civil domain criteria.",
+        "reason": "The job title 'Wind Engineering' and the job description do not match the required civil infrastructure engineering skills and experience.",
         "relocation_fit": "low",
-        "role_family": "civil_infrastructure_engineer",
+        "role_family": "not_civil_infrastructure_engineer",
         "score": 0,
-        "source": "ai-groq_primary",
+        "source": "ai-cloudflare",
         "strengths": []
       },
       "company": "",
-      "content_hash": "46305dd119efb8f652eb97e59d3359aa68d43d77db2417c93598fabe5bcbdef9",
+      "content_hash": "dfcbddc29da11e6ad1bf09251282a83fb3587e7a394e4d251811c8b8f4e3c468",
       "first_seen": "2026-11-16T23:32:30.782438+00:00",
       "identity_key": "9fd54174312832227cbc5c8ed00958ca57f7ca18a756ef9a8c546cc24c360d60",
-      "last_seen": "2026-12-17T08:46:42.062175+00:00",
+      "last_seen": "2026-12-17T19:17:15.504708+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -26754,27 +26744,25 @@
     },
     "a481cb72cb6fdf9b1ef978184a873c23954bb1fe911fb65a9509c84199d514f1": {
       "assessment": {
-        "gaps": [],
+        "gaps": [
+          "No clear civil engineering responsibilities or required skills listed; generic job search result content; no mention of roads/highways, Civil 3D, AutoCAD, alignment design, DPRs, BOQ, construction supervision, QA/QC, or "
+        ],
         "hard_reject": false,
-        "matched": true,
+        "matched": false,
         "permit_path": "unclear",
         "provisional": false,
-        "reason": "Civil engineering and roads/highways evidence in job search results",
+        "reason": "Vacancy text lacks specific civil engineering duties or qualifications; insufficient evidence to confirm a civil role or Ireland permit requirements.",
         "relocation_fit": "medium",
         "role_family": "civil_infrastructure_engineer",
-        "score": 80,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "civil engineering",
-          "roads",
-          "civil engineer"
-        ]
+        "score": 0,
+        "source": "ai-groq_primary",
+        "strengths": []
       },
       "company": "",
-      "content_hash": "0807827a35ed172576a9f0d0a3f2bcd494d675f0c54aaf87d98e57650044a849",
+      "content_hash": "dbab5f9964886262e9907572c1fe3623c6003effaeb1c3fbea38f61dc6627c3a",
       "first_seen": "2026-12-02T12:39:47.861171+00:00",
       "identity_key": "a481cb72cb6fdf9b1ef978184a873c23954bb1fe911fb65a9509c84199d514f1",
-      "last_seen": "2026-12-17T08:46:35.630325+00:00",
+      "last_seen": "2026-12-17T19:17:12.943224+00:00",
       "location": "Dublin, Ireland",
       "notified_at": "2026-12-05T11:03:25.099884+00:00",
       "notified_hash": "f97db3cec3eac58508ce16adbecdc7dc4dea6a2e47dd7ba508d6c6b43a4f0fe4",
@@ -29744,6 +29732,40 @@
       "title": "Nithil N Transportation /Highway Engineer | NHAI…",
       "url": "https://in.linkedin.com/comm/in/nithil-n-685a8412a?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BLl5UBvhfTiii9Wb%2F28eLmg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1B41Kl_UqaTcs1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mvh0apbe~nx-null-null&eid=uk2z7p-mvh0apbe-nx&otpToken=MDExMjQ0ZTU0YjEyZjc4YzAzNmJlZGVjM2ZmZDQzZmFlY2E2YzM1NjQyOGVkZjY5YWNjNGJkZmI2NDZjNzQ0Zjg2MWFhOTkwYTU1Y2VmZWU3ODNjZjlkZWIzNjlhYzY5ZDc1YzYyYmVkYWZmMDc2ZjVhNzI2YjA0MjdmYWZlY2YxYTVlNmI0NmUzNjMzZjc5MDMsMiwx"
     },
+    "b5f51809d13ba34db32a096e165b03314174c6042597177b741c1137f9a6dc04": {
+      "assessment": {
+        "gaps": [
+          "fixed-term duration is unclear; verify the two-year Critical Skills offer requirement"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "medium",
+        "role_family": "resident_engineer",
+        "score": 100,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "civil-domain evidence: nta",
+          "dpr",
+          "resident engineer"
+        ]
+      },
+      "company": "",
+      "content_hash": "8d4ff6c0817198884bfe3279a8caa4ce3bc1a0d9bc54d130612a6b496947ab89",
+      "first_seen": "2026-12-17T19:17:49.326365+00:00",
+      "identity_key": "b5f51809d13ba34db32a096e165b03314174c6042597177b741c1137f9a6dc04",
+      "last_seen": "2026-12-17T19:17:49.326380+00:00",
+      "location": "Kerry, Ireland",
+      "notified_at": "2026-12-17T19:18:14.102372+00:00",
+      "notified_hash": "8d4ff6c0817198884bfe3279a8caa4ce3bc1a0d9bc54d130612a6b496947ab89",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Senior Resident Engineer",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11777-Senior-Resident-Engineer/en-GB"
+    },
     "b62436de5af8a33ee8153391fa8645ff469708fa7cd61a0e7a5195516afb5666": {
       "assessment": {
         "gaps": [
@@ -32444,6 +32466,37 @@
       "title": "Cian Sammon Site Engineer - ECC Group",
       "url": "https://ie.linkedin.com/comm/in/cian-sammon-ba8391210?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3B69WFRla0TEq0K%2FbFOUFR9A%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0_2Uvnp_uGOYs1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mvcpz1g8~r9-null-null&eid=uk2z7p-mvcpz1g8-r9&otpToken=NjllYmU4NWFhYTM2YjQ2MDdlYWNjNzJiYWY3M2Y1Nzk4MTJlMTE5ZDI5MTVlMjBkNDM3ZGFjNjVlNjFjNDQ4OTEyM2YyNTFiZjI3YzU2ZDZiNDFmZjMxMjFkYWU2MGVhNDBmYmZjMmU0OTQ1YmZmYzU2OWNlNjkwZmVlNWY1NWZjOWIyMjZlN2RmZTZhOTVjYTMsMiwx"
     },
+    "c6ff2ac16c3368acd34b947535c65f5494cc6b953e4606f1c3da7285a97002a3": {
+      "assessment": {
+        "gaps": [
+          "No civil engineering domain evidence",
+          "Not a civil infrastructure role"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy title and duties are related to spectrum monitoring and telecommunications, not civil engineering. No evidence of civil engineering, roads, highways, or related infrastructure work.",
+        "relocation_fit": "low",
+        "role_family": "ambiguous_engineering_role",
+        "score": 10,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "34f0c1ef7287ca9e12e4278a754e112ccae3ac0ce33d52dfb177de8fa4af4cc9",
+      "first_seen": "2026-12-17T19:18:12.310150+00:00",
+      "identity_key": "c6ff2ac16c3368acd34b947535c65f5494cc6b953e4606f1c3da7285a97002a3",
+      "last_seen": "2026-12-17T19:18:12.310163+00:00",
+      "location": "Dublin, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Spectrum Monitoring Engineer",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-205bfaae7c43/candidate/so/pm/1/pl/3/opp/11862-Spectrum-Monitoring-Engineer/en-GB"
+    },
     "c72009de998b91283276952e81403cedd6c2411db408ceead7a7d36acf51a34d": {
       "assessment": {
         "gaps": [
@@ -33890,6 +33943,40 @@
       "title": "Civil Engineer",
       "url": "https://apply.mottmac.com/job/Dublin-Civil-Engineer/1366175957"
     },
+    "cfe20f8d8a902a7d3f08976c49b6f1341ff742c49805dcd60840c0ab0306f50c": {
+      "assessment": {
+        "gaps": [
+          "no explicit mention of civil engineering tasks (e.g., alignment design, Civil 3D, road/rail projects, construction supervision)",
+          "lack of detailed duties or required skills"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy title is generic and the job description does not explicitly mention civil engineering duties such as roads, highways, or civil design work. Without clear evidence of civil responsibilities, the fit for a B.Tech Civil Engineer with a highways/roads focus remains uncertain.",
+        "relocation_fit": "medium",
+        "role_family": "ambiguous_engineering_role",
+        "score": 50,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "design office context",
+          "potential civil engineering exposure"
+        ]
+      },
+      "company": "",
+      "content_hash": "21b56f7880aab82c8c77306c0ebf1cac512b013030043cb4dec729c5461e4aef",
+      "first_seen": "2026-12-17T19:18:03.965780+00:00",
+      "identity_key": "cfe20f8d8a902a7d3f08976c49b6f1341ff742c49805dcd60840c0ab0306f50c",
+      "last_seen": "2026-12-17T19:18:03.965793+00:00",
+      "location": "Sligo, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Executive Engineer (Sligo Regional Design Office)",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-205bfaae7c43/candidate/so/pm/1/pl/3/opp/11967-Executive-Engineer-Sligo-Regional-Design-Office/en-GB"
+    },
     "cfedc385f055664f1f5dc6bd7247882148af8e3bb9d1970562b453008027cab0": {
       "assessment": {
         "gaps": [
@@ -34350,6 +34437,40 @@
       "source": "AtkinsRealis",
       "title": "Principal Civil Engineer – HV Substations",
       "url": "https://careers.atkinsrealis.com/en/jobs/principal-civil-engineer-hv-substations-r-156631"
+    },
+    "d1f937a7f44bee2b53b1ef1f73021294d7cd281f56c4b11c418e2cac5c8e0cf6": {
+      "assessment": {
+        "gaps": [
+          "lack of explicit civil domain evidence",
+          "no clear mention of highways/roads/transport infrastructure experience"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The role is an Assistant Engineer at a Regional Design Office, which suggests involvement in civil engineering projects, but the vacancy text lacks explicit details on the required skills and experience.",
+        "relocation_fit": "high",
+        "role_family": "civil_engineer",
+        "score": 88,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "DPRs",
+          "public sector experience"
+        ]
+      },
+      "company": "",
+      "content_hash": "395c42632dadb28df02591b4394818baf1a29365665bc89607ea82880a353856",
+      "first_seen": "2026-12-17T19:18:06.638186+00:00",
+      "identity_key": "d1f937a7f44bee2b53b1ef1f73021294d7cd281f56c4b11c418e2cac5c8e0cf6",
+      "last_seen": "2026-12-17T19:18:06.638201+00:00",
+      "location": "Sligo, Ireland",
+      "notified_at": "2026-12-17T19:18:14.102734+00:00",
+      "notified_hash": "395c42632dadb28df02591b4394818baf1a29365665bc89607ea82880a353856",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Assistant Engineer (Sligo Regional Design Office)",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-205bfaae7c43/candidate/so/pm/1/pl/3/opp/11965-Assistant-Engineer-Sligo-Regional-Design-Office/en-GB"
     },
     "d1feaf478564de7c9f5885cd2677463ea727c5921291a82ca679b00838bc76f3": {
       "assessment": {
@@ -37157,6 +37278,40 @@
       "title": "Resident Engineer",
       "url": "https://careers.atkinsrealis.com/en/jobs/resident-engineer-r-158399"
     },
+    "e11d3cf0ef293f7774b801a1b5d1191c6725bdd4b3b7cda6f3518e98434e7576": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit",
+          "lack of specific details on civil engineering",
+          "required skills do not match the candidate's profile"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title Clerk of Works is potentially relevant but the civil domain is ambiguous, the job description lacks specific details on civil engineering, highways/roads/transport infrastructure, and the required skills do not explicitly match the candidate's profile.",
+        "relocation_fit": "medium",
+        "role_family": "clerk_of_works",
+        "score": 40,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "DPRs"
+        ]
+      },
+      "company": "",
+      "content_hash": "0b5410305d953e5d378180f5e6272eb293be9b6111a67f8cb1391ca304221439",
+      "first_seen": "2026-12-17T19:17:58.482281+00:00",
+      "identity_key": "e11d3cf0ef293f7774b801a1b5d1191c6725bdd4b3b7cda6f3518e98434e7576",
+      "last_seen": "2026-12-17T19:17:58.482294+00:00",
+      "location": "Galway, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Clerk of Works",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11731-Clerk-of-Works/en-GB"
+    },
     "e13f670b6402753acb22a343a32e0decd9b1df95accba1e46594d50487506800": {
       "assessment": {
         "gaps": [
@@ -37821,25 +37976,27 @@
     "e495c5aaf7952c5cbb008d64ad18769cd931b123bfeb531f3d8bc82b7991d5fc": {
       "assessment": {
         "gaps": [
-          "civil-domain evidence",
-          "role/CV alignment"
+          "civil engineering experience",
+          "roads/highways design",
+          "construction supervision",
+          "Civil 3D/AutoCAD usage"
         ],
         "hard_reject": false,
         "matched": false,
         "permit_path": "not_eligible",
         "provisional": false,
-        "reason": "The job title 'Electrical Engineering' and evidence do not contain civil-domain keywords such as civil engineering, roads/highways, transport infrastructure, drainage/water, earthworks, structures, rail civil works, construction/site works, setting out, Civil 3D/AutoCAD, pavement, public realm or comparable physical-infrastructure duties.",
+        "reason": "Job title and duties indicate an Electrical Engineering role, lacking civil engineering responsibilities such as roads, highways, or construction site supervision. No evidence of civil domain skills or alignment with the candidate’s expertise.",
         "relocation_fit": "low",
-        "role_family": "not_civil_infrastructure_engineer",
-        "score": 0,
-        "source": "ai-cloudflare",
+        "role_family": "civil_infrastructure_engineer",
+        "score": 10,
+        "source": "ai-groq_primary",
         "strengths": []
       },
       "company": "",
-      "content_hash": "41174fffddf1891fc79b2e4be3b5785548a789eedadd5525f7164bef65f2183f",
+      "content_hash": "fac959d22fdb399eb080af90336b4d05151c74ed2f7bebe5a664d14537f820a6",
       "first_seen": "2026-11-16T23:32:34.424062+00:00",
       "identity_key": "e495c5aaf7952c5cbb008d64ad18769cd931b123bfeb531f3d8bc82b7991d5fc",
-      "last_seen": "2026-12-17T08:46:45.685345+00:00",
+      "last_seen": "2026-12-17T19:17:21.409966+00:00",
       "location": "Dublin, Ireland",
       "notified_at": null,
       "notified_hash": null,
@@ -39723,6 +39880,44 @@
       "title": "Job Details",
       "url": "https://jobsireland.ie/en-US/job-Details?id=2471517"
     },
+    "ee7cb7d4274b3b9e7234567cdc6e757e855e888627bd1281ea7c77934767bc93": {
+      "assessment": {
+        "gaps": [
+          "title is Systems engineering / Systems integration (SE-SI) Expert, which is not directly related to civil engineering",
+          "posting appears to require about 15+ years of experience",
+          "lack of direct civil engineering duties such as design, construction, or site supervision"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "Lack of direct civil engineering duties and excessive experience threshold concerns; title is misleadingly generic.",
+        "relocation_fit": "low",
+        "role_family": "civil_infrastructure_engineer",
+        "score": 40,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "civil engineering",
+          "highways",
+          "drainage",
+          "transport infrastructure",
+          "road safety"
+        ]
+      },
+      "company": "",
+      "content_hash": "91c44dc8971f7ebd868f8d42e4d7fc64e2cf7f86b0a299c34ebacc75592a36cc",
+      "first_seen": "2026-12-17T19:17:27.495083+00:00",
+      "identity_key": "ee7cb7d4274b3b9e7234567cdc6e757e855e888627bd1281ea7c77934767bc93",
+      "last_seen": "2026-12-17T19:17:27.495095+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "SYSTRA",
+      "title": "Systems engineering / Systems integration (SE-SI) Expert at SYSTRA in Stockholm",
+      "url": "https://www.systra.com/ireland/job-offers/systems-engineering-systems-integration-se-si-expert-at-systra-in-stockholm-en-11453"
+    },
     "eebb4de0f61e3b172af80984a478fab3a69b3dc2a815457d3676617848523134": {
       "assessment": {
         "gaps": [
@@ -40219,6 +40414,46 @@
       "source": "LinkedIn",
       "title": "Site Engineer",
       "url": "https://www.linkedin.com/comm/jobs/view/4283795773?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BztA1uaD5S%2F65C6ItXQffLg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1kKi4TF-oysIs1&trkEmail=eml-email_next_best_action_digest_01-hJPSxbe7SFGUtZcttCpF5Q%3D%3D-0-hWfnNN5prw8pgPYw59Oeew%3D%3D-null-uk2z7p~mupz7pwh~hl-null-null&eid=uk2z7p-mupz7pwh-hl&otpToken=YzllMzcxZjRiYTdhMTU3ZGVkZjZiNzExYWZhNjc2M2Y5MDVkZmUxYTFkZGExNmI5ZjUwNzEwMzE5ZWQyOGViZWVjYTQxMjFmZjMwZWJkYWVkY2I1NjVlMTg4ZWYxZWY0Njc3NzZjZjFmYmQ1ZTFjNjAwNmJjZGEzYjA3NjRiMmZhZWViMjgwODYwYTI0ZjIyZWIsMiwx"
+    },
+    "f123f99882f5d007faade0e1d724d3367a3f6798a7d819a45d7a74f363866000": {
+      "assessment": {
+        "gaps": [
+          "No explicit mention of Irish Analytic Pavement Design Method experience",
+          "No stated experience with Irish design standards or TI publications",
+          "No evidence of QGIS/ArcGIS usage"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "Candidate’s 6.5+ years of civil engineering experience in highways, road design, Civil 3D, AutoCAD, alignment design, DPRs, BOQ, tendering, construction supervision, QA/QC and contractor coordination align closely with the role’s requirements for transport design, pavement renewal, technical reporting and Irish design standards. The vacancy does not specify sponsorship or permit conditions, so eligibility remains unclear.",
+        "relocation_fit": "medium",
+        "role_family": "design_engineer",
+        "score": 89,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "6.5+ years civil engineering experience",
+          "highways/road design expertise",
+          "Civil 3D & AutoCAD proficiency",
+          "alignment & pavement design",
+          "DPRs, BOQ, tender preparation",
+          "construction site supervision & QA/QC",
+          "Irish design standards familiarity"
+        ]
+      },
+      "company": "Roughan & O'Donovan",
+      "content_hash": "52507c9a91c6dcdccba42f4ae4e5c24e5930b72a63193cb0877160bee371b16a",
+      "first_seen": "2026-12-17T19:17:04.410856+00:00",
+      "identity_key": "f123f99882f5d007faade0e1d724d3367a3f6798a7d819a45d7a74f363866000",
+      "last_seen": "2026-12-17T19:17:04.410871+00:00",
+      "location": "Dublin, IE",
+      "notified_at": "2026-12-17T19:18:14.102619+00:00",
+      "notified_hash": "52507c9a91c6dcdccba42f4ae4e5c24e5930b72a63193cb0877160bee371b16a",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "Roughan O'Donovan",
+      "title": "Design Engineer - Transportation, Dublin",
+      "url": "https://roughan-and-odonovan.hirehive.com/design-engineer-transportation-dublin-dublin-LCLAOZ"
     },
     "f12db3ced3ab7fe9220d21a606225551897e77116f1a760cf101971d63b2c7b7": {
       "assessment": {
@@ -42884,6 +43119,6 @@
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BAvzHvPssQ6aelmqZ1Ndawg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2Zh0lUaREOHcw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mwxraseg~ht-null-null&eid=uk2z7p-mwxraseg-ht&otpToken=OGRlNTEwNWEwZjQ2ZDcyZTNmN2E0YzNlZTRkMTQ0YTNlMzQwNDJmM2U3NmExZTVjMzYxNmUwNzhhNDhkOWY4NWE3YTlkZjEwZDA0NzFlYTU5ZmU2MjE0MjhjMmNmNzBiZWM1MDkwNTU3NmQ2MmU2YzZmNjIyMzIwZjVlZjA4YzE5YzI4ZjM5OTk5NWQzNWQ4NzIsMiwx"
     }
   },
-  "updated_at": "2026-12-17T08:47:00.923788+00:00",
+  "updated_at": "2026-12-17T19:18:14.102738+00:00",
   "version": 3
 }
