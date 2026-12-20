@@ -10581,6 +10581,38 @@
       "title": "Suggested for you Sharon Wilson BEng (Hons) CEng MICHT Design Manager at Kier Design Services Follow 🚧 Highways engineers, this one’s for you... Our Civil Engineering Highways Design team at Kier Design is… see more 41 ·",
       "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7524454470731194369?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7524454470731194369&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=8or7QnLkS3G%2FWoNzpigSug%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B8or7QnLkS3G%2FWoNzpigSug%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3skPUGzbSGvYw1&trkEmail=eml-email_network_conversations_01-network~post-0-wrapper~link-null-uk2z7p~mwmg292b~q6-null-null&eid=uk2z7p-mwmg292b-q6&otpToken=ZDNjZDZiMzQ3N2U1ZDQ2YzcwODJmOWNmYjE3ODkwNGU5NzA5ZmIyZjlmOWIxZjYwZjMzMmJjYmI2Njk2NmI5NWY2NzIxNWM3ZDAwOTg5NWZjODEwODU4YmE4MTE3NTc0N2Y1Zjg5OWI2MzA3YjI5MjA5ZmVmYWRkYzAzYWQzZjY1NjhlMzQ0MGYyYjRiZmJlNjgsMiwx"
     },
+    "401817e79b791ebfc3aab3c7765f7896b3722d6191b5038ecdff664bd9ed3a23": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit; AI review required"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy title is Clerk of Works, which is a supervisory role that may involve civil engineering tasks, but the job description does not explicitly mention civil engineering responsibilities such as road/highway design, Civil 3D, AutoCAD, or alignment work. Therefore, it is unclear whether the role aligns with the required civil engineering domain for the candidate.",
+        "relocation_fit": "medium",
+        "role_family": "clerk_of_works",
+        "score": 76,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "dpr"
+        ]
+      },
+      "company": "",
+      "content_hash": "0b5410305d953e5d378180f5e6272eb293be9b6111a67f8cb1391ca304221439",
+      "first_seen": "2026-12-20T18:46:47.947048+00:00",
+      "identity_key": "401817e79b791ebfc3aab3c7765f7896b3722d6191b5038ecdff664bd9ed3a23",
+      "last_seen": "2026-12-20T18:46:47.947061+00:00",
+      "location": "Galway, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Clerk of Works",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-007e3368ba2e/candidate/so/pm/1/pl/3/opp/11731-Clerk-of-Works/en-GB"
+    },
     "4047a624d3a38ced0313397842a08bf4b64eb5ada4d6a29affa2ce0b120e1b40": {
       "assessment": {
         "gaps": [
@@ -23408,6 +23440,37 @@
       "title": "Road Safety Engineer",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-423dd989250d/candidate/so/pm/1/pl/3/opp/9330-Road-Safety-Engineer/en-GB"
     },
+    "94dadf23cf842c8d9aaec630f4f2390c14ca9d116f84ce0e1b30e7543226893d": {
+      "assessment": {
+        "gaps": [
+          "role is not related to civil engineering or transport infrastructure",
+          "lack of relevant technical skills such as Civil 3D or AutoCAD"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The role is a Spectrum Monitoring Engineer, which is not related to civil engineering or transport infrastructure.",
+        "relocation_fit": "low",
+        "role_family": "non_civil_engineering_role",
+        "score": 0,
+        "source": "ai-cloudflare",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "34f0c1ef7287ca9e12e4278a754e112ccae3ac0ce33d52dfb177de8fa4af4cc9",
+      "first_seen": "2026-12-20T18:47:07.443659+00:00",
+      "identity_key": "94dadf23cf842c8d9aaec630f4f2390c14ca9d116f84ce0e1b30e7543226893d",
+      "last_seen": "2026-12-20T18:47:07.443673+00:00",
+      "location": "Dublin, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Spectrum Monitoring Engineer",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-007e3368ba2e/candidate/so/pm/1/pl/3/opp/11862-Spectrum-Monitoring-Engineer/en-GB"
+    },
     "94f79f50d6bd0d591d86a076cb2c005c561cc87c8ee98c441fbd91f1b891f77e": {
       "assessment": {
         "gaps": [],
@@ -24135,6 +24198,41 @@
       "source": "LinkedIn",
       "title": "Nithil N Transportation /Highway Engineer | NHAI…",
       "url": "https://in.linkedin.com/comm/in/nithil-n-685a8412a?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BQfY0HlKwRXSFdN0Sf1Fc4g%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2i5b_aLAgGJss1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mv707m9r~hk-null-null&eid=uk2z7p-mv707m9r-hk&otpToken=MzI4ZTc3ODBhNzU1MDA5YjQ2NzU4MWEzZWEzOGNkMTA1YWE5NzBhNzY5NDc4OTYwMmMzOTJiM2VmODg2ZDAyZDk0ZjQyOTc0NzU5MWU5N2E0NzBiY2Y1ZTRkZWUyYmM1OWE1OTY4YjYzMGY4NGQ0YWJiZGE1YzE0NDgwZjhlODBiNWU0MTgwMjZmMjlkZjQ1ZDIsMiwx"
+    },
+    "97f80379f4fe54d3862e1e2f7dc9bd4a6065ed8e43a8f55dd56db2fe2f716849": {
+      "assessment": {
+        "gaps": [
+          "lack of explicit mention of highways/roads/transport infrastructure experience",
+          "no clear details on required software skills like Civil 3D or AutoCAD"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "The role is for an Executive Engineer at a Regional Design Office, which suggests involvement in civil engineering projects, likely including roads and transport infrastructure, and the job is with a local authority, which increases the likelihood of it being a genuine civil engineering role.",
+        "relocation_fit": "high",
+        "role_family": "civil_engineering_role",
+        "score": 85,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "executive engineer title",
+          "regional design office context",
+          "public sector employer"
+        ]
+      },
+      "company": "",
+      "content_hash": "21b56f7880aab82c8c77306c0ebf1cac512b013030043cb4dec729c5461e4aef",
+      "first_seen": "2026-12-20T18:46:51.646980+00:00",
+      "identity_key": "97f80379f4fe54d3862e1e2f7dc9bd4a6065ed8e43a8f55dd56db2fe2f716849",
+      "last_seen": "2026-12-20T18:46:51.646994+00:00",
+      "location": "Sligo, Ireland",
+      "notified_at": "2026-12-20T18:47:08.736326+00:00",
+      "notified_hash": "21b56f7880aab82c8c77306c0ebf1cac512b013030043cb4dec729c5461e4aef",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Executive Engineer (Sligo Regional Design Office)",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-007e3368ba2e/candidate/so/pm/1/pl/3/opp/11967-Executive-Engineer-Sligo-Regional-Design-Office/en-GB"
     },
     "982362394ea11a782edb1a418678bb4380cf2872ad1c4d334677fe1cc9605c53": {
       "assessment": {
@@ -31638,6 +31736,41 @@
       "source": "AECOM",
       "title": "Project Manager:Civil Infrastructure",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000159887829-project-manager-civil-infrastructure?oga=true"
+    },
+    "bff98e2aed2e5d1b4409ed44736b79b6b76a9e041387a9578c4831d1218859d8": {
+      "assessment": {
+        "gaps": [
+          "detailed job duties and required qualifications not provided; no explicit mention of civil engineering responsibilities"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy title and location indicate a civil engineering design role within a county council, which aligns with the candidate’s background in highways, road design, Civil 3D, and construction supervision. However, the job description provided is incomplete, so the specific civil duties and required skills cannot be fully verified.",
+        "relocation_fit": "high",
+        "role_family": "civil_engineer",
+        "score": 80,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "highways/roads design",
+          "Civil 3D/AutoCAD",
+          "alignment design",
+          "construction supervision"
+        ]
+      },
+      "company": "",
+      "content_hash": "395c42632dadb28df02591b4394818baf1a29365665bc89607ea82880a353856",
+      "first_seen": "2026-12-20T18:47:04.885078+00:00",
+      "identity_key": "bff98e2aed2e5d1b4409ed44736b79b6b76a9e041387a9578c4831d1218859d8",
+      "last_seen": "2026-12-20T18:47:04.885093+00:00",
+      "location": "Sligo, Ireland",
+      "notified_at": "2026-12-20T18:47:08.736426+00:00",
+      "notified_hash": "395c42632dadb28df02591b4394818baf1a29365665bc89607ea82880a353856",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Assistant Engineer (Sligo Regional Design Office)",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-007e3368ba2e/candidate/so/pm/1/pl/3/opp/11965-Assistant-Engineer-Sligo-Regional-Design-Office/en-GB"
     },
     "c057a51602850eff93fa1f63f29585ef4486248fb13a3087be3d0b97ad8536b5": {
       "assessment": {
@@ -43208,6 +43341,6 @@
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BAvzHvPssQ6aelmqZ1Ndawg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2Zh0lUaREOHcw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mwxraseg~ht-null-null&eid=uk2z7p-mwxraseg-ht&otpToken=OGRlNTEwNWEwZjQ2ZDcyZTNmN2E0YzNlZTRkMTQ0YTNlMzQwNDJmM2U3NmExZTVjMzYxNmUwNzhhNDhkOWY4NWE3YTlkZjEwZDA0NzFlYTU5ZmU2MjE0MjhjMmNmNzBiZWM1MDkwNTU3NmQ2MmU2YzZmNjIyMzIwZjVlZjA4YzE5YzI4ZjM5OTk5NWQzNWQ4NzIsMiwx"
     }
   },
-  "updated_at": "2026-12-20T08:36:45.784801+00:00",
+  "updated_at": "2026-12-20T18:47:08.736430+00:00",
   "version": 3
 }
