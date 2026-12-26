@@ -5772,6 +5772,36 @@
       "title": "Principal Fire Safety Engineer",
       "url": "https://careers.atkinsrealis.com/en/jobs/principal-fire-safety-engineer-r-164232"
     },
+    "22d883aebe2da27da4711829165b43bf394a31e68c539fb4cccde9bb3576c36c": {
+      "assessment": {
+        "gaps": [
+          "No civil engineering responsibilities or relevant technical skills mentioned"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy is for an instructor position within the Longford and Westmeath Education and Training Board, which is an educational role and does not involve civil engineering duties such as highways, roads, transport infrastructure, Civil 3D, or construction site supervision. Therefore it does not match the required civil engineering domain.",
+        "relocation_fit": "medium",
+        "role_family": "education",
+        "score": 10,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "07bcb3ec3c594f802fe0d1f53e9fd360b46f41b7d53652a70b60efe951ebb5bc",
+      "first_seen": "2026-12-26T19:05:22.936478+00:00",
+      "identity_key": "22d883aebe2da27da4711829165b43bf394a31e68c539fb4cccde9bb3576c36c",
+      "last_seen": "2026-12-26T19:05:22.936492+00:00",
+      "location": "Westmeath, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "FE 36/2026 Instructor (Permanent) Initial Duties: Engineering",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-8b172298fc1f/candidate/so/pm/1/pl/3/opp/11784-FE-36-2026-Instructor-Permanent-Initial-Duties-Engineering/en-GB"
+    },
     "22e2b1a1cc718e2d7b13e3fc0c83d2b6192358bb39d81a6885c45fe58269029d": {
       "assessment": {
         "gaps": [
@@ -12458,41 +12488,6 @@
       "title": "Sr. Engineer Rolling Stock- K3 – Mumbai",
       "url": "https://www.systra.com/ireland/job-offers/sr-engineer-rolling-stock-k3-mumbai-en-10949"
     },
-    "4b4de0d9d7c69605a355281d69469d08441a97181bd61abb5bd4933cb8a576c2": {
-      "assessment": {
-        "gaps": [
-          "lack of explicit highways/roads alignment design experience",
-          "technician level role may not match seniority"
-        ],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The vacancy is a civil engineering role focused on flood risk management, aligning with the candidate’s civil engineering background and experience in drainage and public works. However, it does not specifically involve highways/roads or the candidate’s strongest domain, and the role title suggests a technician level, which may not fully match the 6.5+ years of experience. Permit eligibility is unclear from the vacancy details.",
-        "relocation_fit": "medium",
-        "role_family": "civil_infrastructure_engineer",
-        "score": 70,
-        "source": "ai-groq_primary",
-        "strengths": [
-          "civil engineering background",
-          "experience in drainage and flood risk",
-          "public works context"
-        ]
-      },
-      "company": "",
-      "content_hash": "838daa8bcca2cd68ca46198c54320827a955bfb086216779573cf4ecbfa02f18",
-      "first_seen": "2026-09-27T18:42:57.982362+00:00",
-      "identity_key": "4b4de0d9d7c69605a355281d69469d08441a97181bd61abb5bd4933cb8a576c2",
-      "last_seen": "2026-09-27T18:42:57.982375+00:00",
-      "location": "Dublin, Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Civil Engineering Technician Grade I, Flood Risk Management Services",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-6c363c2e5fe9/candidate/so/pm/1/pl/3/opp/9139-Civil-Engineering-Technician-Grade-I-Flood-Risk-Management-Services/en-GB"
-    },
     "4b9fca5570c2254f43bc0a26316a8f3cdc4e54265fea5170bde9e9542b505e59": {
       "assessment": {
         "gaps": [
@@ -16060,6 +16055,44 @@
       "title": "Engineer / Senior Engineer (Drainage)",
       "url": "https://www.systra.com/ireland/job-offers/senior-principal-engineer-drainage-en-2948"
     },
+    "66ac0c0fc63351317bdd18e8e1dc8302990b11c996fce26215f08f27df0bba2f": {
+      "assessment": {
+        "gaps": [
+          "Duration of contract and Critical Skills offer not specified; need confirmation of 2‑year requirement",
+          "No explicit mention of Irish work permit or sponsorship"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy requires a Resident Engineer with civil engineering duties, aligning with the candidate’s 6.5+ years in highways, road design, Civil 3D, AutoCAD, DPRs, BOQ, construction supervision, QA/QC and coordination – all core civil responsibilities. No explicit sponsorship requirement is stated, but the role’s duration and Critical Skills criteria are not fully detailed, leaving permit eligibility uncertain.",
+        "relocation_fit": "medium",
+        "role_family": "resident_engineer",
+        "score": 90,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "Civil engineering background",
+          "Highways/roads/transport infrastructure experience",
+          "Civil 3D & AutoCAD proficiency",
+          "DPR, BOQ, tender preparation",
+          "Construction site supervision & QA/QC",
+          "Utility & contractor coordination"
+        ]
+      },
+      "company": "",
+      "content_hash": "88f8b57382e00810daf1ffc2943a8e50757da54171ad3b0ab03c3ec3670033fd",
+      "first_seen": "2026-12-26T19:05:14.543076+00:00",
+      "identity_key": "66ac0c0fc63351317bdd18e8e1dc8302990b11c996fce26215f08f27df0bba2f",
+      "last_seen": "2026-12-26T19:05:14.543090+00:00",
+      "location": "Kerry, Ireland",
+      "notified_at": "2026-12-26T19:05:27.392522+00:00",
+      "notified_hash": "88f8b57382e00810daf1ffc2943a8e50757da54171ad3b0ab03c3ec3670033fd",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Resident Engineer",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-8b172298fc1f/candidate/so/pm/1/pl/3/opp/11778-Resident-Engineer/en-GB"
+    },
     "66edc93c6ea37c6739684911d7a98b5a079cd2e675740df66e93c3868cbaf141": {
       "assessment": {
         "gaps": [
@@ -18855,6 +18888,40 @@
       "source": "LinkedIn",
       "title": "Site Engineer Reach Active Limited · Dublin (On-site) View",
       "url": "https://www.linkedin.com/comm/jobs/view/4490888404?lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3B2lTVnUf4R9ScwLHTOwwAGg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1ZEGt1jvQi5YA1&trkEmail=eml-email_career_insights_01-top~jobs~applied~1-0-link-null-uk2z7p~mxownyo8~l8-null-null&eid=uk2z7p-mxownyo8-l8&otpToken=NWI2Njk5OWQzZWMwMzAxYTY3ZWE1NmM0NzQ1MTVjOTIzYjQwNzlmZWNiNjBjNjU3YmE3NjA3ZDFhNWQwMjIzNTg0MDA5NzU0MmM0NjIzOTc3ZjY5NGUyYzE4NWEzYjZkMDgzNTE3NTFiZmVmZjQxNWI4OWY1YTVjMjA2MDY0Njg2NzE3ZDQwYmYxYThkNjU2MzcsMiwx"
+    },
+    "78841d1d3dc915a76c7e6743b82d828394cb860089d74da7da3dc881006ad940": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit",
+          "lack of specific details on civil engineering",
+          "lack of required skills such as Civil 3D, AutoCAD, alignment design"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title Clerk of Works is potentially relevant but the civil domain is ambiguous, the job description lacks specific details on civil engineering, highways/roads/transport infrastructure, and the required skills do not explicitly match the candidate's profile.",
+        "relocation_fit": "medium",
+        "role_family": "clerk_of_works",
+        "score": 40,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "DPRs"
+        ]
+      },
+      "company": "",
+      "content_hash": "0b5410305d953e5d378180f5e6272eb293be9b6111a67f8cb1391ca304221439",
+      "first_seen": "2026-12-26T19:05:26.137483+00:00",
+      "identity_key": "78841d1d3dc915a76c7e6743b82d828394cb860089d74da7da3dc881006ad940",
+      "last_seen": "2026-12-26T19:05:26.137497+00:00",
+      "location": "Galway, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Clerk of Works",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-8b172298fc1f/candidate/so/pm/1/pl/3/opp/11731-Clerk-of-Works/en-GB"
     },
     "78ea28817a071d63c62fc9303579f282a4711622a7a65ab12dba5bddda949a82": {
       "assessment": {
@@ -32896,6 +32963,41 @@
       "title": "Ola F Engineer",
       "url": "https://ng.linkedin.com/comm/in/olaniyi-folorunso?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BkvU4J9iNQTmDA7y715gLew%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3dLnWKypGyfcw1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mw5f2e65~du-null-null&eid=uk2z7p-mw5f2e65-du&otpToken=ODJhY2JiNWRiM2EzZjM5MWI5YzAwMGEzNWJlYzBlNzA3N2I5ZWQ3MmU4ZDdmNGVkMDQ0Mjg4OGQwMDBhOTkxNjQ4N2Y4OGMxMWNkYmYwZWQ3MjM1ODQ3Zjg0MzBjNTRmYzVkMzJlYmJiNzFmZWJlMDUxYTBlOTMzMTVhM2Q4YjYwNmIxNjFjNjEyMGNlNWQzMTEsMiwx"
     },
+    "cbb6fac4575834385ac4a10240c37b5b64feb897bc3358e7a41d81387e1372a8": {
+      "assessment": {
+        "gaps": [
+          "fixed-term duration is unclear; verify the two-year Critical Skills offer requirement",
+          "mandatory Chartered status or excessive experience thresholds not explicitly mentioned but possible"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "medium",
+        "role_family": "resident_engineer",
+        "score": 100,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "civil-domain evidence: public realm, roads/highways, transport infrastructure, construction/site works, setting out, Civil 3D/AutoCAD, pavement, earthworks, structures, rail civil works, drainage/water",
+          "resident engineer",
+          "DPRs, plans/profiles/cross-sections, estimates/BOQ/tenders, construction/site supervision, QA/QC and contractor/consultant/utility coordination"
+        ]
+      },
+      "company": "",
+      "content_hash": "8d4ff6c0817198884bfe3279a8caa4ce3bc1a0d9bc54d130612a6b496947ab89",
+      "first_seen": "2026-12-26T19:05:19.302102+00:00",
+      "identity_key": "cbb6fac4575834385ac4a10240c37b5b64feb897bc3358e7a41d81387e1372a8",
+      "last_seen": "2026-12-26T19:05:19.302118+00:00",
+      "location": "Kerry, Ireland",
+      "notified_at": "2026-12-26T19:05:27.392422+00:00",
+      "notified_hash": "8d4ff6c0817198884bfe3279a8caa4ce3bc1a0d9bc54d130612a6b496947ab89",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Senior Resident Engineer",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-8b172298fc1f/candidate/so/pm/1/pl/3/opp/11777-Senior-Resident-Engineer/en-GB"
+    },
     "cc8b574a0755fba47eca6ef5acd000919849ee265849bf3a3fa5b722cc4685d6": {
       "assessment": {
         "gaps": [
@@ -33573,41 +33675,6 @@
       "source": "PublicJobs",
       "title": "Civil Engineering Technician Grade I, Flood Risk Management Services",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-0494db460d25/candidate/so/pm/1/pl/3/opp/9139-Civil-Engineering-Technician-Grade-I-Flood-Risk-Management-Services/en-GB"
-    },
-    "cfc45050d4f61e0970ad93ca7a54226cab55790a9efad84cb5ae5f8e9c7782d1": {
-      "assessment": {
-        "gaps": [
-          "civil domain is not explicit",
-          "lack of evidence for highways/roads/transport infrastructure experience",
-          "no mention of Civil 3D, AutoCAD, or alignment design"
-        ],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The title and job description do not provide sufficient evidence of civil engineering duties, particularly in highways/roads/transport infrastructure",
-        "relocation_fit": "medium",
-        "role_family": "ambiguous_engineering_role",
-        "score": 20,
-        "source": "ai-cloudflare",
-        "strengths": [
-          "permanent role",
-          "management experience"
-        ]
-      },
-      "company": "",
-      "content_hash": "cb3f72c7eeec4baea2a475b468505920b859837c70491869bda16ddfe7cf0b59",
-      "first_seen": "2026-09-27T18:43:02.708272+00:00",
-      "identity_key": "cfc45050d4f61e0970ad93ca7a54226cab55790a9efad84cb5ae5f8e9c7782d1",
-      "last_seen": "2026-09-27T18:43:02.708286+00:00",
-      "location": "Dublin, Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Head of Operations Engineering",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-6c363c2e5fe9/candidate/so/pm/1/pl/3/opp/8970-Head-of-Operations-Engineering/en-GB"
     },
     "cfcc40e49f2a0f952c37400902bca82c15befe0ee83175975ab2d5b171d7acbd": {
       "assessment": {
@@ -42477,6 +42544,6 @@
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BAvzHvPssQ6aelmqZ1Ndawg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2Zh0lUaREOHcw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mwxraseg~ht-null-null&eid=uk2z7p-mwxraseg-ht&otpToken=OGRlNTEwNWEwZjQ2ZDcyZTNmN2E0YzNlZTRkMTQ0YTNlMzQwNDJmM2U3NmExZTVjMzYxNmUwNzhhNDhkOWY4NWE3YTlkZjEwZDA0NzFlYTU5ZmU2MjE0MjhjMmNmNzBiZWM1MDkwNTU3NmQ2MmU2YzZmNjIyMzIwZjVlZjA4YzE5YzI4ZjM5OTk5NWQzNWQ4NzIsMiwx"
     }
   },
-  "updated_at": "2026-12-26T08:58:38.408253+00:00",
+  "updated_at": "2026-12-26T19:05:27.392526+00:00",
   "version": 3
 }
