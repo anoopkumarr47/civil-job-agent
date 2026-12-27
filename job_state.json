@@ -3724,6 +3724,43 @@
       "title": "Junior Architecture Engineer – Section 5",
       "url": "https://www.systra.com/ireland/job-offers/junior-architecture-engineer-section-5-en-4209"
     },
+    "18b3fc06a632dc6bb4f0a3fb552adee054eaf2a6a2fc50d6ca073613863b40d1": {
+      "assessment": {
+        "gaps": [
+          "Job posting does not specify the employment permit category or sponsorship details",
+          "No explicit mention of required qualifications or certifications (e.g., Chartered Engineer)"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy title and description indicate a Resident Engineer role focused on public infrastructure in Kerry, Ireland. The candidate’s background in civil engineering, highways, road design, Civil 3D, AutoCAD, DPRs, BOQ, construction supervision, QA/QC, and coordination aligns with the required duties. However, the job posting lacks explicit details on the employment permit pathway, making the permit status unclear.",
+        "relocation_fit": "medium",
+        "role_family": "resident_engineer",
+        "score": 100,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "Civil engineering expertise in highways and road design",
+          "Proficiency with Civil 3D and AutoCAD",
+          "Experience with DPRs, BOQ, and tender processes",
+          "Construction site supervision and QA/QC",
+          "Coordination with contractors, consultants, and utilities"
+        ]
+      },
+      "company": "",
+      "content_hash": "88f8b57382e00810daf1ffc2943a8e50757da54171ad3b0ab03c3ec3670033fd",
+      "first_seen": "2026-12-27T19:06:28.151602+00:00",
+      "identity_key": "18b3fc06a632dc6bb4f0a3fb552adee054eaf2a6a2fc50d6ca073613863b40d1",
+      "last_seen": "2026-12-27T19:06:28.151618+00:00",
+      "location": "Kerry, Ireland",
+      "notified_at": "2026-12-27T19:06:41.560372+00:00",
+      "notified_hash": "88f8b57382e00810daf1ffc2943a8e50757da54171ad3b0ab03c3ec3670033fd",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Resident Engineer",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-d648f12b0364/candidate/so/pm/1/pl/3/opp/11778-Resident-Engineer/en-GB"
+    },
     "18b6bb78473ae43101fc6813d4c4de212c885f9ec91c088937acb07d8d55f9ca": {
       "assessment": {
         "gaps": [
@@ -5450,6 +5487,40 @@
       "source": "LinkedIn",
       "title": "Jose Vitor Araujo Site Engineer at M&N Civils Ltd",
       "url": "https://ie.linkedin.com/comm/in/eng-josevitor?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3B5QB%2B6kSqRdahpkFaVlWciQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2zGeAKpirazss1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mux04nn6~wi-null-null&eid=uk2z7p-mux04nn6-wi&otpToken=MTVmOGU4MGJlMzhkNTE4MWM2NThjNzYzYTU5MTA0OGY3MzA3ZTZiY2M3ODc0OTAxMzdkM2VlNTFmODY2YzkxZmU1MjVjMDk0NjI0OWU4OTk0ZDcxNzQ5YTU2NWM1YThhZTRmOGNlZTgyYjU0MDFkYWZiYjBiODgzMjQxYTg2YTMxOTAyMzBhNzIxNDI4OTZmNGIsMiwx"
+    },
+    "22237cdda71c5df7fe949f3950f5d1a1441e91331146849ff01e2b2eec8a12f9": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit",
+          "lack of specific details on civil engineering",
+          "required skills do not match the candidate's profile"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title Clerk of Works is potentially relevant but the civil domain is ambiguous, the job description lacks specific details on civil engineering, highways/roads/transport infrastructure, and the required skills do not explicitly match the candidate's profile.",
+        "relocation_fit": "medium",
+        "role_family": "clerk_of_works",
+        "score": 40,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "DPRs"
+        ]
+      },
+      "company": "",
+      "content_hash": "0b5410305d953e5d378180f5e6272eb293be9b6111a67f8cb1391ca304221439",
+      "first_seen": "2026-12-27T19:06:39.784862+00:00",
+      "identity_key": "22237cdda71c5df7fe949f3950f5d1a1441e91331146849ff01e2b2eec8a12f9",
+      "last_seen": "2026-12-27T19:06:39.784878+00:00",
+      "location": "Galway, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Clerk of Works",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-d648f12b0364/candidate/so/pm/1/pl/3/opp/11731-Clerk-of-Works/en-GB"
     },
     "222a7d511218cf7225fe3daaabfb8859c34e08118604b565c61dcd0a234d116a": {
       "assessment": {
@@ -14781,6 +14852,36 @@
       "title": "M&E Resident Engineers",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000151800050-m-e-resident-engineers?oga=true"
     },
+    "5df79a2662cfc57d426f20ee9e68008f767c9d1f75b4594c455af6d6f60b05d2": {
+      "assessment": {
+        "gaps": [
+          "No civil engineering duties or tools mentioned; role is educational rather than civil infrastructure"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy is for an instructor role within the Longford and Westmeath Education and Training Board, with duties centred on teaching and educational responsibilities. It does not involve civil engineering tasks such as road/highway design, Civil 3D, AutoCAD, alignment design, DPRs, construction supervision, or QA/QC. Therefore it does not match the required civil engineering profile.",
+        "relocation_fit": "low",
+        "role_family": "education_instructor",
+        "score": 20,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "07bcb3ec3c594f802fe0d1f53e9fd360b46f41b7d53652a70b60efe951ebb5bc",
+      "first_seen": "2026-12-27T19:06:36.548299+00:00",
+      "identity_key": "5df79a2662cfc57d426f20ee9e68008f767c9d1f75b4594c455af6d6f60b05d2",
+      "last_seen": "2026-12-27T19:06:36.548315+00:00",
+      "location": "Westmeath, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "FE 36/2026 Instructor (Permanent) Initial Duties: Engineering",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-d648f12b0364/candidate/so/pm/1/pl/3/opp/11784-FE-36-2026-Instructor-Permanent-Initial-Duties-Engineering/en-GB"
+    },
     "5e152d25e810eb146e8501961bae0cb93efdc1af0184fe251090a9c45a0d7ebb": {
       "assessment": {
         "gaps": [],
@@ -18697,6 +18798,40 @@
       "source": "SYSTRA",
       "title": "Rail Engineer",
       "url": "https://www.systra.com/ireland/job-offers/rail-engineer-en-8536"
+    },
+    "776154471a6179ad3235a19faef5b7e3f43ed72e35be8624f8e1dff1d4385589": {
+      "assessment": {
+        "gaps": [
+          "fixed-term duration is unclear; verify the two-year Critical Skills offer requirement"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "medium",
+        "role_family": "resident_engineer",
+        "score": 100,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "civil-domain evidence: nta",
+          "dpr",
+          "resident engineer"
+        ]
+      },
+      "company": "",
+      "content_hash": "8d4ff6c0817198884bfe3279a8caa4ce3bc1a0d9bc54d130612a6b496947ab89",
+      "first_seen": "2026-12-27T19:06:30.844292+00:00",
+      "identity_key": "776154471a6179ad3235a19faef5b7e3f43ed72e35be8624f8e1dff1d4385589",
+      "last_seen": "2026-12-27T19:06:30.844308+00:00",
+      "location": "Kerry, Ireland",
+      "notified_at": "2026-12-27T19:06:41.560451+00:00",
+      "notified_hash": "8d4ff6c0817198884bfe3279a8caa4ce3bc1a0d9bc54d130612a6b496947ab89",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Senior Resident Engineer",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-d648f12b0364/candidate/so/pm/1/pl/3/opp/11777-Senior-Resident-Engineer/en-GB"
     },
     "77d21e968c77ad85c646d8e9cac5d2072d4f3c423807a8a60f240c467e518a7f": {
       "assessment": {
@@ -42354,6 +42489,6 @@
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BAvzHvPssQ6aelmqZ1Ndawg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2Zh0lUaREOHcw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mwxraseg~ht-null-null&eid=uk2z7p-mwxraseg-ht&otpToken=OGRlNTEwNWEwZjQ2ZDcyZTNmN2E0YzNlZTRkMTQ0YTNlMzQwNDJmM2U3NmExZTVjMzYxNmUwNzhhNDhkOWY4NWE3YTlkZjEwZDA0NzFlYTU5ZmU2MjE0MjhjMmNmNzBiZWM1MDkwNTU3NmQ2MmU2YzZmNjIyMzIwZjVlZjA4YzE5YzI4ZjM5OTk5NWQzNWQ4NzIsMiwx"
     }
   },
-  "updated_at": "2026-12-27T09:13:35.449554+00:00",
+  "updated_at": "2026-12-27T19:06:41.560455+00:00",
   "version": 3
 }
