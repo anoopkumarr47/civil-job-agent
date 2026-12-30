@@ -9014,6 +9014,36 @@
       "title": "Clerk of Works",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-22522bd174ab/candidate/so/pm/1/pl/3/opp/11731-Clerk-of-Works/en-GB"
     },
+    "385a3c7e50bd863cf88e3e89a93c6e14a4c92ba64be1430b8a612224e0dae8aa": {
+      "assessment": {
+        "gaps": [
+          "No civil engineering responsibilities or qualifications listed"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The vacancy is for an instructor role at an education board, with no evidence of civil engineering duties or relevant skills such as Civil 3D, road design, or construction supervision. It does not match the required civil domain profile.",
+        "relocation_fit": "low",
+        "role_family": "education_instructor",
+        "score": 10,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "07bcb3ec3c594f802fe0d1f53e9fd360b46f41b7d53652a70b60efe951ebb5bc",
+      "first_seen": "2026-12-30T20:56:29.592619+00:00",
+      "identity_key": "385a3c7e50bd863cf88e3e89a93c6e14a4c92ba64be1430b8a612224e0dae8aa",
+      "last_seen": "2026-12-30T20:56:29.592635+00:00",
+      "location": "Westmeath, Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "FE 36/2026 Instructor (Permanent) Initial Duties: Engineering",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-015f10ebda3a/candidate/so/pm/1/pl/3/opp/11784-FE-36-2026-Instructor-Permanent-Initial-Duties-Engineering/en-GB"
+    },
     "38622e2d88e27ffb02f920ece77f9f06c98532ca4130aaa0d729b4af1fd15f60": {
       "assessment": {
         "gaps": [
@@ -9643,6 +9673,40 @@
       "title": "Join AECOM's Electrical & Mechanical Building Services Engineering Network",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000167752679-join-aecom-s-electrical-mechanical-building-services-engineering-network?oga=true"
     },
+    "3b336c31410f0439dc602ff1d6c0352d3d74ee64d3e4c4a68588c764a6e4006f": {
+      "assessment": {
+        "gaps": [
+          "fixed-term duration is unclear; verify the two-year Critical Skills offer requirement"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "Fit combines verified civil-domain evidence, role/CV alignment and Ireland employment-permit feasibility.",
+        "relocation_fit": "medium",
+        "role_family": "resident_engineer",
+        "score": 100,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "civil-domain evidence: NTA",
+          "DPR",
+          "resident engineer"
+        ]
+      },
+      "company": "",
+      "content_hash": "8d4ff6c0817198884bfe3279a8caa4ce3bc1a0d9bc54d130612a6b496947ab89",
+      "first_seen": "2026-12-30T20:56:23.727949+00:00",
+      "identity_key": "3b336c31410f0439dc602ff1d6c0352d3d74ee64d3e4c4a68588c764a6e4006f",
+      "last_seen": "2026-12-30T20:56:23.727966+00:00",
+      "location": "Kerry, Ireland",
+      "notified_at": "2026-12-30T20:56:59.187825+00:00",
+      "notified_hash": "8d4ff6c0817198884bfe3279a8caa4ce3bc1a0d9bc54d130612a6b496947ab89",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Senior Resident Engineer",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-015f10ebda3a/candidate/so/pm/1/pl/3/opp/11777-Senior-Resident-Engineer/en-GB"
+    },
     "3b47757611b6c3ad4f5fbecf815d163b94ad4e107aed570bd853eeba81f90868": {
       "assessment": {
         "gaps": [],
@@ -10119,6 +10183,42 @@
       "title": "Structural Engineer",
       "url": "https://dbfl-consulting-engineers.hirehive.com/structural-engineer-cork-QEJRlo"
     },
+    "3f1fd5099f33db175ffefdff7e2120b5d397f8446b98c6b9e641db94e0a825d6": {
+      "assessment": {
+        "gaps": [
+          "no explicit mention of Ireland work permit or sponsorship; role may require local civil engineering qualifications"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The role title and description explicitly mention highways and civil engineering responsibilities, matching the candidate’s expertise in road/highway design, Civil 3D, AutoCAD, and construction supervision. No explicit sponsorship requirement is stated, so permit eligibility remains unclear.",
+        "relocation_fit": "high",
+        "role_family": "highways_engineer",
+        "score": 80,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "highway design",
+          "Civil 3D",
+          "AutoCAD",
+          "construction supervision",
+          "QA/QC"
+        ]
+      },
+      "company": "",
+      "content_hash": "838417c4d66bfc713a74353e34d4daa3516e9c29c0b7b6523826a11119bfaa18",
+      "first_seen": "2026-12-30T20:56:46.352827+00:00",
+      "identity_key": "3f1fd5099f33db175ffefdff7e2120b5d397f8446b98c6b9e641db94e0a825d6",
+      "last_seen": "2026-12-30T20:56:46.352842+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-30T20:56:59.188350+00:00",
+      "notified_hash": "838417c4d66bfc713a74353e34d4daa3516e9c29c0b7b6523826a11119bfaa18",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Suggested for you Pradeep Kumar Devarabhotla Engineering Manager- Highways | MIEAust | MIE | CEng… Follow 📢 We're Hiring | Highway Engineers, BIM Modelers & CAD Technicians | Jacobs India We're looking for… see more 116 ",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7539730721914118145?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7539730721914118145&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=b2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3Bb2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0nHPiHT4NWrcA1&trkEmail=eml-email_network_conversations_01-network~post-0-wrapper~link-null-uk2z7p~myakudl8~lm-null-null&eid=uk2z7p-myakudl8-lm&otpToken=MmQ2YTY4YWQxYTNjOTUwNmE0NTY2ZWIxNDlhOWRjOGIzZWU4YTEzMzZkZTM1YTU0ZDExNzM2MWQ0NTM4MzhhY2U1N2ViZDdmZTgxYTM0ODdiODEyMmMwNThiMjRmYzNjMTEyYzM2MzdkZjBlNjg1YjMyMDllMDdlMjU3NTQzMjZhZWE4Y2E0MjhiMjc0MjFjMjIsMiwx"
+    },
     "3fa1cfe3cccedfc376d5bf0b431f6f503d0671ea0b56681c817e3fd7b213aba5": {
       "assessment": {
         "gaps": [
@@ -10243,6 +10343,41 @@
       "source": "LinkedIn",
       "title": "Suggested for you Sharon Wilson BEng (Hons) CEng MICHT Design Manager at Kier Design Services Follow 🚧 Highways engineers, this one’s for you... Our Civil Engineering Highways Design team at Kier Design is… see more 41 ·",
       "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7524454470731194369?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7524454470731194369&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=8or7QnLkS3G%2FWoNzpigSug%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3B8or7QnLkS3G%2FWoNzpigSug%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=3skPUGzbSGvYw1&trkEmail=eml-email_network_conversations_01-network~post-0-wrapper~link-null-uk2z7p~mwmg292b~q6-null-null&eid=uk2z7p-mwmg292b-q6&otpToken=ZDNjZDZiMzQ3N2U1ZDQ2YzcwODJmOWNmYjE3ODkwNGU5NzA5ZmIyZjlmOWIxZjYwZjMzMmJjYmI2Njk2NmI5NWY2NzIxNWM3ZDAwOTg5NWZjODEwODU4YmE4MTE3NTc0N2Y1Zjg5OWI2MzA3YjI5MjA5ZmVmYWRkYzAzYWQzZjY1NjhlMzQ0MGYyYjRiZmJlNjgsMiwx"
+    },
+    "3fe5219e7d0374b4acc1e5cf30869d9a6419662efc7ac1c68b2f5c50c97682e1": {
+      "assessment": {
+        "gaps": [
+          "no explicit mention of Civil 3D/AutoCAD",
+          "no explicit mention of alignment design, DPRs, plans/profiles/cross-sections, estimates/BOQ/tenders, QA/QC and contractor/consultant/utility coordination"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "The role is a strong match for a civil engineer with highways experience, and the job title explicitly mentions highways.",
+        "relocation_fit": "high",
+        "role_family": "highways_engineering",
+        "score": 85,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "highways",
+          "Civil 3D/AutoCAD experience likely",
+          "construction/site supervision likely"
+        ]
+      },
+      "company": "",
+      "content_hash": "d83b9463309d57233aef07b6dca94bdd9d1fbade8393d497236e2884ee29eddb",
+      "first_seen": "2026-12-30T20:56:50.278421+00:00",
+      "identity_key": "3fe5219e7d0374b4acc1e5cf30869d9a6419662efc7ac1c68b2f5c50c97682e1",
+      "last_seen": "2026-12-30T20:56:50.278436+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-30T20:56:59.188259+00:00",
+      "notified_hash": "d83b9463309d57233aef07b6dca94bdd9d1fbade8393d497236e2884ee29eddb",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Pradeep Kumar Devarabhotla Engineering Manager- Highways | MIEAust | MIE | CEng…",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7539730721914118145?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7539730721914118145&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=b2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3Bb2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0nHPiHT4NWrcA1&trkEmail=eml-email_network_conversations_01-network_post-0-actor_card-null-uk2z7p~myakudl8~lm-null-null&eid=uk2z7p-myakudl8-lm&otpToken=MmQ2YTY4YWQxYTNjOTUwNmE0NTY2ZWIxNDlhOWRjOGIzZWU4YTEzMzZkZTM1YTU0ZDExNzM2MWQ0NTM4MzhhY2U1N2ViZDdmZTgxYTM0ODdiODEyMmMwNThiMjRmYzNjMTEyYzM2MzdkZjBlNjg1YjMyMDllMDdlMjU3NTQzMjZhZWE4Y2E0MjhiMjc0MjFjMjIsMiwx"
     },
     "401817e79b791ebfc3aab3c7765f7896b3722d6191b5038ecdff664bd9ed3a23": {
       "assessment": {
@@ -11769,6 +11904,42 @@
       "source": "PublicJobs",
       "title": "Assistant Engineer",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/12158-Assistant-Engineer/en-GB"
+    },
+    "48e542b2624870f5c8c292d9ca1909552075922fe05563f6f92ffc11e422a0cf": {
+      "assessment": {
+        "gaps": [
+          "Duration of contract and Critical Skills eligibility not specified",
+          "No explicit mention of Irish work experience or familiarity with local regulations"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy requires a civil engineer with experience in public infrastructure, alignment design, and site supervision – all within the candidate’s skill set. No explicit sponsorship requirement is stated, but the role’s duration and Critical Skills criteria are not fully disclosed, leaving permit eligibility uncertain.",
+        "relocation_fit": "medium",
+        "role_family": "resident_engineer",
+        "score": 90,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "Civil engineering background with 6.5+ years in highways/roads",
+          "Proficiency in Civil 3D, AutoCAD, alignment design, DPRs, BOQ, tendering",
+          "Construction site supervision and QA/QC experience",
+          "Strong coordination with contractors, consultants, and utilities"
+        ]
+      },
+      "company": "",
+      "content_hash": "88f8b57382e00810daf1ffc2943a8e50757da54171ad3b0ab03c3ec3670033fd",
+      "first_seen": "2026-12-30T20:56:21.066309+00:00",
+      "identity_key": "48e542b2624870f5c8c292d9ca1909552075922fe05563f6f92ffc11e422a0cf",
+      "last_seen": "2026-12-30T20:56:21.066325+00:00",
+      "location": "Kerry, Ireland",
+      "notified_at": "2026-12-30T20:56:59.188081+00:00",
+      "notified_hash": "88f8b57382e00810daf1ffc2943a8e50757da54171ad3b0ab03c3ec3670033fd",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "PublicJobs",
+      "title": "Resident Engineer",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-015f10ebda3a/candidate/so/pm/1/pl/3/opp/11778-Resident-Engineer/en-GB"
     },
     "4906994fde2956b90097ad4d90e99aa7525fded507b9259370e6e47c43587e0a": {
       "assessment": {
@@ -16637,43 +16808,6 @@
       "title": "Clerk of Works",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-702142acd600/candidate/so/pm/1/pl/3/opp/11731-Clerk-of-Works/en-GB"
     },
-    "6cfa84a864de4655ea714845f035b40e4df1486b1065dbb135eedaa9535d910a": {
-      "assessment": {
-        "gaps": [
-          "Limited explicit experience in flood risk, hydrometric, or drainage projects",
-          "No demonstrated experience with coastal or flood monitoring tasks",
-          "Uncertain eligibility for Irish work permit"
-        ],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The vacancy is a civil engineering role focused on flood risk management, which aligns with the candidate’s civil engineering background. However, the candidate’s experience is heavily oriented toward highways and road design rather than flood or drainage engineering, creating a partial skill mismatch. Permit eligibility is unclear due to lack of explicit sponsorship information.",
-        "relocation_fit": "medium",
-        "role_family": "civil_infrastructure_engineer",
-        "score": 70,
-        "source": "ai-groq_primary",
-        "strengths": [
-          "Civil engineering degree",
-          "6.5+ years of professional experience",
-          "Proficiency in Civil 3D and AutoCAD",
-          "Experience with design, DPRs, BOQ, and construction supervision"
-        ]
-      },
-      "company": "",
-      "content_hash": "838daa8bcca2cd68ca46198c54320827a955bfb086216779573cf4ecbfa02f18",
-      "first_seen": "2026-10-01T19:49:47.520304+00:00",
-      "identity_key": "6cfa84a864de4655ea714845f035b40e4df1486b1065dbb135eedaa9535d910a",
-      "last_seen": "2026-10-01T19:49:47.520317+00:00",
-      "location": "Dublin, Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Civil Engineering Technician Grade I, Flood Risk Management Services",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-c74def8f959a/candidate/so/pm/1/pl/3/opp/9139-Civil-Engineering-Technician-Grade-I-Flood-Risk-Management-Services/en-GB"
-    },
     "6d0f5b7ecc6ddda17fbb2a89880636700a0de76e17c2d6f54870548a49e9acf1": {
       "assessment": {
         "gaps": [
@@ -19892,6 +20026,36 @@
       "title": "Phil Nannery Head of Civil and Structural Staffing For any of my connections up North. Engineers Ireland 73,489 followers Are you considering applying for the title of Chartered Engineer? Alternatively, are you eligible ",
       "url": "https://www.linkedin.com/comm/feed/update/share:7509965026322214912?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BcGEt5H9MTIqNraR911vXaw%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1E6Ser-8liKIs1&trkEmail=eml-email_next_best_action_digest_01-G79IPG4PQFy695AR%2B7FAyg%3D%3D-0-HOAJaYkz4Kg4M%2FoFdtIkVQ%3D%3D-null-uk2z7p~mv8bd5o9~4g-null-null&eid=uk2z7p-mv8bd5o9-4g&otpToken=Yzg5YmRjOTdiY2FiNTc2ZWU5MWViYTZkODI2MWNlMzg3MWRhMjhmMjQwMTA4ZWY1YWI3Y2Y0ZjBmZWY0MzYzOTZjZjY3YWNhMWU4ZTNjZDc2YjU1MjEyNTZjNWYyY2I5Yjc5ZjAwMjUwMTA1ZDc4MDI0NDdhZjY0Y2YyMjEwOTBhNTkzOTE0NDA5ODAxMWQzOTAsMiwx"
     },
+    "83967e433c4bee68f9ef3c58a72d7dbc4b943d4bc1f14ab63b77298cf038c6bc": {
+      "assessment": {
+        "gaps": [
+          "mechanical and electrical focus instead of civil engineering; lack of highways/roads/transport infrastructure experience; no evidence of Civil 3D, AutoCAD, or other required skills"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "not_eligible",
+        "provisional": false,
+        "reason": "The role is a mechanical and electrical project manager, which does not match the required civil engineering domain.",
+        "relocation_fit": "low",
+        "role_family": "project_manager",
+        "score": 0,
+        "source": "ai-cloudflare",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "113311c964d6c59f7ed8812534abe0f41e38659ab4174ab267043c54f2f3277d",
+      "first_seen": "2026-12-30T20:56:40.888481+00:00",
+      "identity_key": "83967e433c4bee68f9ef3c58a72d7dbc4b943d4bc1f14ab63b77298cf038c6bc",
+      "last_seen": "2026-12-30T20:56:40.888495+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Senior Mechanical & Electrical Project Manager",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7541252849955991552?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7541252849955991552&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=b2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3Bb2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0nHPiHT4NWrcA1&trkEmail=eml-email_network_conversations_01-update~card-0-thumbnail~overlay~image-null-uk2z7p~myakudl8~lm-null-null&eid=uk2z7p-myakudl8-lm&otpToken=MmQ2YTY4YWQxYTNjOTUwNmE0NTY2ZWIxNDlhOWRjOGIzZWU4YTEzMzZkZTM1YTU0ZDExNzM2MWQ0NTM4MzhhY2U1N2ViZDdmZTgxYTM0ODdiODEyMmMwNThiMjRmYzNjMTEyYzM2MzdkZjBlNjg1YjMyMDllMDdlMjU3NTQzMjZhZWE4Y2E0MjhiMjc0MjFjMjIsMiwx"
+    },
     "83969875a14657614d37919013c06276a48cf689e65682beb9c828fce2a6a94b": {
       "assessment": {
         "gaps": [
@@ -20206,6 +20370,36 @@
       "title": "Senior Project Manager-Rail projects",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000149857889-senior-project-manager-rail-projects?oga=true"
     },
+    "85d687eaa8553dd4f2ed65b65db94034540172e3d2b9e319b261ba5bc38a415b": {
+      "assessment": {
+        "gaps": [
+          "civil domain is not explicit; company and job details are incomplete"
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The title is potentially relevant but the civil domain is ambiguous and requires further review. Lack of explicit civil engineering duties and company information.",
+        "relocation_fit": "medium",
+        "role_family": "ambiguous_engineering_role",
+        "score": 40,
+        "source": "ai-cloudflare",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "9c3798a64eac2239d2657acf0a0ccc88513c65bd2ac86219a2072dcac8a8808d",
+      "first_seen": "2026-12-30T20:56:32.511472+00:00",
+      "identity_key": "85d687eaa8553dd4f2ed65b65db94034540172e3d2b9e319b261ba5bc38a415b",
+      "last_seen": "2026-12-30T20:56:32.511487+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Suggested for you Dhruva Singh Lead Engineer at Atkins Follow Honoured to receive the Star of the Month Award at AtkinsRéalis! Grateful for this recognition and thankful… see more 104 · 13 Comments Read more",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7541067012563795968?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7541067012563795968&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=b2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3Bb2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0nHPiHT4NWrcA1&trkEmail=eml-email_network_conversations_01-network~post-0-wrapper~link-null-uk2z7p~myakudl8~lm-null-null&eid=uk2z7p-myakudl8-lm&otpToken=MmQ2YTY4YWQxYTNjOTUwNmE0NTY2ZWIxNDlhOWRjOGIzZWU4YTEzMzZkZTM1YTU0ZDExNzM2MWQ0NTM4MzhhY2U1N2ViZDdmZTgxYTM0ODdiODEyMmMwNThiMjRmYzNjMTEyYzM2MzdkZjBlNjg1YjMyMDllMDdlMjU3NTQzMjZhZWE4Y2E0MjhiMjc0MjFjMjIsMiwx"
+    },
     "8617ff309618efceaabb39e7b48ba46f0ffb2cb8898aaaa2844d8d81d091a356": {
       "assessment": {
         "gaps": [
@@ -20472,6 +20666,40 @@
       "source": "PublicJobs",
       "title": "Project Manager – Light Rail",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-b63fdcd5348f/candidate/so/pm/1/pl/3/opp/9689-Project-Manager-Light-Rail/en-GB"
+    },
+    "8809ab0b380e036394a84ed99c044d734bdfa22c5d571052df1788405cc458bc": {
+      "assessment": {
+        "gaps": [
+          "no explicit mention of Civil 3D or AutoCAD, but likely used in highways design"
+        ],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "critical_skills",
+        "provisional": false,
+        "reason": "The role is a strong match for a civil engineer with highways experience, and the company is a well-known infrastructure firm.",
+        "relocation_fit": "high",
+        "role_family": "highways_design_engineer",
+        "score": 90,
+        "source": "ai-cloudflare",
+        "strengths": [
+          "highways",
+          "design_engineer",
+          "civil_domain"
+        ]
+      },
+      "company": "",
+      "content_hash": "7d7cd994d69510262bf3a632f32153de952c39916be545a427da71d253e88b37",
+      "first_seen": "2026-12-30T20:56:57.323310+00:00",
+      "identity_key": "8809ab0b380e036394a84ed99c044d734bdfa22c5d571052df1788405cc458bc",
+      "last_seen": "2026-12-30T20:56:57.323326+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-30T20:56:59.188016+00:00",
+      "notified_hash": "7d7cd994d69510262bf3a632f32153de952c39916be545a427da71d253e88b37",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Akash Sheelvanth, IEng, MIET, PRI. Senior Design Engineer - Highways at Balfour Beatty…",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7538110203272224768?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7538110203272224768&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=b2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3Bb2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0nHPiHT4NWrcA1&trkEmail=eml-email_network_conversations_01-network_post-0-actor_card-null-uk2z7p~myakudl8~lm-null-null&eid=uk2z7p-myakudl8-lm&otpToken=MmQ2YTY4YWQxYTNjOTUwNmE0NTY2ZWIxNDlhOWRjOGIzZWU4YTEzMzZkZTM1YTU0ZDExNzM2MWQ0NTM4MzhhY2U1N2ViZDdmZTgxYTM0ODdiODEyMmMwNThiMjRmYzNjMTEyYzM2MzdkZjBlNjg1YjMyMDllMDdlMjU3NTQzMjZhZWE4Y2E0MjhiMjc0MjFjMjIsMiwx"
     },
     "88602ad873a0c1896f38c10d08b56cc27ca0cbd34602ac3d4c054afb3e1521fd": {
       "assessment": {
@@ -23576,36 +23804,6 @@
       "source": "LinkedIn",
       "title": "Shubham Vishwakarma NHAI Project Manager Dedicated to…",
       "url": "https://in.linkedin.com/comm/in/shubham-vishwakarma-a2011313a?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BSDvHIXslRCeIRSHE6m1GsA%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=1m4RQwyQMauIw1&trkEmail=eml-email_pymk_02-pymk_card-0-profile_link-null-uk2z7p~mwl0mfxi~l-null-null&eid=uk2z7p-mwl0mfxi-l&otpToken=YWZjZmY5ZGM2ZjI5MWVkYzBjNmUwYjA3NDI4NDgxZDVhZTk4OGMzNDdhYjAyN2VjZjA2NThhZTY4ZWI5MDFkMzM3OTg3NGZjZWU4NDg5NmVkYmY3NDIwN2M5NmUwYWUwYjhlMjJlNTkyODRiZTVlNWRiYTg3NWRmYWE5YjQyMjBiNWE3ZTNjZjkyMDViOTJlYjcsMiwx"
-    },
-    "988cdee229f82e039c3cb0c3ec43694c2ee5b7b1190f2e4dcbacb079cda3c507": {
-      "assessment": {
-        "gaps": [
-          "No civil engineering duties or tools mentioned; role is outside civil domain"
-        ],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "not_eligible",
-        "provisional": false,
-        "reason": "Job title and duties indicate an Electrical Engineering role, lacking civil engineering responsibilities such as roads, highways, Civil 3D, alignment design, or construction supervision. No evidence of civil domain work; therefore not a civil infrastructure engineer position.",
-        "relocation_fit": "low",
-        "role_family": "civil_infrastructure_engineer",
-        "score": 10,
-        "source": "ai-groq_primary",
-        "strengths": []
-      },
-      "company": "",
-      "content_hash": "037a1815271d027c5fd69e5ebd3e0fb249f992af58ced63f73b2a0acc081c0e8",
-      "first_seen": "2026-09-17T18:29:37.504799+00:00",
-      "identity_key": "988cdee229f82e039c3cb0c3ec43694c2ee5b7b1190f2e4dcbacb079cda3c507",
-      "last_seen": "2026-10-01T19:49:22.031393+00:00",
-      "location": "Dublin, Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "Arup",
-      "title": "Electrical Engineering",
-      "url": "https://jobs.arup.com/jobs/34314/other-jobs-matching/location-and-category"
     },
     "990ad7a1da7f013d69a57a432680e8cfa21783c392c7a616b58b57376df0ef09": {
       "assessment": {
@@ -31283,34 +31481,6 @@
       "title": "Resident Engineer",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-a4d466ca6fd2/candidate/so/pm/1/pl/3/opp/11778-Resident-Engineer/en-GB"
     },
-    "c5ceb87c56a4a57f9b5dde6aba92f703ef1ef3e7fd4d4bb658c44cd77b5f8800": {
-      "assessment": {
-        "gaps": [],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "not_eligible",
-        "provisional": false,
-        "reason": "The vacancy is for a senior QA/QC Engineer focused on bridges, which does not align with the candidate’s specialization in highways, roads, and transport infrastructure. The role lacks evidence of civil engineering duties such as alignment design, road planning, or construction supervision in the road/transport domain.",
-        "relocation_fit": "low",
-        "role_family": "civil_infrastructure_engineer",
-        "score": 0,
-        "source": "ai-groq_primary",
-        "strengths": []
-      },
-      "company": "",
-      "content_hash": "abd5a17b6ca65937d3fd56222e771c1c95e2dfb1bae63fe3aad8fa075b3ee3b5",
-      "first_seen": "2026-10-01T19:49:30.416898+00:00",
-      "identity_key": "c5ceb87c56a4a57f9b5dde6aba92f703ef1ef3e7fd4d4bb658c44cd77b5f8800",
-      "last_seen": "2026-10-01T19:49:30.416911+00:00",
-      "location": "Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "SYSTRA",
-      "title": "QA/QC (Bridges) Engineer-Senior – Section 5",
-      "url": "https://www.systra.com/ireland/job-offers/qa-qc-bridges-engineer-senior-section-3-en-7717"
-    },
     "c5faaff164ed040cdc06b4119dec6c0b494b23c54b8f1afac3829a3cf3acedf0": {
       "assessment": {
         "gaps": [
@@ -33216,6 +33386,41 @@
       "title": "Project Manager:Civil Infrastructure",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000146914756-project-manager-civil-infrastructure?oga=true"
     },
+    "d10ed791d55363dfb7f0f0d1b4dd71da4f0b01ce88a8f9669124ecdfd39e3b86": {
+      "assessment": {
+        "gaps": [],
+        "hard_reject": false,
+        "matched": true,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy is a Senior Design Engineer – Highways role at Balfour Beatty in Ireland, explicitly focused on highway design, alignment, and civil engineering tasks. The job description aligns with the candidate’s expertise in highways, Civil 3D, AutoCAD, alignment design, DPRs, BOQ, and construction supervision. No explicit sponsorship or work‑permit requirement is stated, so the permit path remains unclear.",
+        "relocation_fit": "high",
+        "role_family": "design_engineer",
+        "score": 90,
+        "source": "ai-groq_primary",
+        "strengths": [
+          "Highways/road design",
+          "Civil 3D & AutoCAD proficiency",
+          "Alignment design",
+          "DPRs & BOQ preparation",
+          "Construction site supervision",
+          "QA/QC and contractor coordination"
+        ]
+      },
+      "company": "",
+      "content_hash": "7b187ab4100ff153253a734297fed314f1b380f771a4ed84d1fa915c42140c5d",
+      "first_seen": "2026-12-30T20:56:54.777119+00:00",
+      "identity_key": "d10ed791d55363dfb7f0f0d1b4dd71da4f0b01ce88a8f9669124ecdfd39e3b86",
+      "last_seen": "2026-12-30T20:56:54.777135+00:00",
+      "location": "Ireland",
+      "notified_at": "2026-12-30T20:56:59.188178+00:00",
+      "notified_hash": "7b187ab4100ff153253a734297fed314f1b380f771a4ed84d1fa915c42140c5d",
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Suggested for you Akash Sheelvanth, IEng, MIET, PRI. Senior Design Engineer - Highways at Balfour Beatty… Follow I am honoured to share that I have been recognised as a Volunteer – Professional Review Interviewer for The",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7538110203272224768?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7538110203272224768&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=b2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3Bb2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0nHPiHT4NWrcA1&trkEmail=eml-email_network_conversations_01-network~post-0-wrapper~link-null-uk2z7p~myakudl8~lm-null-null&eid=uk2z7p-myakudl8-lm&otpToken=MmQ2YTY4YWQxYTNjOTUwNmE0NTY2ZWIxNDlhOWRjOGIzZWU4YTEzMzZkZTM1YTU0ZDExNzM2MWQ0NTM4MzhhY2U1N2ViZDdmZTgxYTM0ODdiODEyMmMwNThiMjRmYzNjMTEyYzM2MzdkZjBlNjg1YjMyMDllMDdlMjU3NTQzMjZhZWE4Y2E0MjhiMjc0MjFjMjIsMiwx"
+    },
     "d1140bee07b994cd6698f2d01d0fe411dd2c4ea103adb8728619636a7944e4b2": {
       "assessment": {
         "gaps": [
@@ -33283,38 +33488,6 @@
       "source": "AECOM",
       "title": "Geotechnical Engineer",
       "url": "https://jobs.smartrecruiters.com/AECOM2/744000140198439-geotechnical-engineer?oga=true"
-    },
-    "d1906370bc25b2ae6c24dd41353bb82943f6de6b7688f7d47d7588cffae36bf6": {
-      "assessment": {
-        "gaps": [
-          "civil domain is not explicit; AI review required",
-          "lack of evidence for highways/roads/transport infrastructure experience",
-          "no mention of Civil 3D, AutoCAD, or other relevant software"
-        ],
-        "hard_reject": false,
-        "matched": false,
-        "permit_path": "unclear",
-        "provisional": false,
-        "reason": "The title and job description do not provide sufficient evidence of a civil engineering role, particularly in highways/roads/transport infrastructure",
-        "relocation_fit": "medium",
-        "role_family": "ambiguous_engineering_role",
-        "score": 20,
-        "source": "ai-cloudflare",
-        "strengths": []
-      },
-      "company": "",
-      "content_hash": "cb3f72c7eeec4baea2a475b468505920b859837c70491869bda16ddfe7cf0b59",
-      "first_seen": "2026-10-01T19:49:50.981118+00:00",
-      "identity_key": "d1906370bc25b2ae6c24dd41353bb82943f6de6b7688f7d47d7588cffae36bf6",
-      "last_seen": "2026-10-01T19:49:50.981132+00:00",
-      "location": "Dublin, Ireland",
-      "notified_at": null,
-      "notified_hash": null,
-      "policy_version": "2026-09-14.3",
-      "profile_version": "2026-09-14.2",
-      "source": "PublicJobs",
-      "title": "Head of Operations Engineering",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-c74def8f959a/candidate/so/pm/1/pl/3/opp/8970-Head-of-Operations-Engineering/en-GB"
     },
     "d1c0785ceeea1570e55e2cb9683a7d2aec5243c7c2593e9d8e2e8c8cdf25c3e6": {
       "assessment": {
@@ -41489,8 +41662,39 @@
       "source": "LinkedIn",
       "title": "Karthik Ganapavarapu, MIET Senior Engineer at AtkinsRéalis",
       "url": "https://www.linkedin.com/comm/feed/update/share:7522979865353179137?lipi=urn%3Ali%3Apage%3Aemail_email_next_best_action_digest_01%3BAvzHvPssQ6aelmqZ1Ndawg%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=2Zh0lUaREOHcw1&trkEmail=eml-email_next_best_action_digest_01-network_post-0-actor_card-null-uk2z7p~mwxraseg~ht-null-null&eid=uk2z7p-mwxraseg-ht&otpToken=OGRlNTEwNWEwZjQ2ZDcyZTNmN2E0YzNlZTRkMTQ0YTNlMzQwNDJmM2U3NmExZTVjMzYxNmUwNzhhNDhkOWY4NWE3YTlkZjEwZDA0NzFlYTU5ZmU2MjE0MjhjMmNmNzBiZWM1MDkwNTU3NmQ2MmU2YzZmNjIyMzIwZjVlZjA4YzE5YzI4ZjM5OTk5NWQzNWQ4NzIsMiwx"
+    },
+    "ffc57131a93d51ed3bdbd94b4a640c6cfc2f36ae509128f350c50169b50ddb87": {
+      "assessment": {
+        "gaps": [
+          "No mention of civil engineering tasks or tools (Civil 3D, AutoCAD, alignment design, DPRs, BOQ, construction supervision, QA/QC, etc.).",
+          "Title alone is insufficient to determine civil domain."
+        ],
+        "hard_reject": false,
+        "matched": false,
+        "permit_path": "unclear",
+        "provisional": false,
+        "reason": "The vacancy title and limited evidence do not provide any explicit civil engineering responsibilities such as roads, highways, transport infrastructure, Civil 3D, or construction site work. Without clear domain-specific duties, the role cannot be confidently classified as a civil engineering position.",
+        "relocation_fit": "low",
+        "role_family": "ambiguous_engineering_role",
+        "score": 20,
+        "source": "ai-groq_primary",
+        "strengths": []
+      },
+      "company": "",
+      "content_hash": "c4ede208cd323455cea91605bbf827061eb2f34e8ac6a627aa182791b2f906f4",
+      "first_seen": "2026-12-30T20:56:38.045030+00:00",
+      "identity_key": "ffc57131a93d51ed3bdbd94b4a640c6cfc2f36ae509128f350c50169b50ddb87",
+      "last_seen": "2026-12-30T20:56:38.045048+00:00",
+      "location": "Ireland",
+      "notified_at": null,
+      "notified_hash": null,
+      "policy_version": "2026-09-14.3",
+      "profile_version": "2026-09-14.2",
+      "source": "LinkedIn",
+      "title": "Dhruva Singh Lead Engineer at Atkins",
+      "url": "https://www.linkedin.com/comm/feed/update/urn:li:activity:7541067012563795968?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7541067012563795968&highlightedUpdateType=NETWORK_CONVERSATIONS&showCommentBox=true&origin=EMAIL&highlightedUpdateTrackingId=b2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_network_conversations_01%3Bb2TSyJ6NQUG%2FFJPsjA%2BEGQ%3D%3D&midToken=AQHZHDIxGFU-Kw&midSig=0nHPiHT4NWrcA1&trkEmail=eml-email_network_conversations_01-network_post-0-actor_card-null-uk2z7p~myakudl8~lm-null-null&eid=uk2z7p-myakudl8-lm&otpToken=MmQ2YTY4YWQxYTNjOTUwNmE0NTY2ZWIxNDlhOWRjOGIzZWU4YTEzMzZkZTM1YTU0ZDExNzM2MWQ0NTM4MzhhY2U1N2ViZDdmZTgxYTM0ODdiODEyMmMwNThiMjRmYzNjMTEyYzM2MzdkZjBlNjg1YjMyMDllMDdlMjU3NTQzMjZhZWE4Y2E0MjhiMjc0MjFjMjIsMiwx"
     }
   },
-  "updated_at": "2026-12-30T09:45:47.640301+00:00",
+  "updated_at": "2026-12-30T20:56:59.188352+00:00",
   "version": 3
 }
